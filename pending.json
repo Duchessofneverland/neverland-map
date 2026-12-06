@@ -262,7 +262,7 @@
         "Provence"
       ],
       "strong_match": false,
-      "ambiguous": true,
+      "ambiguous": false,
       "candidates": [
         {
           "name": "La Bastide de Gordes",
@@ -278,67 +278,10 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.75,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.782
-        },
-        {
-          "name": "La Bastide De Gordes",
-          "address": "La Bastide De Gordes, Beaumettes, Vaucluse, France",
-          "city": "Beaumettes",
-          "district": "Beaumettes",
-          "state": "Provence-Alpes-Cote d'Azur",
-          "coordinates": [
-            5.2031,
-            43.8606
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.75,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.782
-        },
-        {
-          "name": "La Bastide",
-          "address": "La Bastide, 83300 Draguignan, France",
-          "city": "Draguignan",
-          "district": "Draguignan",
-          "state": "Provence-Alpes-Cote d'Azur",
-          "coordinates": [
-            6.497533,
-            43.530763
-          ],
-          "result_type": "street",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.8,
-          "locality_match": true,
-          "specific_place": false,
-          "score": 0.78
-        },
-        {
-          "name": "La Petite Bastide",
-          "address": "La Petite Bastide, D 36, 84480 Bonnieux, France",
-          "city": "Bonnieux",
-          "district": "Bonnieux",
-          "state": "Provence-Alpes-Côte d'Azur",
-          "coordinates": [
-            5.311676,
-            43.829637
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.guest_house",
-          "confidence": 0,
-          "accommodation": true,
           "name_score": 0.667,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.75
+          "score": 0.72
         },
         {
           "name": "Hotel LA BASTIDE DE GORDES HOTEL & SPA - MGALLERY COLLEC",
@@ -354,10 +297,10 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.6,
+          "name_score": 0.5,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.67
+          "score": 0.595
         },
         {
           "name": "La Bastide De Gordes Hotel & Spa Mgallery Collection",
@@ -373,10 +316,48 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.6,
+          "name_score": 0.5,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.67
+          "score": 0.595
+        },
+        {
+          "name": "Gordes",
+          "address": "Gordes, PAC, France",
+          "city": "Gordes",
+          "district": null,
+          "state": "Provence-Alpes-Côte d'Azur",
+          "coordinates": [
+            5.2002043,
+            43.9110641
+          ],
+          "result_type": "city",
+          "category": "administrative",
+          "confidence": 0.25,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": true,
+          "specific_place": false,
+          "score": 0.555
+        },
+        {
+          "name": "La Bastide De Gordes",
+          "address": "La Bastide De Gordes, Beaumettes, Vaucluse, France",
+          "city": "Beaumettes",
+          "district": "Beaumettes",
+          "state": "Provence-Alpes-Cote d'Azur",
+          "coordinates": [
+            5.2031,
+            43.8606
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.54
         },
         {
           "name": "La Bastide",
@@ -392,10 +373,29 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.8,
+          "name_score": 0.667,
           "locality_match": false,
           "specific_place": false,
-          "score": 0.6
+          "score": 0.5
+        },
+        {
+          "name": "La Bastide",
+          "address": "La Bastide, 83300 Draguignan, France",
+          "city": "Draguignan",
+          "district": "Draguignan",
+          "state": "Provence-Alpes-Cote d'Azur",
+          "coordinates": [
+            6.497533,
+            43.530763
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": false,
+          "score": 0.5
         },
         {
           "name": "La Bastide",
@@ -411,10 +411,10 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.8,
+          "name_score": 0.667,
           "locality_match": false,
           "specific_place": false,
-          "score": 0.6
+          "score": 0.5
         },
         {
           "name": "La Bastide",
@@ -430,10 +430,10 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.8,
+          "name_score": 0.667,
           "locality_match": false,
           "specific_place": false,
-          "score": 0.6
+          "score": 0.5
         },
         {
           "name": "La Bastide",
@@ -449,10 +449,10 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.8,
+          "name_score": 0.667,
           "locality_match": false,
           "specific_place": false,
-          "score": 0.6
+          "score": 0.5
         }
       ],
       "errors": []
@@ -714,7 +714,7 @@
         "anantara maia seychelles, Seychelles"
       ],
       "locality_hints": [],
-      "strong_match": false,
+      "strong_match": true,
       "ambiguous": false,
       "candidates": [
         {
@@ -731,10 +731,10 @@
           "category": "accommodation.hotel",
           "confidence": 0,
           "accommodation": true,
-          "name_score": 0.8,
+          "name_score": 1.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.67
+          "score": 0.82
         },
         {
           "name": null,
@@ -915,14 +915,18 @@
       "query": "Cambrian Adelboden Hotel, Adelboden, Switzerland",
       "queries": [
         "Cambrian Adelboden Hotel, Adelboden, Switzerland",
+        "Cambrian Adelboden Hotel, Zurich, Switzerland",
         "cambrian adelboden hotel, Adelboden, Switzerland",
+        "cambrian adelboden hotel, Zurich, Switzerland",
         "cambrian adelboden, Adelboden, Switzerland",
+        "cambrian adelboden, Zurich, Switzerland",
         "Cambrian Adelboden Hotel, Switzerland",
         "cambrian adelboden hotel, Switzerland",
         "cambrian adelboden, Switzerland"
       ],
       "locality_hints": [
-        "Adelboden"
+        "Adelboden",
+        "Zurich"
       ],
       "strong_match": true,
       "ambiguous": false,
@@ -945,25 +949,6 @@
           "locality_match": true,
           "specific_place": true,
           "score": 1.0
-        },
-        {
-          "name": "Hotel Adelboden",
-          "address": "Hotel Adelboden, Luzernerstrasse 16, 4806 Wikon, Switzerland",
-          "city": "Wikon",
-          "district": "Wikon",
-          "state": "Lucerne",
-          "coordinates": [
-            7.9623497,
-            47.2684269
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0.5,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
         },
         {
           "name": "Adelboden",
@@ -1110,6 +1095,25 @@
           ],
           "result_type": "amenity",
           "category": "catering.restaurant",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.595
+        },
+        {
+          "name": "Adelboden, Hotel Alpina",
+          "address": "Adelboden, Hotel Alpina, Flecklistrasse, 3715 Adelboden, Switzerland",
+          "city": "Adelboden",
+          "district": "Adelboden",
+          "state": "Bern",
+          "coordinates": [
+            7.5664095,
+            46.4842601
+          ],
+          "result_type": "amenity",
+          "category": "public_transport.bus",
           "confidence": 0,
           "accommodation": false,
           "name_score": 0.5,
@@ -1380,17 +1384,21 @@
       "query": "Tokyo Disneyland Hotel, Tokyo, Japan",
       "queries": [
         "Tokyo Disneyland Hotel, Tokyo, Japan",
+        "Tokyo Disneyland Hotel, Toranomon, Japan",
         "tokyo disneyland hotel, Tokyo, Japan",
+        "tokyo disneyland hotel, Toranomon, Japan",
         "tokyo disneyland, Tokyo, Japan",
+        "tokyo disneyland, Toranomon, Japan",
         "Tokyo Disneyland Hotel, Japan",
         "tokyo disneyland hotel, Japan",
         "tokyo disneyland, Japan"
       ],
       "locality_hints": [
-        "Tokyo"
+        "Tokyo",
+        "Toranomon"
       ],
-      "strong_match": false,
-      "ambiguous": true,
+      "strong_match": true,
+      "ambiguous": false,
       "candidates": [
         {
           "name": "Tokyo Disneyland Hotel",
@@ -1423,26 +1431,7 @@
           ],
           "result_type": "amenity",
           "category": null,
-          "confidence": 0.759375,
-          "accommodation": false,
-          "name_score": 1.0,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.97
-        },
-        {
-          "name": "Tokyo Disneyland Hotel",
-          "address": "Tokyo Disneyland Hotel, Chiba, Japan",
-          "city": "Chiba",
-          "district": null,
-          "state": "Chiba Prefecture",
-          "coordinates": [
-            140.12462,
-            35.59613
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0.759375,
+          "confidence": 0.55,
           "accommodation": false,
           "name_score": 1.0,
           "locality_match": true,
@@ -1526,6 +1515,25 @@
           "score": 0.82
         },
         {
+          "name": "Tokyo Disneyland Hotel",
+          "address": "Tokyo Disneyland Hotel, Chiba, Japan",
+          "city": "Chiba",
+          "district": null,
+          "state": "Chiba Prefecture",
+          "coordinates": [
+            140.12462,
+            35.59613
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.675,
+          "accommodation": false,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.79
+        },
+        {
           "name": "Tokyo Disneyland Gateway",
           "address": "Tokyo Disneyland Gateway, Urayasu, CH 279-0031, Japan",
           "city": "Urayasu",
@@ -1537,7 +1545,7 @@
           ],
           "result_type": "street",
           "category": null,
-          "confidence": 0.61875,
+          "confidence": 0.55,
           "accommodation": false,
           "name_score": 0.8,
           "locality_match": true,
@@ -1575,7 +1583,7 @@
           ],
           "result_type": "amenity",
           "category": "accommodation.hotel",
-          "confidence": 0.556875,
+          "confidence": 0.180625,
           "accommodation": true,
           "name_score": 0.5,
           "locality_match": true,
@@ -1605,14 +1613,18 @@
       "query": "Tokyo DisneySea Hotel MiraCosta, Tokyo, Japan",
       "queries": [
         "Tokyo DisneySea Hotel MiraCosta, Tokyo, Japan",
+        "Tokyo DisneySea Hotel MiraCosta, Toranomon, Japan",
         "tokyo disneysea hotel miracosta, Tokyo, Japan",
+        "tokyo disneysea hotel miracosta, Toranomon, Japan",
         "tokyo disneysea miracosta, Tokyo, Japan",
+        "tokyo disneysea miracosta, Toranomon, Japan",
         "Tokyo DisneySea Hotel MiraCosta, Japan",
         "tokyo disneysea hotel miracosta, Japan",
         "tokyo disneysea miracosta, Japan"
       ],
       "locality_hints": [
-        "Tokyo"
+        "Tokyo",
+        "Toranomon"
       ],
       "strong_match": true,
       "ambiguous": false,
@@ -1732,25 +1744,6 @@
           "score": 0.648
         },
         {
-          "name": "Tokyo Disney Sea Hotel Miracosta",
-          "address": "Tokyo Disney Sea Hotel Miracosta, Chiba, Japan",
-          "city": "Chiba",
-          "district": null,
-          "state": "Chiba Prefecture",
-          "coordinates": [
-            140.12462,
-            35.59613
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0.32805000000000006,
-          "accommodation": false,
-          "name_score": 0.571,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.648
-        },
-        {
           "name": "Tokyo",
           "address": "Tokyo, TK, Japan",
           "city": "Tokyo",
@@ -1797,6 +1790,25 @@
           "coordinates": [
             139.7894576,
             35.6846688
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 0.4,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.55
+        },
+        {
+          "name": "Conrad Tokyo",
+          "address": "Conrad Tokyo, Higashi Shinbashi, Minato, TK 105-7337, Japan",
+          "city": "Minato",
+          "district": "Higashi-Shinbashi 1",
+          "state": "Tokyo",
+          "coordinates": [
+            139.7614085,
+            35.6630388
           ],
           "result_type": "amenity",
           "category": "accommodation.hotel",
@@ -1862,25 +1874,6 @@
           "locality_match": true,
           "specific_place": true,
           "score": 1.0
-        },
-        {
-          "name": "HOTEL KYOTO",
-          "address": "HOTEL KYOTO, national route 8, 瓜生, Awara, FI 919-0799, Japan",
-          "city": "Awara",
-          "district": null,
-          "state": "Fukui Prefecture",
-          "coordinates": [
-            136.2750243,
-            36.1882043
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.motel",
-          "confidence": 0.5,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
         },
         {
           "name": "HOSHINOYA Kyoto Boat Landing",
@@ -2028,6 +2021,25 @@
           "result_type": "amenity",
           "category": "accommodation.hotel",
           "confidence": 0,
+          "accommodation": true,
+          "name_score": 0.5,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.625
+        },
+        {
+          "name": "Hilton Kyoto",
+          "address": "Hilton Kyoto, Nakagyo Ward, Kyoto, KY 604-8006, Japan",
+          "city": "Kyoto",
+          "district": "Shimomaruyacho",
+          "state": "Kyoto Prefecture",
+          "coordinates": [
+            135.7694858,
+            35.0099886
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.08181818181818183,
           "accommodation": true,
           "name_score": 0.5,
           "locality_match": true,
@@ -2311,63 +2323,6 @@
           "score": 0.97
         },
         {
-          "name": "Hôtel Marne La Vallée",
-          "address": "Hôtel Marne La Vallée, Rue Bernard Palissy, 77600 Bussy-Saint-Georges, France",
-          "city": "Bussy-Saint-Georges",
-          "district": null,
-          "state": "Ile-de-France",
-          "coordinates": [
-            2.7060818,
-            48.838434
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.857,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.893
-        },
-        {
-          "name": "Marne-la-Vallée",
-          "address": "Centre Ville, Marne-la-Vallée, Champs-sur-Marne, IDF, France",
-          "city": "Champs-sur-Marne",
-          "district": null,
-          "state": "Ile-de-France",
-          "coordinates": [
-            2.5989048,
-            48.859298
-          ],
-          "result_type": "city",
-          "category": null,
-          "confidence": 0.25,
-          "accommodation": false,
-          "name_score": 0.857,
-          "locality_match": true,
-          "specific_place": false,
-          "score": 0.823
-        },
-        {
-          "name": "Golf Hotel  A Disneyland Resort Paris",
-          "address": "Golf Hotel  A Disneyland Resort Paris, Bussy-Saint-Georges, Seine-et-Marne, France",
-          "city": "Bussy-Saint-Georges",
-          "district": "Bussy-Saint-Georges",
-          "state": "Ile-of-France",
-          "coordinates": [
-            2.71412,
-            48.84383
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.8,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.82
-        },
-        {
           "name": "Disneyland Paris Marne",
           "address": "Disneyland Paris Marne, Chessy, Seine-et-Marne, France",
           "city": "Chessy",
@@ -2387,44 +2342,6 @@
           "score": 0.82
         },
         {
-          "name": "Hotel Explorers à Disneyland Resort Paris",
-          "address": "Hotel Explorers à Disneyland Resort Paris, Magny-le-Hongre, Seine-et-Marne, France",
-          "city": "Magny-le-Hongre",
-          "district": "Magny-Le-Hongre",
-          "state": "Ile-of-France",
-          "coordinates": [
-            2.799,
-            48.85671
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.8,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.82
-        },
-        {
-          "name": "Hôtel CEH Marne La Vallée",
-          "address": "Hôtel CEH Marne La Vallée, Bussy-Saint-Georges, Seine-et-Marne, France",
-          "city": "Bussy-Saint-Georges",
-          "district": "Bussy-Saint-Georges",
-          "state": "Ile-of-France",
-          "coordinates": [
-            2.70563,
-            48.83795
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.75,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.782
-        },
-        {
           "name": "Paris Hôtel",
           "address": "Paris Hôtel, Rue Henry Monnier, 75009 Paris, France",
           "city": "Paris",
@@ -2442,6 +2359,101 @@
           "locality_match": true,
           "specific_place": true,
           "score": 0.75
+        },
+        {
+          "name": "Paris France Hôtel",
+          "address": "Paris France Hôtel, 72 Rue de Turbigo, 75003 Paris, France",
+          "city": "Paris",
+          "district": "Paris",
+          "state": "Ile-de-France",
+          "coordinates": [
+            2.3605834,
+            48.866344
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.75
+        },
+        {
+          "name": "Kyriad At Disneyland Paris",
+          "address": "Kyriad At Disneyland Paris, Des Halles, Paris, France",
+          "city": "Paris",
+          "district": "Paris",
+          "state": "Ile-of-France",
+          "coordinates": [
+            2.34375,
+            48.86272
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.7290000000000001,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.72
+        },
+        {
+          "name": "Disneyland Park",
+          "address": "Disneyland Park, Pont Suspendu, 77777 Chessy, France",
+          "city": "Chessy",
+          "district": null,
+          "state": "Ile-de-France",
+          "coordinates": [
+            2.7757119,
+            48.8723158
+          ],
+          "result_type": "amenity",
+          "category": "entertainment.theme_park",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.72
+        },
+        {
+          "name": "Paris",
+          "address": "Paris, France",
+          "city": "Paris",
+          "district": "Paris",
+          "state": "Ile-de-France",
+          "coordinates": [
+            2.320041,
+            48.8588897
+          ],
+          "result_type": "suburb",
+          "category": "administrative",
+          "confidence": 0.25,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": false,
+          "score": 0.68
+        },
+        {
+          "name": "Paris",
+          "address": "Paris, IDF, France",
+          "city": "Paris",
+          "district": null,
+          "state": "Ile-de-France",
+          "coordinates": [
+            2.3483915,
+            48.8534951
+          ],
+          "result_type": "city",
+          "category": "administrative",
+          "confidence": 0.25,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": false,
+          "score": 0.68
         }
       ],
       "errors": []
@@ -2536,63 +2548,6 @@
           "score": 0.97
         },
         {
-          "name": "Hôtel Marne La Vallée",
-          "address": "Hôtel Marne La Vallée, Rue Bernard Palissy, 77600 Bussy-Saint-Georges, France",
-          "city": "Bussy-Saint-Georges",
-          "district": null,
-          "state": "Ile-de-France",
-          "coordinates": [
-            2.7060818,
-            48.838434
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.857,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.893
-        },
-        {
-          "name": "Marne-la-Vallée",
-          "address": "Centre Ville, Marne-la-Vallée, Champs-sur-Marne, IDF, France",
-          "city": "Champs-sur-Marne",
-          "district": null,
-          "state": "Ile-de-France",
-          "coordinates": [
-            2.5989048,
-            48.859298
-          ],
-          "result_type": "city",
-          "category": null,
-          "confidence": 0.25,
-          "accommodation": false,
-          "name_score": 0.857,
-          "locality_match": true,
-          "specific_place": false,
-          "score": 0.823
-        },
-        {
-          "name": "Golf Hotel  A Disneyland Resort Paris",
-          "address": "Golf Hotel  A Disneyland Resort Paris, Bussy-Saint-Georges, Seine-et-Marne, France",
-          "city": "Bussy-Saint-Georges",
-          "district": "Bussy-Saint-Georges",
-          "state": "Ile-of-France",
-          "coordinates": [
-            2.71412,
-            48.84383
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.8,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.82
-        },
-        {
           "name": "Disneyland Paris Marne",
           "address": "Disneyland Paris Marne, Chessy, Seine-et-Marne, France",
           "city": "Chessy",
@@ -2612,44 +2567,6 @@
           "score": 0.82
         },
         {
-          "name": "Hotel Explorers à Disneyland Resort Paris",
-          "address": "Hotel Explorers à Disneyland Resort Paris, Magny-le-Hongre, Seine-et-Marne, France",
-          "city": "Magny-le-Hongre",
-          "district": "Magny-Le-Hongre",
-          "state": "Ile-of-France",
-          "coordinates": [
-            2.799,
-            48.85671
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.8,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.82
-        },
-        {
-          "name": "Hôtel CEH Marne La Vallée",
-          "address": "Hôtel CEH Marne La Vallée, Bussy-Saint-Georges, Seine-et-Marne, France",
-          "city": "Bussy-Saint-Georges",
-          "district": "Bussy-Saint-Georges",
-          "state": "Ile-of-France",
-          "coordinates": [
-            2.70563,
-            48.83795
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.75,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.782
-        },
-        {
           "name": "Paris Hôtel",
           "address": "Paris Hôtel, Rue Henry Monnier, 75009 Paris, France",
           "city": "Paris",
@@ -2667,6 +2584,101 @@
           "locality_match": true,
           "specific_place": true,
           "score": 0.75
+        },
+        {
+          "name": "Paris France Hôtel",
+          "address": "Paris France Hôtel, 72 Rue de Turbigo, 75003 Paris, France",
+          "city": "Paris",
+          "district": "Paris",
+          "state": "Ile-de-France",
+          "coordinates": [
+            2.3605834,
+            48.866344
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.75
+        },
+        {
+          "name": "Kyriad At Disneyland Paris",
+          "address": "Kyriad At Disneyland Paris, Des Halles, Paris, France",
+          "city": "Paris",
+          "district": "Paris",
+          "state": "Ile-of-France",
+          "coordinates": [
+            2.34375,
+            48.86272
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.7290000000000001,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.72
+        },
+        {
+          "name": "Disneyland Park",
+          "address": "Disneyland Park, Pont Suspendu, 77777 Chessy, France",
+          "city": "Chessy",
+          "district": null,
+          "state": "Ile-de-France",
+          "coordinates": [
+            2.7757119,
+            48.8723158
+          ],
+          "result_type": "amenity",
+          "category": "entertainment.theme_park",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.72
+        },
+        {
+          "name": "Paris",
+          "address": "Paris, France",
+          "city": "Paris",
+          "district": "Paris",
+          "state": "Ile-de-France",
+          "coordinates": [
+            2.320041,
+            48.8588897
+          ],
+          "result_type": "suburb",
+          "category": "administrative",
+          "confidence": 0.25,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": false,
+          "score": 0.68
+        },
+        {
+          "name": "Paris",
+          "address": "Paris, IDF, France",
+          "city": "Paris",
+          "district": null,
+          "state": "Ile-de-France",
+          "coordinates": [
+            2.3483915,
+            48.8534951
+          ],
+          "result_type": "city",
+          "category": "administrative",
+          "confidence": 0.25,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": false,
+          "score": 0.68
         }
       ],
       "errors": []
@@ -2705,8 +2717,7 @@
         "gleneagles, United Kingdom"
       ],
       "locality_hints": [
-        "Scotland",
-        "Gleneagles"
+        "Scotland"
       ],
       "strong_match": false,
       "ambiguous": true,
@@ -2720,25 +2731,6 @@
           "coordinates": [
             -3.7517422,
             56.2834115
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 1.0,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 1.0
-        },
-        {
-          "name": "Gleneagles Hotel",
-          "address": "Gleneagles Hotel, Asheldon Road, Torquay, TQ1 2ER, United Kingdom",
-          "city": "Torquay",
-          "district": null,
-          "state": "England",
-          "coordinates": [
-            -3.5035079,
-            50.4696182
           ],
           "result_type": "amenity",
           "category": "accommodation.hotel",
@@ -2770,63 +2762,6 @@
         },
         {
           "name": "Gleneagles",
-          "address": "Gleneagles, 1-20 The Avenue, Bournemouth, BH13 6LH, United Kingdom",
-          "city": "Bournemouth",
-          "district": null,
-          "state": "England",
-          "coordinates": [
-            -1.90888,
-            50.7150366
-          ],
-          "result_type": "amenity",
-          "category": "building",
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 1.0,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.97
-        },
-        {
-          "name": "Gleneagles",
-          "address": "Gleneagles, Acton, LL13 9GR, United Kingdom",
-          "city": "Acton",
-          "district": "Acton Community",
-          "state": "Wales",
-          "coordinates": [
-            -2.964423,
-            53.054629
-          ],
-          "result_type": "street",
-          "category": null,
-          "confidence": 0.375,
-          "accommodation": false,
-          "name_score": 1.0,
-          "locality_match": true,
-          "specific_place": false,
-          "score": 0.93
-        },
-        {
-          "name": "Gleneagles",
-          "address": "Gleneagles, South Shields, NE33 3JD, United Kingdom",
-          "city": "South Shields",
-          "district": null,
-          "state": "England",
-          "coordinates": [
-            -1.415283,
-            54.989877
-          ],
-          "result_type": "street",
-          "category": null,
-          "confidence": 0.25,
-          "accommodation": false,
-          "name_score": 1.0,
-          "locality_match": true,
-          "specific_place": false,
-          "score": 0.93
-        },
-        {
-          "name": "Gleneagles",
           "address": "Gleneagles, SCT, United Kingdom",
           "city": "Gleneagles",
           "district": null,
@@ -2845,6 +2780,82 @@
           "score": 0.93
         },
         {
+          "name": "Gleneagles Hotel",
+          "address": "Gleneagles Hotel, Asheldon Road, Torquay, TQ1 2ER, United Kingdom",
+          "city": "Torquay",
+          "district": null,
+          "state": "England",
+          "coordinates": [
+            -3.5035079,
+            50.4696182
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.57
+        },
+        {
+          "name": "Gleneagles",
+          "address": "Gleneagles, 1-20 The Avenue, Bournemouth, BH13 6LH, United Kingdom",
+          "city": "Bournemouth",
+          "district": null,
+          "state": "England",
+          "coordinates": [
+            -1.90888,
+            50.7150366
+          ],
+          "result_type": "amenity",
+          "category": "building",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.54
+        },
+        {
+          "name": "Gleneagles",
+          "address": "Gleneagles, Acton, LL13 9GR, United Kingdom",
+          "city": "Acton",
+          "district": "Acton Community",
+          "state": "Wales",
+          "coordinates": [
+            -2.964423,
+            53.054629
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0.375,
+          "accommodation": false,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": false,
+          "score": 0.5
+        },
+        {
+          "name": "Gleneagles",
+          "address": "Gleneagles, South Shields, NE33 3JD, United Kingdom",
+          "city": "South Shields",
+          "district": null,
+          "state": "England",
+          "coordinates": [
+            -1.415283,
+            54.989877
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0.25,
+          "accommodation": false,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": false,
+          "score": 0.5
+        },
+        {
           "name": "Gleneagles",
           "address": "Gleneagles, Saint Anne's on the Sea, FY8 3LH, United Kingdom",
           "city": "Saint Anne's on the Sea",
@@ -2859,9 +2870,9 @@
           "confidence": 0,
           "accommodation": false,
           "name_score": 1.0,
-          "locality_match": true,
+          "locality_match": false,
           "specific_place": false,
-          "score": 0.93
+          "score": 0.5
         },
         {
           "name": "Gleneagles",
@@ -2878,9 +2889,9 @@
           "confidence": 0,
           "accommodation": false,
           "name_score": 1.0,
-          "locality_match": true,
+          "locality_match": false,
           "specific_place": false,
-          "score": 0.93
+          "score": 0.5
         },
         {
           "name": null,
@@ -2958,23 +2969,23 @@
           "score": 1.0
         },
         {
-          "name": "Grand Hotel Tremezzo Palace",
-          "address": "Grand Hotel Tremezzo Palace, Azzano, Como, Italy",
-          "city": "Azzano",
-          "district": "Mezzegra",
+          "name": "Grand Hotel di Como",
+          "address": "Grand Hotel di Como, Como, Italy",
+          "city": "Como",
+          "district": "Como",
           "state": "Lombardy",
           "coordinates": [
-            9.2124,
-            45.9812
+            9.0724,
+            45.8339
           ],
           "result_type": "amenity",
           "category": null,
-          "confidence": 0.225,
+          "confidence": 0,
           "accommodation": false,
-          "name_score": 0.8,
+          "name_score": 0.667,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.82
+          "score": 0.72
         },
         {
           "name": "Grand Hotel Cadenabbia",
@@ -3015,23 +3026,42 @@
           "score": 0.68
         },
         {
-          "name": "Grand Hotel di Como",
-          "address": "Grand Hotel di Como, Como, Italy",
-          "city": "Como",
-          "district": "Como",
+          "name": "Grand Hotel Tremezzo Palace",
+          "address": "Grand Hotel Tremezzo Palace, Azzano, Como, Italy",
+          "city": "Azzano",
+          "district": "Mezzegra",
           "state": "Lombardy",
           "coordinates": [
-            9.0724,
-            45.8339
+            9.2124,
+            45.9812
           ],
           "result_type": "amenity",
           "category": null,
-          "confidence": 0,
+          "confidence": 0.225,
           "accommodation": false,
-          "name_score": 0.5,
-          "locality_match": true,
+          "name_score": 0.8,
+          "locality_match": false,
           "specific_place": true,
-          "score": 0.595
+          "score": 0.64
+        },
+        {
+          "name": "Grand Hotel Villa Serbelloni",
+          "address": "Grand Hotel Villa Serbelloni, Via Roma, 1, 22021 Bellagio CO, Italy",
+          "city": "Bellagio",
+          "district": "Bellagio",
+          "state": "Lombardy",
+          "coordinates": [
+            9.2611634,
+            45.9888271
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 0.667,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.57
         },
         {
           "name": "Grand Hotel Imperiale",
@@ -3108,25 +3138,6 @@
           "locality_match": false,
           "specific_place": true,
           "score": 0.57
-        },
-        {
-          "name": "Grand Hotel Brunate",
-          "address": "Grand Hotel Brunate, Via Attilio Pirotta, 22034 Brunate CO, Italy",
-          "city": "Brunate",
-          "district": "Carescione",
-          "state": "Lombardy",
-          "coordinates": [
-            9.0950844,
-            45.8177935
-          ],
-          "result_type": "amenity",
-          "category": "tourism.sights",
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.667,
-          "locality_match": false,
-          "specific_place": true,
-          "score": 0.54
         }
       ],
       "errors": []
@@ -3155,10 +3166,12 @@
         "bristol, Poland"
       ],
       "locality_hints": [
-        "Warsaw"
+        "Warsaw",
+        "Zakopane",
+        "Krakow"
       ],
-      "strong_match": true,
-      "ambiguous": false,
+      "strong_match": false,
+      "ambiguous": true,
       "candidates": [
         {
           "name": "Hotel Bristol",
@@ -3178,6 +3191,25 @@
           "locality_match": true,
           "specific_place": true,
           "score": 1.0
+        },
+        {
+          "name": "Bristol",
+          "address": "Bristol, Bulwary Słowackiego 9, 34-500 Zakopane, Poland",
+          "city": "Zakopane",
+          "district": "Koziniec",
+          "state": "Lesser Poland Voivodeship",
+          "coordinates": [
+            19.9704707,
+            49.2898066
+          ],
+          "result_type": "amenity",
+          "category": "building",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 1.0,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.97
         },
         {
           "name": "Hotel Bristol",
@@ -3268,25 +3300,6 @@
           "result_type": "amenity",
           "category": null,
           "confidence": 1,
-          "accommodation": false,
-          "name_score": 1.0,
-          "locality_match": false,
-          "specific_place": true,
-          "score": 0.79
-        },
-        {
-          "name": "Bristol",
-          "address": "Bristol, Bulwary Słowackiego 9, 34-500 Zakopane, Poland",
-          "city": "Zakopane",
-          "district": "Koziniec",
-          "state": "Lesser Poland Voivodeship",
-          "coordinates": [
-            19.9704707,
-            49.2898066
-          ],
-          "result_type": "amenity",
-          "category": "building",
-          "confidence": 0,
           "accommodation": false,
           "name_score": 1.0,
           "locality_match": false,
@@ -4252,15 +4265,20 @@
     "country": "Switzerland",
     "continent": "Europe",
     "geocoding_preview": {
-      "query": "Hotel Villa Honegg, Switzerland",
+      "query": "Hotel Villa Honegg, Zurich, Switzerland",
       "queries": [
+        "Hotel Villa Honegg, Zurich, Switzerland",
+        "hotel villa honegg, Zurich, Switzerland",
+        "villa honegg, Zurich, Switzerland",
         "Hotel Villa Honegg, Switzerland",
         "hotel villa honegg, Switzerland",
         "villa honegg, Switzerland"
       ],
-      "locality_hints": [],
-      "strong_match": true,
-      "ambiguous": false,
+      "locality_hints": [
+        "Zurich"
+      ],
+      "strong_match": false,
+      "ambiguous": true,
       "candidates": [
         {
           "name": "Hotel Villa Honegg",
@@ -4301,25 +4319,6 @@
           "score": 0.79
         },
         {
-          "name": "Helilandeplatz Villa Honegg",
-          "address": "Helilandeplatz Villa Honegg, Bürgenstockstrasse, 6373 Ennetbürgen, Switzerland",
-          "city": "Ennetbürgen",
-          "district": "Ennetbürgen",
-          "state": "Nidwalden",
-          "coordinates": [
-            8.4037977,
-            46.9955219
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.8,
-          "locality_match": false,
-          "specific_place": true,
-          "score": 0.64
-        },
-        {
           "name": "Honegg",
           "address": "Honegg, 3619 Eriz, Switzerland",
           "city": "Eriz",
@@ -4333,10 +4332,10 @@
           "category": "natural.mountain.peak",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.667,
+          "name_score": 1.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.54
+          "score": 0.79
         },
         {
           "name": "Honegg",
@@ -4352,10 +4351,10 @@
           "category": "public_transport.bus",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.667,
+          "name_score": 1.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.54
+          "score": 0.79
         },
         {
           "name": "Honegg",
@@ -4371,10 +4370,10 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.667,
+          "name_score": 1.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.54
+          "score": 0.79
         },
         {
           "name": "Honegg",
@@ -4390,10 +4389,10 @@
           "category": "public_transport.bus",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.667,
+          "name_score": 1.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.54
+          "score": 0.79
         },
         {
           "name": "Honegg",
@@ -4409,10 +4408,10 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.667,
+          "name_score": 1.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.54
+          "score": 0.79
         },
         {
           "name": "Honegg",
@@ -4428,10 +4427,10 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.667,
+          "name_score": 1.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.54
+          "score": 0.79
         },
         {
           "name": "Honegg",
@@ -4442,6 +4441,25 @@
           "coordinates": [
             7.5391117,
             46.7394987
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.79
+        },
+        {
+          "name": "Helilandeplatz Villa Honegg",
+          "address": "Helilandeplatz Villa Honegg, Bürgenstockstrasse, 6373 Ennetbürgen, Switzerland",
+          "city": "Ennetbürgen",
+          "district": "Ennetbürgen",
+          "state": "Nidwalden",
+          "coordinates": [
+            8.4037977,
+            46.9955219
           ],
           "result_type": "amenity",
           "category": null,
@@ -4489,11 +4507,31 @@
         "keemala phuket, Thailand"
       ],
       "locality_hints": [
-        "Phuket"
+        "Phuket",
+        "Kamala"
       ],
-      "strong_match": true,
-      "ambiguous": false,
+      "strong_match": false,
+      "ambiguous": true,
       "candidates": [
+        {
+          "name": "Keemala",
+          "address": "Keemala, Phra Barami Road, Kamala, 83150, Thailand",
+          "city": "Kamala",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            98.2788779,
+            7.9431911
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.23076923076923078,
+          "accommodation": true,
+          "name_score": 1.0,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 1.0
+        },
         {
           "name": "Keemala",
           "address": "Keemala, Kathu, Thailand",
@@ -4512,25 +4550,6 @@
           "locality_match": true,
           "specific_place": true,
           "score": 0.97
-        },
-        {
-          "name": "Keemala",
-          "address": "Keemala, Phra Barami Road, Kamala, 83150, Thailand",
-          "city": "Kamala",
-          "district": null,
-          "state": null,
-          "coordinates": [
-            98.2788779,
-            7.9431911
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0.23076923076923078,
-          "accommodation": true,
-          "name_score": 1.0,
-          "locality_match": false,
-          "specific_place": true,
-          "score": 0.82
         },
         {
           "name": "Phuket City Municipality",
@@ -4618,28 +4637,9 @@
         "Nice",
         "French Riviera"
       ],
-      "strong_match": false,
-      "ambiguous": true,
+      "strong_match": true,
+      "ambiguous": false,
       "candidates": [
-        {
-          "name": "Le Méridien Nice",
-          "address": "Le Méridien Nice, Avenue Gustave V, 06000 Nice, France",
-          "city": "Nice",
-          "district": "Nice",
-          "state": "Provence-Alpes-Côte d'Azur",
-          "coordinates": [
-            7.2659583,
-            43.6952803
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
-        },
         {
           "name": "Hôtel Negresco",
           "address": "Hôtel Negresco, Rue du Commandant Berretta, 06000 Nice, France",
@@ -4654,29 +4654,10 @@
           "category": "accommodation.hotel",
           "confidence": 0,
           "accommodation": true,
-          "name_score": 0.667,
+          "name_score": 1.0,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.75
-        },
-        {
-          "name": "Nice Le Ray",
-          "address": "Nice Le Ray, Boulevard Gorbella, 06100 Nice, France",
-          "city": "Nice",
-          "district": "Nice",
-          "state": "Provence-Alpes-Côte d'Azur",
-          "coordinates": [
-            7.2561655,
-            43.7251128
-          ],
-          "result_type": "amenity",
-          "category": "service.post.office",
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.72
+          "score": 1.0
         },
         {
           "name": "Hôtel Negresco",
@@ -4692,10 +4673,67 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.667,
+          "name_score": 1.0,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.72
+          "score": 0.97
+        },
+        {
+          "name": "Nice",
+          "address": "Nice, PAC, France",
+          "city": "Nice",
+          "district": null,
+          "state": "Provence-Alpes-Côte d'Azur",
+          "coordinates": [
+            7.2683912,
+            43.7009358
+          ],
+          "result_type": "city",
+          "category": "administrative",
+          "confidence": 0.25,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": true,
+          "specific_place": false,
+          "score": 0.68
+        },
+        {
+          "name": "Le Méridien Nice",
+          "address": "Le Méridien Nice, Avenue Gustave V, 06000 Nice, France",
+          "city": "Nice",
+          "district": "Nice",
+          "state": "Provence-Alpes-Côte d'Azur",
+          "coordinates": [
+            7.2659583,
+            43.6952803
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 0.5,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.625
+        },
+        {
+          "name": "Nice Le Ray",
+          "address": "Nice Le Ray, Boulevard Gorbella, 06100 Nice, France",
+          "city": "Nice",
+          "district": "Nice",
+          "state": "Provence-Alpes-Côte d'Azur",
+          "coordinates": [
+            7.2561655,
+            43.7251128
+          ],
+          "result_type": "amenity",
+          "category": "service.post.office",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.595
         },
         {
           "name": "Le Croque Bedaine Nice",
@@ -4711,10 +4749,10 @@
           "category": "catering.bar",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.571,
+          "name_score": 0.4,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.648
+          "score": 0.52
         },
         {
           "name": "Le Goût de Nice",
@@ -4730,10 +4768,10 @@
           "category": "commercial",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.571,
+          "name_score": 0.4,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.648
+          "score": 0.52
         },
         {
           "name": "Le barbier de Nice",
@@ -4749,10 +4787,10 @@
           "category": "commercial;service.beauty.hairdresser",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.571,
+          "name_score": 0.4,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.648
+          "score": 0.52
         },
         {
           "name": "Poste Nice-Le Ray",
@@ -4768,10 +4806,10 @@
           "category": "building",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.571,
+          "name_score": 0.4,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.648
+          "score": 0.52
         },
         {
           "name": "Eurofins Labazur Nice Le Ray",
@@ -4787,29 +4825,10 @@
           "category": "healthcare",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.5,
+          "name_score": 0.333,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.595
-        },
-        {
-          "name": "Carrefour Market Nice Le Ray",
-          "address": "Carrefour Market Nice Le Ray, 52 Boulevard Gorbella, 06100 Nice, France",
-          "city": "Nice",
-          "district": "Nice",
-          "state": "Provence-Alpes-Côte d'Azur",
-          "coordinates": [
-            7.2566381,
-            43.7228128
-          ],
-          "result_type": "amenity",
-          "category": "commercial.supermarket",
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.5,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.595
+          "score": 0.47
         }
       ],
       "errors": []
@@ -4901,185 +4920,57 @@
   {
     "url": "https://www.duchessofneverland.com/home/miramonti-boutique-hotel-review",
     "title": "Miramonti Boutique Hotel Review: Getaway to the Dolomites",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a5ffc82c21bf1de437d3c4/1793904072920/Shared%2Bfrom%2BLightroom%2Bmobile%2B%25288%2529.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a5ffc82c21bf1de437d3c4/1796566926299/Shared%2Bfrom%2BLightroom%2Bmobile%2B%25288%2529.jpg?format=300w",
     "category": "hotel",
     "metadata": [
       "Italy",
       "Hotel reviews",
       "spa & welness",
       "Weekend getaway",
-      "europe"
+      "europe",
+      "Dolomites"
     ],
     "country": "Italy",
     "continent": "Europe",
     "geocoding_preview": {
-      "query": "Miramonti Boutique Hotel, Dolomites, Italy",
+      "query": "Miramonti Boutique Hotel, Merano, Italy",
       "queries": [
+        "Miramonti Boutique Hotel, Merano, Italy",
         "Miramonti Boutique Hotel, Dolomites, Italy",
+        "miramonti boutique hotel, Merano, Italy",
         "miramonti boutique hotel, Dolomites, Italy",
+        "miramonti boutique, Merano, Italy",
         "miramonti boutique, Dolomites, Italy",
         "Miramonti Boutique Hotel, Italy",
         "miramonti boutique hotel, Italy",
         "miramonti boutique, Italy"
       ],
       "locality_hints": [
-        "Dolomites",
-        "Miramonti"
+        "Merano",
+        "Miramonti",
+        "Dolomites"
       ],
       "strong_match": false,
-      "ambiguous": true,
+      "ambiguous": false,
       "candidates": [
         {
-          "name": "Hotel Miramonti",
-          "address": "Hotel Miramonti, Via Caserma Lucana, 30, 85100 Potenza PZ, Italy",
-          "city": "Potenza",
-          "district": "Potenza",
-          "state": "Basilicata",
+          "name": "Miramonti",
+          "address": "Sesto Fiorentino, Miramonti, Firenze, Italy",
+          "city": "Miramonti",
+          "district": "Sesto Fiorentino",
+          "state": "Tuscany",
           "coordinates": [
-            15.8048222,
-            40.6397777
+            11.26497,
+            43.86258
           ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.667,
+          "result_type": "city",
+          "category": null,
+          "confidence": 0.33333333333333337,
+          "accommodation": false,
+          "name_score": 1.0,
           "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
-        },
-        {
-          "name": "Hotel Miramonti",
-          "address": "Hotel Miramonti, Via Cinque Martiri, 17057 Calizzano SV, Italy",
-          "city": "Calizzano",
-          "district": "Borgo",
-          "state": "Liguria",
-          "coordinates": [
-            8.1153332,
-            44.2362653
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
-        },
-        {
-          "name": "Hotel Miramonti",
-          "address": "Hotel Miramonti, Strada di Molins, 10, 38036 Vigo di Fassa - Vich TN, Italy",
-          "city": "Vigo di Fassa - Vich",
-          "district": null,
-          "state": "Trentino – Alto Adige/Südtirol",
-          "coordinates": [
-            11.6679986,
-            46.4193009
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
-        },
-        {
-          "name": "Hotel Miramonti",
-          "address": "Hotel Miramonti, Strada Rio Secco, 10054 Claviere TO, Italy",
-          "city": "Claviere",
-          "district": null,
-          "state": "Piedmont",
-          "coordinates": [
-            6.7463906,
-            44.9378993
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
-        },
-        {
-          "name": "Hotel Miramonti",
-          "address": "Hotel Miramonti, Piazza Derna, 238, 10154 Turin TO, Italy",
-          "city": "Turin",
-          "district": "Turin",
-          "state": "Piedmont",
-          "coordinates": [
-            7.700658,
-            45.1017407
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
-        },
-        {
-          "name": "Hotel Miramonti",
-          "address": "Hotel Miramonti, Via alle Fonti, 5/6, 24037 Rota d'Imagna BG, Italy",
-          "city": "Rota d'Imagna",
-          "district": "Rota D'Imagna",
-          "state": "Lombardy",
-          "coordinates": [
-            9.5131614,
-            45.8302266
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
-        },
-        {
-          "name": "Hotel Miramonti",
-          "address": "Hotel Miramonti, Via Guglielmo Marconi, 3, 36015 Schio VI, Italy",
-          "city": "Schio",
-          "district": "Schio",
-          "state": "Veneto",
-          "coordinates": [
-            11.3585327,
-            45.7127393
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
-        },
-        {
-          "name": "Hotel Miramonti",
-          "address": "Hotel Miramonti, strada Provinciale 43, 64047 Pietracamela TE, Italy",
-          "city": "Pietracamela",
-          "district": "Prati bassi",
-          "state": "Abruzzo",
-          "coordinates": [
-            13.5554504,
-            42.5052905
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
+          "specific_place": false,
+          "score": 0.93
         },
         {
           "name": "Hotel Miramonti",
@@ -5095,29 +4986,162 @@
           "category": "accommodation.hotel",
           "confidence": 0,
           "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
+          "name_score": 1.0,
+          "locality_match": false,
           "specific_place": true,
-          "score": 0.75
+          "score": 0.82
         },
         {
-          "name": "Miramonti",
-          "address": "Miramonti, Via Maciles, 33028 Tolmezzo UD, Italy",
-          "city": "Tolmezzo",
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Streda de Costa, 38036 Canazei TN, Italy",
+          "city": "Canazei",
           "district": null,
-          "state": "Friuli – Venezia Giulia",
+          "state": "Trentino – Alto Adige/Südtirol",
           "coordinates": [
-            13.057861,
-            46.4303033
+            11.7880964,
+            46.4589581
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.18181818181818182,
+          "accommodation": true,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.82
+        },
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Strada Provinciale 86 di Rabbi, 38027 San Bernardo TN, Italy",
+          "city": "San Bernardo",
+          "district": null,
+          "state": "Trentino – Alto Adige/Südtirol",
+          "coordinates": [
+            10.8482671,
+            46.3994983
           ],
           "result_type": "amenity",
           "category": "accommodation.hotel",
           "confidence": 0,
           "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
+          "name_score": 1.0,
+          "locality_match": false,
           "specific_place": true,
-          "score": 0.75
+          "score": 0.82
+        },
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Strada di Molins, 10, 38036 Vigo di Fassa - Vich TN, Italy",
+          "city": "Vigo di Fassa - Vich",
+          "district": null,
+          "state": "Trentino – Alto Adige/Südtirol",
+          "coordinates": [
+            11.6679986,
+            46.4193009
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.82
+        },
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Strada Daméz, 42, 39036 Badia - Abtei BZ, Italy",
+          "city": "Badia - Abtei",
+          "district": "Pedraces - Pedratsches",
+          "state": "Trentino – Alto Adige/Südtirol",
+          "coordinates": [
+            11.8958889,
+            46.6036439
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.82
+        },
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Via Cima Tosa, 38086 Pinzolo TN, Italy",
+          "city": "Pinzolo",
+          "district": null,
+          "state": "Trentino – Alto Adige/Südtirol",
+          "coordinates": [
+            10.8253305,
+            46.2322546
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.82
+        },
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Via Trieste, 32020 Falcade BL, Italy",
+          "city": "Falcade",
+          "district": "Marmolada",
+          "state": "Veneto",
+          "coordinates": [
+            11.8806927,
+            46.3632776
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.82
+        },
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Via Caserma Lucana, 30, 85100 Potenza PZ, Italy",
+          "city": "Potenza",
+          "district": "Potenza",
+          "state": "Basilicata",
+          "coordinates": [
+            15.8048222,
+            40.6397777
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.82
+        },
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Via Cinque Martiri, 17057 Calizzano SV, Italy",
+          "city": "Calizzano",
+          "district": "Borgo",
+          "state": "Liguria",
+          "coordinates": [
+            8.1153332,
+            44.2362653
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 1.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.82
         }
       ],
       "errors": []
@@ -5364,10 +5388,29 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.667,
+          "name_score": 0.571,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.54
+          "score": 0.468
+        },
+        {
+          "name": "Ebene Only",
+          "address": "Ebene Only, PW, Mauritius",
+          "city": null,
+          "district": null,
+          "state": "Plaines Wilhems",
+          "coordinates": [
+            57.497139,
+            -20.241186
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.333,
+          "locality_match": false,
+          "specific_place": false,
+          "score": 0.25
         },
         {
           "name": "Le Tekoma",
@@ -5383,10 +5426,10 @@
           "category": "accommodation.hotel",
           "confidence": 0,
           "accommodation": true,
-          "name_score": 0.4,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.37
+          "score": 0.07
         },
         {
           "name": "Le Macoua",
@@ -5402,10 +5445,10 @@
           "category": "accommodation.guest_house",
           "confidence": 0,
           "accommodation": true,
-          "name_score": 0.4,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.37
+          "score": 0.07
         },
         {
           "name": "Le Pouce",
@@ -5421,10 +5464,10 @@
           "category": "natural.mountain.peak",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.4,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.34
+          "score": 0.04
         },
         {
           "name": "Le Tekoma",
@@ -5440,10 +5483,10 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.4,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.34
+          "score": 0.04
         },
         {
           "name": "Le Baudelaire",
@@ -5459,10 +5502,10 @@
           "category": "catering.restaurant",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.4,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.34
+          "score": 0.04
         },
         {
           "name": "Le Whatever",
@@ -5478,29 +5521,10 @@
           "category": "catering.restaurant",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.4,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.34
-        },
-        {
-          "name": "Le Bougainvillle",
-          "address": "Le Bougainvillle, Coastal Road, Flic en Flac VCA, Mauritius",
-          "city": "Flic en Flac VCA",
-          "district": null,
-          "state": "Black River",
-          "coordinates": [
-            57.3649491,
-            -20.2833896
-          ],
-          "result_type": "amenity",
-          "category": "catering.restaurant",
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.4,
-          "locality_match": false,
-          "specific_place": true,
-          "score": 0.34
+          "score": 0.04
         }
       ],
       "errors": []
@@ -5783,10 +5807,29 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.667,
+          "name_score": 0.5,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.54
+          "score": 0.415
+        },
+        {
+          "name": "Jadis",
+          "address": "Jadis, Royal Park Avenue, Arsenal VCA, Mauritius",
+          "city": "Arsenal VCA",
+          "district": null,
+          "state": "Pamplemousses",
+          "coordinates": [
+            57.5134579,
+            -20.1005954
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.07
         },
         {
           "name": "Le Tekoma",
@@ -5802,10 +5845,10 @@
           "category": "accommodation.hotel",
           "confidence": 0,
           "accommodation": true,
-          "name_score": 0.5,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.445
+          "score": 0.07
         },
         {
           "name": "Le Macoua",
@@ -5821,10 +5864,48 @@
           "category": "accommodation.guest_house",
           "confidence": 0,
           "accommodation": true,
-          "name_score": 0.5,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.445
+          "score": 0.07
+        },
+        {
+          "name": "Le Cardinal Exclusive Resort",
+          "address": "Le Cardinal Exclusive Resort, PA, Mauritius",
+          "city": null,
+          "district": null,
+          "state": "Pamplemousses",
+          "coordinates": [
+            57.54721,
+            -20.03011
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
+        },
+        {
+          "name": "Jadis",
+          "address": "Jadis, Turtle Bay, PA, Mauritius",
+          "city": null,
+          "district": null,
+          "state": "Pamplemousses",
+          "coordinates": [
+            57.513385,
+            -20.099983
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
         },
         {
           "name": "Le Palmiste Resort & Spa",
@@ -5840,10 +5921,10 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.5,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.415
+          "score": 0.04
         },
         {
           "name": "Le Palmiste Resort and Spa",
@@ -5859,86 +5940,29 @@
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.5,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.415
+          "score": 0.04
         },
         {
-          "name": "Le Palmiste Resort & Spa Mauritius",
-          "address": "Le Palmiste Resort & Spa Mauritius, PA, Mauritius",
+          "name": "Le Preskil Beach Resort",
+          "address": "Le Preskil Beach Resort, GP, Mauritius",
           "city": null,
           "district": null,
-          "state": "Pamplemousses",
+          "state": "Grand Port",
           "coordinates": [
-            57.52373,
-            -20.05093
+            57.7071,
+            -20.4045
           ],
           "result_type": "amenity",
           "category": null,
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.5,
+          "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.415
-        },
-        {
-          "name": "Le Pouce",
-          "address": "Le Pouce, La Laura – Malenga VCA, Mauritius",
-          "city": "La Laura – Malenga VCA",
-          "district": null,
-          "state": "Moka",
-          "coordinates": [
-            57.5288172,
-            -20.1981131
-          ],
-          "result_type": "amenity",
-          "category": "natural.mountain.peak",
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.5,
-          "locality_match": false,
-          "specific_place": true,
-          "score": 0.415
-        },
-        {
-          "name": "Le Tekoma",
-          "address": "Le Tekoma, Anse Ally, Rodrigues, Grande Montagne, Mauritius",
-          "city": "Grande Montagne",
-          "district": null,
-          "state": null,
-          "coordinates": [
-            63.496653,
-            -19.696291
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.5,
-          "locality_match": false,
-          "specific_place": true,
-          "score": 0.415
-        },
-        {
-          "name": "Le Baudelaire",
-          "address": "Le Baudelaire, 30, Julius Nyerere Avenue, Beau Bassin / Rose Hill, Mauritius",
-          "city": "Beau Bassin / Rose Hill",
-          "district": "Town of Beau-Bassin / Rose Hill, Ward 3",
-          "state": "Plaines Wilhems",
-          "coordinates": [
-            57.4781183,
-            -20.2428046
-          ],
-          "result_type": "amenity",
-          "category": "catering.restaurant",
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.5,
-          "locality_match": false,
-          "specific_place": true,
-          "score": 0.415
+          "score": 0.04
         }
       ],
       "errors": []
@@ -6196,16 +6220,20 @@
     "country": "Switzerland",
     "continent": "Europe",
     "geocoding_preview": {
-      "query": "The Dolder Grand Hotel Zurich, Zurich, Switzerland",
+      "query": "The Dolder Grand Hotel Zurich, Adelboden, Switzerland",
       "queries": [
+        "The Dolder Grand Hotel Zurich, Adelboden, Switzerland",
         "The Dolder Grand Hotel Zurich, Zurich, Switzerland",
+        "the dolder grand hotel zurich, Adelboden, Switzerland",
         "the dolder grand hotel zurich, Zurich, Switzerland",
+        "the dolder grand zurich, Adelboden, Switzerland",
         "the dolder grand zurich, Zurich, Switzerland",
         "The Dolder Grand Hotel Zurich, Switzerland",
         "the dolder grand hotel zurich, Switzerland",
         "the dolder grand zurich, Switzerland"
       ],
       "locality_hints": [
+        "Adelboden",
         "Zurich"
       ],
       "strong_match": true,
@@ -6248,6 +6276,25 @@
           "locality_match": true,
           "specific_place": false,
           "score": 0.555
+        },
+        {
+          "name": "Adelboden",
+          "address": "Adelboden, BE, Switzerland",
+          "city": "Adelboden",
+          "district": null,
+          "state": "Bern",
+          "coordinates": [
+            7.5587618,
+            46.4927213
+          ],
+          "result_type": "city",
+          "category": "administrative",
+          "confidence": 0.25,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": true,
+          "specific_place": false,
+          "score": 0.18
         }
       ],
       "errors": []
@@ -6276,8 +6323,8 @@
       ],
       "locality_hints": [
         "Edinburgh",
-        "Scotland",
-        "Castle"
+        "Castle",
+        "Scotland"
       ],
       "strong_match": true,
       "ambiguous": false,
@@ -6300,25 +6347,6 @@
           "locality_match": true,
           "specific_place": true,
           "score": 0.97
-        },
-        {
-          "name": "Brighouse Bay Compressor Station",
-          "address": "Brighouse Bay Compressor Station, Brighouse Bay, Dumfries and Galloway, DG6 4TR, United Kingdom",
-          "city": null,
-          "district": null,
-          "state": "Scotland",
-          "coordinates": [
-            -4.109138,
-            54.788291
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.0,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.22
         },
         {
           "name": "Queen's Bay Crescent",
@@ -6359,6 +6387,25 @@
           "score": 0.18
         },
         {
+          "name": "Brighouse Bay Compressor Station",
+          "address": "Brighouse Bay Compressor Station, Brighouse Bay, Dumfries and Galloway, DG6 4TR, United Kingdom",
+          "city": null,
+          "district": null,
+          "state": "Scotland",
+          "coordinates": [
+            -4.109138,
+            54.788291
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.04
+        },
+        {
           "name": "East Bay",
           "address": "East Bay, Fife, KY11 1JX, United Kingdom",
           "city": null,
@@ -6375,26 +6422,7 @@
           "name_score": 0.0,
           "locality_match": true,
           "specific_place": false,
-          "score": 0.18
-        },
-        {
-          "name": "Swansea Bay Cycle Path",
-          "address": "Swansea Bay Cycle Path, Castle, SA1 1PQ, United Kingdom",
-          "city": "Castle",
-          "district": "Castle Community",
-          "state": "Wales",
-          "coordinates": [
-            -3.934111,
-            51.618479
-          ],
-          "result_type": "street",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.0,
-          "locality_match": true,
-          "specific_place": false,
-          "score": 0.18
+          "score": 0.0
         },
         {
           "name": "Brighouse Bay Compressor Station",
@@ -6413,7 +6441,26 @@
           "name_score": 0.0,
           "locality_match": true,
           "specific_place": false,
-          "score": 0.18
+          "score": 0.0
+        },
+        {
+          "name": "Swansea Bay Cycle Path",
+          "address": "Swansea Bay Cycle Path, Castle, SA1 1PQ, United Kingdom",
+          "city": "Castle",
+          "district": "Castle Community",
+          "state": "Wales",
+          "coordinates": [
+            -3.934111,
+            51.618479
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": true,
+          "specific_place": false,
+          "score": -0.07
         },
         {
           "name": "Rest Bay Cafe Bar",
@@ -6432,7 +6479,7 @@
           "name_score": 0.0,
           "locality_match": false,
           "specific_place": true,
-          "score": 0.04
+          "score": -0.21
         },
         {
           "name": "Bay View",
@@ -6451,7 +6498,7 @@
           "name_score": 0.0,
           "locality_match": false,
           "specific_place": false,
-          "score": 0.0
+          "score": -0.25
         },
         {
           "name": "Bay Close",
@@ -6470,7 +6517,7 @@
           "name_score": 0.0,
           "locality_match": false,
           "specific_place": false,
-          "score": 0.0
+          "score": -0.25
         }
       ],
       "errors": []
@@ -6493,12 +6540,16 @@
       "query": "Newport Bay Club, Paris, France",
       "queries": [
         "Newport Bay Club, Paris, France",
+        "Newport Bay Club, Chessy, France",
         "newport bay club, Paris, France",
+        "newport bay club, Chessy, France",
         "Newport Bay Club, France",
         "newport bay club, France"
       ],
       "locality_hints": [
-        "Paris"
+        "Paris",
+        "Chessy",
+        "Marne-la-Vallee"
       ],
       "strong_match": true,
       "ambiguous": false,
@@ -6593,10 +6644,10 @@
           "category": "catering.cafe",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.286,
+          "name_score": 0.333,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.434
+          "score": 0.47
         },
         {
           "name": "Le Club by Maison Blanche",
@@ -6612,10 +6663,10 @@
           "category": "commercial",
           "confidence": 0,
           "accommodation": false,
-          "name_score": 0.286,
+          "name_score": 0.333,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.434
+          "score": 0.47
         },
         {
           "name": "Matcha Club",
@@ -6637,6 +6688,44 @@
           "score": 0.34
         },
         {
+          "name": "Le Club By La Chamade",
+          "address": "Le Club By La Chamade, 90 Route de la Plagne, 74110 Morzine, France",
+          "city": "Morzine",
+          "district": "La Villaz-Merlin-Devant",
+          "state": "Auvergne-Rhône-Alpes",
+          "coordinates": [
+            6.703353,
+            46.1821911
+          ],
+          "result_type": "amenity",
+          "category": "catering.bar",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.4,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.34
+        },
+        {
+          "name": "Le Wien Club by D",
+          "address": "Le Wien Club by D, Rue des Pénitents Blancs, 84480 Bonnieux, France",
+          "city": "Bonnieux",
+          "district": "Bonnieux",
+          "state": "Provence-Alpes-Côte d'Azur",
+          "coordinates": [
+            5.3079616,
+            43.8232017
+          ],
+          "result_type": "amenity",
+          "category": "catering.restaurant",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.333,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.29
+        },
+        {
           "name": "Club Amiral by Forest Hill",
           "address": "Club Amiral by Forest Hill, 40 Avenue du Maréchal de Lattre de Tassigny, 92360 Meudon, France",
           "city": "Meudon",
@@ -6654,44 +6743,6 @@
           "locality_match": false,
           "specific_place": true,
           "score": 0.254
-        },
-        {
-          "name": "Paris",
-          "address": "Paris, France",
-          "city": "Paris",
-          "district": "Paris",
-          "state": "Ile-de-France",
-          "coordinates": [
-            2.320041,
-            48.8588897
-          ],
-          "result_type": "suburb",
-          "category": "administrative",
-          "confidence": 0.25,
-          "accommodation": false,
-          "name_score": 0.0,
-          "locality_match": true,
-          "specific_place": false,
-          "score": 0.18
-        },
-        {
-          "name": "Paris",
-          "address": "Paris, IDF, France",
-          "city": "Paris",
-          "district": null,
-          "state": "Ile-de-France",
-          "coordinates": [
-            2.3483915,
-            48.8534951
-          ],
-          "result_type": "city",
-          "category": "administrative",
-          "confidence": 0.25,
-          "accommodation": false,
-          "name_score": 0.0,
-          "locality_match": true,
-          "specific_place": false,
-          "score": 0.18
         }
       ],
       "errors": []
@@ -6841,63 +6892,6 @@
           "score": 0.97
         },
         {
-          "name": "The Benjamin Franklin",
-          "address": "The Benjamin Franklin, 11 Strand, London, WC2N 5HR, United Kingdom",
-          "city": "City of Westminster",
-          "district": null,
-          "state": "England",
-          "coordinates": [
-            -0.1257393,
-            51.5081419
-          ],
-          "result_type": "amenity",
-          "category": "catering.pub",
-          "confidence": 0.15,
-          "accommodation": false,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.72
-        },
-        {
-          "name": "The Peninsula London",
-          "address": "The Peninsula London, 1 Grosvenor Place, London, SW1X 7HJ, United Kingdom",
-          "city": "City of Westminster",
-          "district": null,
-          "state": "England",
-          "coordinates": [
-            -0.1515746,
-            51.5015128
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.5,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.625
-        },
-        {
-          "name": "The Ritz London",
-          "address": "The Ritz London, 150 Piccadilly, London, W1J 9BR, United Kingdom",
-          "city": "City of Westminster",
-          "district": "St. James's",
-          "state": "England",
-          "coordinates": [
-            -0.1414246,
-            51.5071911
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.5,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.625
-        },
-        {
           "name": "The Pelham London",
           "address": "The Pelham London, 15 Cromwell Place, London, SW7 2JX, United Kingdom",
           "city": "Greater London",
@@ -6936,44 +6930,6 @@
           "score": 0.595
         },
         {
-          "name": "The Peninsula London",
-          "address": "The Peninsula London, 1 Grosvenor Place, Knightsbridge, London, SW7 1BS, United Kingdom",
-          "city": "City of Westminster",
-          "district": "Westminster",
-          "state": "England",
-          "coordinates": [
-            -0.152013,
-            51.501575
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.5,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.595
-        },
-        {
-          "name": "The London Library",
-          "address": "The London Library, 14 St James's Square, London, SW1Y 4LG, United Kingdom",
-          "city": "City of Westminster",
-          "district": "St. James's",
-          "state": "England",
-          "coordinates": [
-            -0.1369285,
-            51.5073196
-          ],
-          "result_type": "amenity",
-          "category": "education.library",
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.5,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.595
-        },
-        {
           "name": "The London Dungeon",
           "address": "The London Dungeon, The Queen's Walk, London, SE1 7PB, United Kingdom",
           "city": "Greater London",
@@ -6991,6 +6947,101 @@
           "locality_match": true,
           "specific_place": true,
           "score": 0.595
+        },
+        {
+          "name": "The Benjamin Franklin",
+          "address": "The Benjamin Franklin, 11 Strand, London, WC2N 5HR, United Kingdom",
+          "city": "City of Westminster",
+          "district": null,
+          "state": "England",
+          "coordinates": [
+            -0.1257393,
+            51.5081419
+          ],
+          "result_type": "amenity",
+          "category": "catering.pub",
+          "confidence": 0.15,
+          "accommodation": false,
+          "name_score": 0.667,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.54
+        },
+        {
+          "name": "The Peninsula London",
+          "address": "The Peninsula London, 1 Grosvenor Place, London, SW1X 7HJ, United Kingdom",
+          "city": "City of Westminster",
+          "district": null,
+          "state": "England",
+          "coordinates": [
+            -0.1515746,
+            51.5015128
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 0.5,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.445
+        },
+        {
+          "name": "The Ritz London",
+          "address": "The Ritz London, 150 Piccadilly, London, W1J 9BR, United Kingdom",
+          "city": "City of Westminster",
+          "district": "St. James's",
+          "state": "England",
+          "coordinates": [
+            -0.1414246,
+            51.5071911
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0,
+          "accommodation": true,
+          "name_score": 0.5,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.445
+        },
+        {
+          "name": "The Peninsula London",
+          "address": "The Peninsula London, 1 Grosvenor Place, Knightsbridge, London, SW7 1BS, United Kingdom",
+          "city": "City of Westminster",
+          "district": "Westminster",
+          "state": "England",
+          "coordinates": [
+            -0.152013,
+            51.501575
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.415
+        },
+        {
+          "name": "The London Library",
+          "address": "The London Library, 14 St James's Square, London, SW1Y 4LG, United Kingdom",
+          "city": "City of Westminster",
+          "district": "St. James's",
+          "state": "England",
+          "coordinates": [
+            -0.1369285,
+            51.5073196
+          ],
+          "result_type": "amenity",
+          "category": "education.library",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.415
         }
       ],
       "errors": []
@@ -7027,7 +7078,7 @@
         "London",
         "Knightsbridge"
       ],
-      "strong_match": true,
+      "strong_match": false,
       "ambiguous": false,
       "candidates": [
         {
@@ -7045,47 +7096,9 @@
           "confidence": 0,
           "accommodation": true,
           "name_score": 1.0,
-          "locality_match": true,
+          "locality_match": false,
           "specific_place": true,
-          "score": 1.0
-        },
-        {
-          "name": "The London Hotel",
-          "address": "The London Hotel, 32 Sussex Gardens, London, W2 1UL, United Kingdom",
-          "city": "City of Westminster",
-          "district": "Westminster",
-          "state": "England",
-          "coordinates": [
-            -0.1688879,
-            51.5176955
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0.6488372093023256,
-          "accommodation": true,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.75
-        },
-        {
-          "name": "The London Hotel",
-          "address": "The London Hotel, 32 Sussex Gardens, Knightsbridge, London, SW7 1BS, United Kingdom",
-          "city": "City of Westminster",
-          "district": "Westminster",
-          "state": "England",
-          "coordinates": [
-            -0.168901,
-            51.517701
-          ],
-          "result_type": "amenity",
-          "category": null,
-          "confidence": 0.75,
-          "accommodation": false,
-          "name_score": 0.667,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.72
+          "score": 0.82
         },
         {
           "name": "Lanesborough Wing",
@@ -7145,44 +7158,6 @@
           "score": 0.625
         },
         {
-          "name": "The London Carlton Hotel",
-          "address": "The London Carlton Hotel, 120 Maida Vale, London, W9 1QA, United Kingdom",
-          "city": "City of Westminster",
-          "district": "Westminster",
-          "state": "England",
-          "coordinates": [
-            -0.1879135,
-            51.534273
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0.583953488372093,
-          "accommodation": true,
-          "name_score": 0.5,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.625
-        },
-        {
-          "name": "The Ritz London",
-          "address": "The Ritz London, 150 Piccadilly, London, W1J 9BR, United Kingdom",
-          "city": "City of Westminster",
-          "district": "St. James's",
-          "state": "England",
-          "coordinates": [
-            -0.1414246,
-            51.5071911
-          ],
-          "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
-          "name_score": 0.5,
-          "locality_match": true,
-          "specific_place": true,
-          "score": 0.625
-        },
-        {
           "name": "The Franklin London",
           "address": "The Franklin London, 24 Egerton Gardens, London, SW3 2DD, United Kingdom",
           "city": "Greater London",
@@ -7202,23 +7177,99 @@
           "score": 0.625
         },
         {
-          "name": "The Peninsula London",
-          "address": "The Peninsula London, 1 Grosvenor Place, London, SW1X 7HJ, United Kingdom",
-          "city": "City of Westminster",
-          "district": null,
+          "name": "The Wellesley Hotel London",
+          "address": "The Wellesley Hotel London, Belgravia, London, ENG, United Kingdom",
+          "city": "London",
+          "district": "Westminster",
           "state": "England",
           "coordinates": [
-            -0.1515746,
-            51.5015128
+            -0.15376,
+            51.50245
           ],
           "result_type": "amenity",
-          "category": "accommodation.hotel",
-          "confidence": 0,
-          "accommodation": true,
+          "category": null,
+          "confidence": 0.5086046511627907,
+          "accommodation": false,
           "name_score": 0.5,
           "locality_match": true,
           "specific_place": true,
-          "score": 0.625
+          "score": 0.595
+        },
+        {
+          "name": "The London Heliport",
+          "address": "The London Heliport, Bridges Court, London, SW11 3BE, United Kingdom",
+          "city": "Greater London",
+          "district": "London Borough of Wandsworth",
+          "state": "England",
+          "coordinates": [
+            -0.1789312,
+            51.4696435
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.595
+        },
+        {
+          "name": "The London Apprentice",
+          "address": "The London Apprentice, 62 Church Street, Isleworth, TW7 6BG, United Kingdom",
+          "city": "Greater London",
+          "district": "Hounslow",
+          "state": "England",
+          "coordinates": [
+            -0.3208071,
+            51.4710797
+          ],
+          "result_type": "amenity",
+          "category": "catering.pub",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.595
+        },
+        {
+          "name": "The London Dungeon",
+          "address": "The London Dungeon, The Queen's Walk, London, SE1 7PB, United Kingdom",
+          "city": "Greater London",
+          "district": "London Borough of Lambeth",
+          "state": "England",
+          "coordinates": [
+            -0.1192189,
+            51.5026002
+          ],
+          "result_type": "amenity",
+          "category": "tourism.attraction",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.595
+        },
+        {
+          "name": "The London Centre",
+          "address": "The London Centre, Gresham Street, City of London, EC2V 7HH, United Kingdom",
+          "city": "City of London",
+          "district": "City of London",
+          "state": "England",
+          "coordinates": [
+            -0.0928707,
+            51.5161194
+          ],
+          "result_type": "amenity",
+          "category": "entertainment.culture.gallery",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.595
         }
       ],
       "errors": []
