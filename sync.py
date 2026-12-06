@@ -1,4 +1,4 @@
-import json, re, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
+import html, json, re, time, urllib.request, urllib.parse, xml.etree.ElementTree as ET
 from pathlib import Path
 from html.parser import HTMLParser
 ROOT=Path(__file__).parent
@@ -22,7 +22,13 @@ def sitemap(url,seen=None):
         u=loc.text.strip()
         if urllib.parse.urlparse(u).hostname not in ('www.duchessofneverland.com','duchessofneverland.com'): continue
         if node.tag.endswith('sitemap'): out.extend(sitemap(u,seen))
-        elif node.tag.endswith('url'): out.append(u)
+        elif node.tag.endswith('url'):
+            images=node.findall('{*}image')
+            titles=[html.unescape(t.text) for i in images for t in i.findall('{*}title') if t.text]
+            title=re.sub(r'^Home - ', '', titles[0]) if titles else ''
+            title=title.removesuffix(' - Make it stand out')
+            img=images[0].findtext('{*}loc','') if images else ''
+            out.append((u,title,img))
     return out
 def key(u): return urllib.parse.urlparse(u).path.rstrip('/')
 def image_url(url):
@@ -34,11 +40,14 @@ def image_url(url):
     return url
 
 def classify(k,title,tags):
-    if not k.startswith('/home/'): return None
-    s=(k+' '+title).lower().replace('-',' ')
-    if re.search(r'\b(unique hotels|best hotels|where to stay|luxury hotels|hotel guide)\b',s): return 'hotel_roundup'
-    if re.search(r'\b(hotel|resort|ryokan)\b',s) and 'review' in s: return 'hotel'
+    if not k.startswith('/home/') or re.search(r'/(category|tag)(/|$)',k): return None
+    slug=k.rsplit('/',1)[-1].lower().replace('-',' ')
+    t=title.lower()
+    s=slug+' '+t
+    if slug in ('ai travel planning guide','cat travel guide'): return None
     if re.search(r'\b(travel guide|itinerary|things to do|days in|day trips?|christmas markets?|winter guide|city guide)\b',s): return 'destination_guide'
+    if re.search(r'\b(hotel|resort|ryokan)\b',s) and 'review' in s: return 'hotel'
+    if re.search(r'\b(unique hotels|best hotels|where to stay|luxury hotels|hotel guide)\b',s): return 'hotel_roundup'
     if 'hotel reviews' in tags.lower(): return 'hotel_candidate'
     return None
 
@@ -48,13 +57,17 @@ def main():
     by={key(h['review']):h for h in seeds+existing if key(h['review'])!=roundup}; pending=[]; errors=0
     urls=sitemap(BASE+'/sitemap.xml'); print('Discovered',len(urls),'URLs')
     if not urls: raise RuntimeError('Empty sitemap; preserving existing map')
-    for u in sorted(set(urls)):
+    for u, fallback_title, fallback_img in sorted(set(urls)):
         k=key(u)
+        if re.search(r'/(category|tag)(/|$)',k): continue
         if k not in by and k not in overrides and not k.startswith('/home/'): continue
         if k in overrides and overrides[k] is None: continue
         try:
-            p=Meta(); p.feed(fetch(u)); m=p.meta; title=m.get('og:title',''); img=image_url(m.get('og:image','')); tags='; '.join(p.tags)
+            p=Meta(); p.feed(fetch(u)); m=p.meta; title=m.get('og:title') or fallback_title; img=image_url(m.get('og:image') or fallback_img); tags='; '.join(p.tags)
             h=by.get(k,{}).copy(); h.update(overrides.get(k,{})); category='hotel' if k in by else classify(k,title,tags)
+            if category not in ('hotel','hotel_roundup','destination_guide') and fallback_title:
+                fallback_category=classify(k,fallback_title,tags)
+                if fallback_category: category=fallback_category; title=fallback_title
             if k==roundup: category='hotel_roundup'
             if not category and not h: continue
             category=h.get('category',category)
