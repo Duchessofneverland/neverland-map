@@ -20,7 +20,72 @@
       "Hotel reviews"
     ],
     "country": "United Arab Emirates",
-    "continent": "Asia"
+    "continent": "Asia",
+    "geocoding_preview": {
+      "query": "Address Sky View Hotel, United Arab Emirates",
+      "candidates": [
+        {
+          "name": null,
+          "address": "The Address - Sky View, Downtown Dubai, Dubai, DU, United Arab Emirates",
+          "city": "Dubai",
+          "coordinates": [
+            55.270965,
+            25.201678
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.7928571428571428
+        },
+        {
+          "name": "The Address - Sky View Tower 2",
+          "address": "The Address - Sky View Tower 2, Metro access : Burj Khalifa / Dubai Mall station, Burj Khalifa, Dubai, DU, United Arab Emirates",
+          "city": "Dubai",
+          "coordinates": [
+            55.2710302,
+            25.2017132
+          ],
+          "result_type": "amenity",
+          "category": "building",
+          "confidence": 0.6422142857142857
+        },
+        {
+          "name": "The Address - Sky View Tower 1",
+          "address": "The Address - Sky View Tower 1, Metro Link, Burj Khalifa, Dubai, DU, United Arab Emirates",
+          "city": "Dubai",
+          "coordinates": [
+            55.2702721,
+            25.2012062
+          ],
+          "result_type": "amenity",
+          "category": "building",
+          "confidence": 0.6422142857142857
+        },
+        {
+          "name": "The Address - Sky View",
+          "address": "The Address - Sky View, Burj Khalifa, Dubai, Dubai Emirate, United Arab Emirates",
+          "city": "Dubai",
+          "coordinates": [
+            55.2706854,
+            25.2014019
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.6422142857142857
+        },
+        {
+          "name": "Sky View Tower",
+          "address": "Sky View Tower, King Salman bin Abdulaziz Al Saud Street, Al Sufouh 2, Dubai, DU, United Arab Emirates",
+          "city": "Dubai",
+          "coordinates": [
+            55.142499,
+            25.084059
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/airelles-gordes-hotel-review",
@@ -34,7 +99,36 @@
       "Hotel reviews"
     ],
     "country": "France",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Airelles Gordes La Bastide Hotel, France",
+      "candidates": [
+        {
+          "name": "Hotel LA BASTIDE DE GORDES HOTEL & SPA - MGALLERY COLLEC",
+          "address": "Hotel LA BASTIDE DE GORDES HOTEL & SPA - MGALLERY COLLEC, Gordes, Vaucluse, France",
+          "city": "Gordes",
+          "coordinates": [
+            5.19854,
+            43.91165
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "La Bastide De Gordes Hotel & Spa Mgallery Collection",
+          "address": "La Bastide De Gordes Hotel & Spa Mgallery Collection, Gordes, Vaucluse, France",
+          "city": "Gordes",
+          "coordinates": [
+            5.19873,
+            43.91163
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/amsterdam-travel-guide",
@@ -60,7 +154,72 @@
       "Middle East"
     ],
     "country": "United Arab Emirates",
-    "continent": "Asia"
+    "continent": "Asia",
+    "geocoding_preview": {
+      "query": "Anantara The Palm Dubai Resort, United Arab Emirates",
+      "candidates": [
+        {
+          "name": "Anantara Dubai The Palm Resort",
+          "address": "Anantara Dubai The Palm Resort, Palm Jumeirah, Dubai, DU, United Arab Emirates",
+          "city": "Dubai",
+          "coordinates": [
+            55.15278,
+            25.12944
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.792
+        },
+        {
+          "name": "Anantara Dubai The Palm Resort and Spa",
+          "address": "Anantara Dubai The Palm Resort and Spa, Palm Jumeirah, Dubai, United Arab Emirates",
+          "city": "Dubai",
+          "coordinates": [
+            55.15313,
+            25.12914
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.81
+        },
+        {
+          "name": "Anantara Dubai The Palm",
+          "address": "Anantara Dubai The Palm, Palm Jumeirah, Dubai, United Arab Emirates",
+          "city": "Dubai",
+          "coordinates": [
+            55.15306,
+            25.12908
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.792
+        },
+        {
+          "name": "Anantara Dubai The Palm Resort & Spa",
+          "address": "Anantara Dubai The Palm Resort & Spa, Crescent Road, Palm Jumeirah, Dubai, Dubai Emirate, United Arab Emirates",
+          "city": "Dubai",
+          "coordinates": [
+            55.1528873,
+            25.1296342
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.81
+        },
+        {
+          "name": "Sofitel Dubai The Palm Resort & Spa",
+          "address": "Sofitel Dubai The Palm Resort & Spa, Crescent Road East, Palm Jumeirah, Dubai, Dubai Emirate, United Arab Emirates",
+          "city": "Dubai",
+          "coordinates": [
+            55.1336223,
+            25.1397962
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.7290000000000001
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/anantara-maia-seychelles-hotel-review",
@@ -74,7 +233,36 @@
       "Honeymoon destinations"
     ],
     "country": "Seychelles",
-    "continent": "Africa"
+    "continent": "Africa",
+    "geocoding_preview": {
+      "query": "Anantara Maia Seychelles Resort, Seychelles",
+      "candidates": [
+        {
+          "name": "Anantara Maia Seychelles Villas",
+          "address": "Anantara Maia Seychelles Villas, West Coast Road, Anse Boileau, Seychelles",
+          "city": "Anse Boileau",
+          "coordinates": [
+            55.4798589,
+            -4.7172646
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": null,
+          "address": "Anantara Maia Seychelles Villas, Anse Boileau, Seychelles",
+          "city": "Anse Boileau",
+          "coordinates": [
+            55.479477,
+            -4.717105
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/auschwitz-travel-guide",
@@ -99,7 +287,36 @@
       "europe"
     ],
     "country": "Italy",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Belmond Grand Hotel Timeo, Italy",
+      "candidates": [
+        {
+          "name": "Belmond Grand Hotel Timeo",
+          "address": "Belmond Grand Hotel Timeo, Taormina, Messina, Italy",
+          "city": "Taormina",
+          "coordinates": [
+            15.29076,
+            37.85261
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.8
+        },
+        {
+          "name": "Grand Hotel Timeo",
+          "address": "Grand Hotel Timeo, Via Teatro Greco, 59, 98039 Taormina ME, Italy",
+          "city": "Taormina",
+          "coordinates": [
+            15.29119,
+            37.852154
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.6
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/cambrian-adelboden-review",
@@ -113,7 +330,72 @@
       "europe"
     ],
     "country": "Switzerland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Cambrian Adelboden Hotel, Switzerland",
+      "candidates": [
+        {
+          "name": "Hotel Adelboden",
+          "address": "Hotel Adelboden, Luzernerstrasse 16, 4806 Wikon, Switzerland",
+          "city": "Wikon",
+          "coordinates": [
+            7.9623497,
+            47.2684269
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.5
+        },
+        {
+          "name": "Hotel Baeren Adelboden",
+          "address": "Hotel Baeren Adelboden, Adelboden, Frutigen-Niedersimmental, Switzerland",
+          "city": "Adelboden",
+          "coordinates": [
+            7.5598,
+            46.4933
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Adelboden",
+          "address": "Adelboden, 3715 Adelboden, Switzerland",
+          "city": "Adelboden",
+          "coordinates": [
+            7.56682,
+            46.48473
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Apart Hotel Adelboden",
+          "address": "Apart Hotel Adelboden, Dorfstrasse 26, 3715 Adelboden, Switzerland",
+          "city": "Adelboden",
+          "coordinates": [
+            7.5579265,
+            46.4923496
+          ],
+          "result_type": "amenity",
+          "category": "catering.restaurant",
+          "confidence": 0
+        },
+        {
+          "name": "Adelboden, Hotel Alpina",
+          "address": "Adelboden, Hotel Alpina, Flecklistrasse, 3715 Adelboden, Switzerland",
+          "city": "Adelboden",
+          "coordinates": [
+            7.5664095,
+            46.4842601
+          ],
+          "result_type": "amenity",
+          "category": "public_transport.bus",
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/canopy-hilton-london-city",
@@ -128,7 +410,72 @@
       "London Hotels"
     ],
     "country": "United Kingdom",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Canopy by Hilton London City Hotel, United Kingdom",
+      "candidates": [
+        {
+          "name": "Canopy by Hilton London City",
+          "address": "Canopy by Hilton London City, 11-15 Minories, London, EC3N 1BJ, United Kingdom",
+          "city": "London",
+          "coordinates": [
+            -0.075287,
+            51.51293
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.22395833333333334
+        },
+        {
+          "name": "Canopy Drive",
+          "address": "Canopy Drive, Ripley, DE5 3WL, United Kingdom",
+          "city": "Ripley",
+          "coordinates": [
+            -1.390996,
+            53.04143
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0.0026909722222222226
+        },
+        {
+          "name": "Canopy Skywalk",
+          "address": "Canopy Skywalk, Havenstreet and Ashey, United Kingdom",
+          "city": "Havenstreet and Ashey",
+          "coordinates": [
+            -1.243603,
+            50.686931
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0.0011463317384370016
+        },
+        {
+          "name": "Canopy Lane",
+          "address": "Canopy Lane, Harlow, CM17 9NP, United Kingdom",
+          "city": "Harlow",
+          "coordinates": [
+            0.13488,
+            51.773235
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0.007065130078124999
+        },
+        {
+          "name": "By 167",
+          "address": "By 167, London, DA14 6LW, United Kingdom",
+          "city": "London",
+          "coordinates": [
+            0.110481,
+            51.419806
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/europe/united-kingdom/london/hotels/best-london-hotels",
@@ -160,7 +507,36 @@
       "Japan Hotels"
     ],
     "country": "Japan",
-    "continent": "Asia"
+    "continent": "Asia",
+    "geocoding_preview": {
+      "query": "Tokyo Disneyland Hotel, Japan",
+      "candidates": [
+        {
+          "name": "Tokyo Disneyland Hotel",
+          "address": "Tokyo Disneyland Hotel, Maihama, Urayasu, Maihama 279-8505, Japan",
+          "city": "Urayasu",
+          "coordinates": [
+            139.8782719,
+            35.6368248
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.75
+        },
+        {
+          "name": "Tokyo Disneyland Hotel",
+          "address": "Tokyo Disneyland Hotel, ミッキー＆フレンズ・スクエア, Maihama, Urayasu, Maihama 279-8505, Japan",
+          "city": "Urayasu",
+          "coordinates": [
+            139.8780487,
+            35.637208
+          ],
+          "result_type": "amenity",
+          "category": "public_transport.bus",
+          "confidence": 0.75
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/japan/disney/tokyo-disneysea-hotel-miracosta-review",
@@ -176,7 +552,72 @@
       "Japan Hotels"
     ],
     "country": "Japan",
-    "continent": "Asia"
+    "continent": "Asia",
+    "geocoding_preview": {
+      "query": "Tokyo DisneySea Hotel MiraCosta, Japan",
+      "candidates": [
+        {
+          "name": "Tokyo Disney Sea Hotel Miracosta",
+          "address": "Tokyo Disney Sea Hotel Miracosta, Urayasu, Japan",
+          "city": "Urayasu",
+          "coordinates": [
+            139.88347,
+            35.64193
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.32805000000000006
+        },
+        {
+          "name": "Tokyo Disney Sea Hotel Miracosta",
+          "address": "Tokyo Disney Sea Hotel Miracosta, Chiba, Japan",
+          "city": "Chiba",
+          "coordinates": [
+            140.12462,
+            35.59613
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.32805000000000006
+        },
+        {
+          "name": "Tokyo DisneySea Hotel MiraCosta",
+          "address": "Tokyo DisneySea Hotel MiraCosta, Via Paperino, Maihama, Urayasu, Maihama 279-0031, Japan",
+          "city": "Urayasu",
+          "coordinates": [
+            139.8880535,
+            35.6268553
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Tokyo DisneySea Hotel MiraCosta",
+          "address": "Tokyo DisneySea Hotel MiraCosta, Tokyo DisneySea Hotel Miracosta Gateway, Maihama, Urayasu, Maihama 279-0031, Japan",
+          "city": "Urayasu",
+          "coordinates": [
+            139.8879707,
+            35.6273011
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": null,
+          "address": "Tokyo DisneySea Hotel MiraCosta, Urayasu, CH 279-0031, Japan",
+          "city": "Urayasu",
+          "coordinates": [
+            139.887785,
+            35.62702
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/hoshinoya-kyoto",
@@ -190,7 +631,72 @@
       "Japan Hotels"
     ],
     "country": "Japan",
-    "continent": "Asia"
+    "continent": "Asia",
+    "geocoding_preview": {
+      "query": "Hoshinoya Kyoto Hotel, Japan",
+      "candidates": [
+        {
+          "name": "HOSHINOYA Kyoto",
+          "address": "HOSHINOYA Kyoto, Bamboo Groves, Ukyō Ward, Kyoto, Sagaogurayama-Tabuchiyamachō 616-0000, Japan",
+          "city": "Kyoto",
+          "coordinates": [
+            135.6666274,
+            35.0162666
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.5
+        },
+        {
+          "name": "HOTEL KYOTO",
+          "address": "HOTEL KYOTO, national route 8, 瓜生, Awara, FI 919-0799, Japan",
+          "city": "Awara",
+          "coordinates": [
+            136.2750243,
+            36.1882043
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.motel",
+          "confidence": 0.5
+        },
+        {
+          "name": null,
+          "address": "CROSS HOTEL KYOTO, Kyoto-shi, KY 604-8032, Japan",
+          "city": "Kyoto-shi",
+          "coordinates": [
+            135.769605,
+            35.008233
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Ace Hotel Kyoto",
+          "address": "Ace Hotel Kyoto, Nakagyo Ward, Kyoto, KY 604-8185, Japan",
+          "city": "Kyoto",
+          "coordinates": [
+            135.7604641,
+            35.009633
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Karasuma Kyoto Hotel",
+          "address": "Karasuma Kyoto Hotel, Shimogyo Ward, Kyoto, KY 600-8412, Japan",
+          "city": "Kyoto",
+          "coordinates": [
+            135.7592114,
+            35.0018726
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/park-hyatt-kyoto",
@@ -204,7 +710,24 @@
       "Japan Hotels"
     ],
     "country": "Japan",
-    "continent": "Asia"
+    "continent": "Asia",
+    "geocoding_preview": {
+      "query": "Park Hyatt Kyoto Hotel, Japan",
+      "candidates": [
+        {
+          "name": "Park Hyatt Kyoto",
+          "address": "Park Hyatt Kyoto, Higashiyama Ward, Kyoto, KY 605-0826, Japan",
+          "city": "Kyoto",
+          "coordinates": [
+            135.7810481,
+            34.998989
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.6
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/tokyo-edition-toranomon",
@@ -218,7 +741,24 @@
       "Japan Hotels"
     ],
     "country": "Japan",
-    "continent": "Asia"
+    "continent": "Asia",
+    "geocoding_preview": {
+      "query": "Tokyo EDITION Toranomon Hotel, Japan",
+      "candidates": [
+        {
+          "name": "The Edition Toranomon Tokyo",
+          "address": "The Edition Toranomon Tokyo, Sakurada-dori, Toranomon, Minato, TK 105-0001, Japan",
+          "city": "Minato",
+          "coordinates": [
+            139.7454448,
+            35.6647099
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/disneyland-hotel-paris-review",
@@ -232,7 +772,72 @@
       "France"
     ],
     "country": "France",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Disneyland Hotel Paris, France",
+      "candidates": [
+        {
+          "name": null,
+          "address": "Hôtel Lafont, 75004 Paris, France",
+          "city": "Paris",
+          "coordinates": [
+            2.366715,
+            48.855136
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 1
+        },
+        {
+          "name": "Paris 04 Hôtel-de-Ville",
+          "address": "Paris 04 Hôtel-de-Ville, Paris, France",
+          "city": "Paris 04 Hôtel-de-Ville",
+          "coordinates": [
+            2.3507,
+            48.8601
+          ],
+          "result_type": "city",
+          "category": null,
+          "confidence": 0.25
+        },
+        {
+          "name": "Hôtel Pierrard",
+          "address": "Hôtel Pierrard, 11 Place des Vosges, 75004 Paris, France",
+          "city": "Paris",
+          "coordinates": [
+            2.3644273,
+            48.8554709
+          ],
+          "result_type": "amenity",
+          "category": "tourism.sights",
+          "confidence": 0
+        },
+        {
+          "name": "Hôtel Lafont",
+          "address": "Hôtel Lafont, Place des Vosges, 75004 Paris, France",
+          "city": "Paris",
+          "coordinates": [
+            2.3664775,
+            48.8551236
+          ],
+          "result_type": "amenity",
+          "category": "building.school",
+          "confidence": 0
+        },
+        {
+          "name": "Kyriad At Disneyland Paris",
+          "address": "Kyriad At Disneyland Paris, Des Halles, Paris, France",
+          "city": "Paris",
+          "coordinates": [
+            2.34375,
+            48.86272
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/disneyland-paris-hotel-castle-club-review",
@@ -246,7 +851,72 @@
       "France"
     ],
     "country": "France",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Disneyland Hotel Paris, France",
+      "candidates": [
+        {
+          "name": null,
+          "address": "Hôtel Lafont, 75004 Paris, France",
+          "city": "Paris",
+          "coordinates": [
+            2.366715,
+            48.855136
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 1
+        },
+        {
+          "name": "Paris 04 Hôtel-de-Ville",
+          "address": "Paris 04 Hôtel-de-Ville, Paris, France",
+          "city": "Paris 04 Hôtel-de-Ville",
+          "coordinates": [
+            2.3507,
+            48.8601
+          ],
+          "result_type": "city",
+          "category": null,
+          "confidence": 0.25
+        },
+        {
+          "name": "Hôtel Pierrard",
+          "address": "Hôtel Pierrard, 11 Place des Vosges, 75004 Paris, France",
+          "city": "Paris",
+          "coordinates": [
+            2.3644273,
+            48.8554709
+          ],
+          "result_type": "amenity",
+          "category": "tourism.sights",
+          "confidence": 0
+        },
+        {
+          "name": "Hôtel Lafont",
+          "address": "Hôtel Lafont, Place des Vosges, 75004 Paris, France",
+          "city": "Paris",
+          "coordinates": [
+            2.3664775,
+            48.8551236
+          ],
+          "result_type": "amenity",
+          "category": "building.school",
+          "confidence": 0
+        },
+        {
+          "name": "Kyriad At Disneyland Paris",
+          "address": "Kyriad At Disneyland Paris, Des Halles, Paris, France",
+          "city": "Paris",
+          "coordinates": [
+            2.34375,
+            48.86272
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/french-riviera-travel-guide",
@@ -271,7 +941,24 @@
       "Scotland"
     ],
     "country": "United Kingdom",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Gleneagles, United Kingdom",
+      "candidates": [
+        {
+          "name": "Gleneagles",
+          "address": "Gleneagles, SCT, United Kingdom",
+          "city": "Gleneagles",
+          "coordinates": [
+            -3.7524682,
+            56.2830186
+          ],
+          "result_type": "city",
+          "category": "populated_place",
+          "confidence": 1
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/grand-hotel-tremezzo-review",
@@ -284,7 +971,48 @@
       "europe"
     ],
     "country": "Italy",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Grand Hotel Tremezzo, Italy",
+      "candidates": [
+        {
+          "name": "Grand Hotel Tremezzo",
+          "address": "Grand Hotel Tremezzo, Strada statale 340 Regina, 8, Tremezzo, 22016 Tremezzina CO, Italy",
+          "city": "Tremezzina",
+          "coordinates": [
+            9.2284382,
+            45.9848932
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.9
+        },
+        {
+          "name": "Tremezzo",
+          "address": "Tremezzo, Tremezzina, LOM, Italy",
+          "city": "Tremezzina",
+          "coordinates": [
+            9.218538,
+            45.983484
+          ],
+          "result_type": "city",
+          "category": "populated_place",
+          "confidence": 0.25
+        },
+        {
+          "name": "L’Escale",
+          "address": "L’Escale, Strada statale 340 Regina, 8, Tremezzo, 22016 Tremezzina CO, Italy",
+          "city": "Tremezzina",
+          "coordinates": [
+            9.2287168,
+            45.9849239
+          ],
+          "result_type": "amenity",
+          "category": "catering.restaurant",
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-bristol-warsaw-review",
@@ -297,7 +1025,72 @@
       "Hotel reviews"
     ],
     "country": "Poland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Hotel Bristol, Poland",
+      "candidates": [
+        {
+          "name": "Hotel Bristol",
+          "address": "Hotel Bristol, 25-010 Kielce, Poland",
+          "city": "Kielce",
+          "coordinates": [
+            20.628679,
+            50.870432
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.81
+        },
+        {
+          "name": "Hotel Bristol 02",
+          "address": "Hotel Bristol 02, Krakowskie Przedmieście, 00-072 Warsaw, Poland",
+          "city": "Warsaw",
+          "coordinates": [
+            21.0159983,
+            52.2413382
+          ],
+          "result_type": "amenity",
+          "category": "public_transport.bus",
+          "confidence": 0.6561000000000001
+        },
+        {
+          "name": "Hotel Bristol",
+          "address": "Hotel Bristol, Krakowskie Przedmieście 42/44, 00-325 Warsaw, Poland",
+          "city": "Warsaw",
+          "coordinates": [
+            21.0157244,
+            52.2424038
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Polonia Palace Hotel",
+          "address": "Polonia Palace Hotel, Aleje Jerozolimskie 45, 00-692 Warsaw, Poland",
+          "city": "Warsaw",
+          "coordinates": [
+            21.0103594,
+            52.2290977
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Hotel Bristol",
+          "address": "Hotel Bristol, Krakowska 9, 33-100 Tarnów, Poland",
+          "city": "Tarnów",
+          "coordinates": [
+            20.9831265,
+            50.0114867
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-reviews/botanic-sanctuary-antwerp-review",
@@ -310,7 +1103,24 @@
       "City trip"
     ],
     "country": "Belgium",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Botanic Sanctuary Antwerp Hotel, Belgium",
+      "candidates": [
+        {
+          "name": "Botanic Sanctuary Antwerp",
+          "address": "Botanic Sanctuary Antwerp, Leopoldstraat 26A, 2000 Antwerp, Belgium",
+          "city": "Antwerp",
+          "coordinates": [
+            4.4057049,
+            51.2136338
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.6
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-reviews/efteling-grand-hotel-review",
@@ -322,7 +1132,24 @@
       "Hotel reviews"
     ],
     "country": "Netherlands",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Efteling Grand Hotel, Netherlands",
+      "candidates": [
+        {
+          "name": "Efteling Grand Hotel",
+          "address": "Efteling Grand Hotel, Eftelingsestraat 2, 5171 RP Kaatsheuvel, Netherlands",
+          "city": "Kaatsheuvel",
+          "coordinates": [
+            5.0450988,
+            51.6494048
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.75
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-reviews/kruisheren-hotel-maastricht-review",
@@ -334,7 +1161,24 @@
       "Netherlands"
     ],
     "country": "Netherlands",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Kruisherenhotel Maastricht, Netherlands",
+      "candidates": [
+        {
+          "name": "Kruisherenhotel",
+          "address": "Kruisherenhotel, Kruisherengang 19, Maastricht-Centrum, 6211 NW Maastricht, Netherlands",
+          "city": "Maastricht",
+          "coordinates": [
+            5.6838029,
+            50.8487435
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 1
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-reviews/phantasialand-hotel-charles-lindbergh",
@@ -346,7 +1190,72 @@
       "Theme parks"
     ],
     "country": "Germany",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Phantasialand Charles Lindbergh, Germany",
+      "candidates": [
+        {
+          "name": "Phantasialand",
+          "address": "Phantasialand, Berggeiststraße 31-41, 50321 Brühl, Germany",
+          "city": "Brühl",
+          "coordinates": [
+            6.883805,
+            50.80024
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Phantasialand Appartement",
+          "address": "Phantasialand Appartement, 50321 Brühl, Germany",
+          "city": "Brühl",
+          "coordinates": [
+            6.887134,
+            50.808499
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Werkschutz Phantasialand",
+          "address": "Werkschutz Phantasialand, 50321 Brühl, Germany",
+          "city": "Brühl",
+          "coordinates": [
+            6.878877,
+            50.799406
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Phantasialand Ling Bao",
+          "address": "Phantasialand Ling Bao, Brühl, NW, Germany",
+          "city": "Brühl",
+          "coordinates": [
+            6.88386,
+            50.79818
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Werkschutz Phantasialand",
+          "address": "Werkschutz Phantasialand, Berggeiststraße 31-41, 50321 Brühl, Germany",
+          "city": "Brühl",
+          "coordinates": [
+            6.878877,
+            50.7994063
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-rival-stockholm-review",
@@ -359,7 +1268,72 @@
       "City trip"
     ],
     "country": "Sweden",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Hotel Rival, Sweden",
+      "candidates": [
+        {
+          "name": "Rival Hotel",
+          "address": "Rival Hotel, 118 48 Stockholm, Sweden",
+          "city": "Stockholm",
+          "coordinates": [
+            18.06369,
+            59.31818
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.81
+        },
+        {
+          "name": "Rival",
+          "address": "Rival, Mariatorget, 118 48 Stockholm, Sweden",
+          "city": "Stockholm",
+          "coordinates": [
+            18.063769,
+            59.3182338
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Grand Hôtel",
+          "address": "Grand Hôtel, Södra Blasieholmshamnen, 103 27 Stockholm, Sweden",
+          "city": "Stockholm",
+          "coordinates": [
+            18.0754902,
+            59.3296107
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Backstage Hotel",
+          "address": "Backstage Hotel, Djurgårdsvägen 68, 115 21 Stockholm, Sweden",
+          "city": "Stockholm",
+          "coordinates": [
+            18.0969509,
+            59.3248939
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Hotel Diplomat",
+          "address": "Hotel Diplomat, Strandvägen, 114 51 Stockholm, Sweden",
+          "city": "Stockholm",
+          "coordinates": [
+            18.0805298,
+            59.3319653
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-villa-honegg-review",
@@ -372,7 +1346,24 @@
       "spa & welness"
     ],
     "country": "Switzerland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Hotel Villa Honegg, Switzerland",
+      "candidates": [
+        {
+          "name": "Hotel Villa Honegg",
+          "address": "Hotel Villa Honegg, Bürgenstockstrasse, 6373 Ennetbürgen, Switzerland",
+          "city": "Ennetbürgen",
+          "coordinates": [
+            8.4029759,
+            46.9948098
+          ],
+          "result_type": "amenity",
+          "category": "building.accommodation",
+          "confidence": 0.75
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/kasteel-de-haar-travel-guide",
@@ -397,7 +1388,48 @@
       "Resorts"
     ],
     "country": "Thailand",
-    "continent": "Asia"
+    "continent": "Asia",
+    "geocoding_preview": {
+      "query": "Keemala Phuket, Thailand",
+      "candidates": [
+        {
+          "name": "Phuket City Municipality",
+          "address": "Phuket City Municipality, Thailand",
+          "city": "Phuket City Municipality",
+          "coordinates": [
+            98.3891503,
+            7.8847901
+          ],
+          "result_type": "city",
+          "category": "administrative",
+          "confidence": 0.25
+        },
+        {
+          "name": "Keemala",
+          "address": "Keemala, Phra Barami Road, Kamala, 83150, Thailand",
+          "city": "Kamala",
+          "coordinates": [
+            98.2788779,
+            7.9431911
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.23076923076923078
+        },
+        {
+          "name": "Keemala",
+          "address": "Keemala, Kathu, Thailand",
+          "city": null,
+          "coordinates": [
+            98.278,
+            7.933
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/keukenhof-travel-guide",
@@ -447,7 +1479,72 @@
       "City trip"
     ],
     "country": "France",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Le Negresco Nice, France",
+      "candidates": [
+        {
+          "name": null,
+          "address": "Le Royal, 06000 Nice, France",
+          "city": "Nice",
+          "coordinates": [
+            7.261974,
+            43.694952
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 1
+        },
+        {
+          "name": "Le Piol",
+          "address": "Nice, France",
+          "city": "Nice",
+          "coordinates": [
+            7.2533,
+            43.70539
+          ],
+          "result_type": "suburb",
+          "category": null,
+          "confidence": 0.25
+        },
+        {
+          "name": "Hôtel Negresco",
+          "address": "Hôtel Negresco, Rue du Commandant Berretta, 06000 Nice, France",
+          "city": "Nice",
+          "coordinates": [
+            7.2577521,
+            43.6947097
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Hôtel Negresco",
+          "address": "Hôtel Negresco, Nice, Alpes-Maritimes, France",
+          "city": "Nice",
+          "coordinates": [
+            7.258427,
+            43.694806
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Le Majestic",
+          "address": "Le Majestic, 4 Boulevard de Cimiez, 06000 Nice, France",
+          "city": "Nice",
+          "coordinates": [
+            7.270577,
+            43.706259
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/le-sirenuse-hotel-review-is-it-the-best-hotel-in-positano",
@@ -459,7 +1556,24 @@
       "Hotel reviews"
     ],
     "country": "Italy",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Le Sirenuse, Italy",
+      "candidates": [
+        {
+          "name": "Le Sirenuse",
+          "address": "Le Sirenuse, Via Cristoforo Colombo, 30, 84017 Positano SA, Italy",
+          "city": "Positano",
+          "coordinates": [
+            14.4876265,
+            40.6287732
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.6666666666666667
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/mauritius-luxury-hotels",
@@ -490,7 +1604,72 @@
       "europe"
     ],
     "country": "Italy",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Miramonti Boutique Hotel, Italy",
+      "candidates": [
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Piazza Derna, 238, 10154 Turin TO, Italy",
+          "city": "Turin",
+          "coordinates": [
+            7.700658,
+            45.1017407
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Hotel Ristorante Miramonti",
+          "address": "Hotel Ristorante Miramonti, Via Zocca, 12, 23010 Val Masino SO, Italy",
+          "city": "Val Masino",
+          "coordinates": [
+            9.6375391,
+            46.220732
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Via Guglielmo Marconi, 3, 36015 Schio VI, Italy",
+          "city": "Schio",
+          "coordinates": [
+            11.3585327,
+            45.7127393
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, Strada di Molins, 10, 38036 Vigo di Fassa - Vich TN, Italy",
+          "city": "Vigo di Fassa - Vich",
+          "coordinates": [
+            11.6679986,
+            46.4193009
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Hotel Miramonti",
+          "address": "Hotel Miramonti, St. Kathreinstraße - Via Santa Caterina, 14, 39010 Hafling - Avelengo BZ, Italy",
+          "city": "Hafling - Avelengo",
+          "coordinates": [
+            11.208877,
+            46.650047
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/old-town-chambers-edinburgh-review",
@@ -503,7 +1682,11 @@
       "City trip"
     ],
     "country": "United Kingdom",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Old Town Chambers Edinburgh Hotel, United Kingdom",
+      "candidates": []
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/one-and-only-portonovi-review",
@@ -518,7 +1701,24 @@
       "europe"
     ],
     "country": "Montenegro",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "One&Only Portonovi Resort, Montenegro",
+      "candidates": [
+        {
+          "name": "Portonovi Resort",
+          "address": "Portonovi Resort, Hillside Street, 83450 Kumbor, Montenegro",
+          "city": "Kumbor",
+          "coordinates": [
+            18.6011585,
+            42.4345918
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.5
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/one-only-le-saint-geran-review",
@@ -533,7 +1733,11 @@
       "Africa"
     ],
     "country": "Mauritius",
-    "continent": "Africa"
+    "continent": "Africa",
+    "geocoding_preview": {
+      "query": "One&Only Le Saint Géran Mauritius Hotel, Mauritius",
+      "candidates": []
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/qasr-al-sarab-review",
@@ -547,7 +1751,72 @@
       "Middle East"
     ],
     "country": "United Arab Emirates",
-    "continent": "Asia"
+    "continent": "Asia",
+    "geocoding_preview": {
+      "query": "Qasr Al Sarab, United Arab Emirates",
+      "candidates": [
+        {
+          "name": "Qasr Al Decor",
+          "address": "Qasr Al Decor, Al Wahda Street, Al Qasimia, Sharjah, SH, United Arab Emirates",
+          "city": "Sharjah",
+          "coordinates": [
+            55.3992831,
+            25.3349604
+          ],
+          "result_type": "amenity",
+          "category": "commercial.furniture_and_interior",
+          "confidence": 0.39272727272727276
+        },
+        {
+          "name": "Qasr Al Melook",
+          "address": "Qasr Al Melook, Al Wahda Street, Industrial Area, Sharjah, SH, United Arab Emirates",
+          "city": "Sharjah",
+          "coordinates": [
+            55.3863773,
+            25.3184653
+          ],
+          "result_type": "amenity",
+          "category": "commercial",
+          "confidence": 0.39272727272727276
+        },
+        {
+          "name": "Al Qasr Al Itali",
+          "address": "Al Qasr Al Itali, Al Wahda Street, Industrial Area, Sharjah, SH, United Arab Emirates",
+          "city": "Sharjah",
+          "coordinates": [
+            55.4000487,
+            25.3351985
+          ],
+          "result_type": "amenity",
+          "category": "commercial.furniture_and_interior",
+          "confidence": 0.39272727272727276
+        },
+        {
+          "name": "Qasr Al Sarab",
+          "address": "Qasr Al Sarab, Naymour Street, Al Mirayr, Abu Dhabi Emirate, United Arab Emirates",
+          "city": "Al Mirayr",
+          "coordinates": [
+            54.3363345,
+            22.9003451
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.2571428571428571
+        },
+        {
+          "name": "Qasr Al Sarab (Anantara)",
+          "address": "Qasr Al Sarab (Anantara), Naymour Street, Al Mirayr, Abu Dhabi Emirate, United Arab Emirates",
+          "city": "Al Mirayr",
+          "coordinates": [
+            54.3369218,
+            22.8973439
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.2314285714285714
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/shangri-la-le-touessrok-mauritius-review",
@@ -561,7 +1830,11 @@
       "Honeymoon destinations"
     ],
     "country": "Mauritius",
-    "continent": "Africa"
+    "continent": "Africa",
+    "geocoding_preview": {
+      "query": "Shangri-La Le Touessrok Mauritius Hotel, Mauritius",
+      "candidates": []
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/splendido-belmond-review",
@@ -574,7 +1847,60 @@
       "europe"
     ],
     "country": "Italy",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Belmond Hotel Splendido, Italy",
+      "candidates": [
+        {
+          "name": "Hotel Splendido",
+          "address": "Hotel Splendido, Viale Baratta, 16038 Portofino GE, Italy",
+          "city": "Portofino",
+          "coordinates": [
+            9.2100036,
+            44.3064403
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.5
+        },
+        {
+          "name": "Belmond Splendido",
+          "address": "Belmond Splendido, 16038 Portofino GE, Italy",
+          "city": "Portofino",
+          "coordinates": [
+            9.21056,
+            44.3064
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0.5
+        },
+        {
+          "name": "Hotel Splendido Mare",
+          "address": "Hotel Splendido Mare, Vico dritto, 16038 Portofino GE, Italy",
+          "city": "Portofino",
+          "coordinates": [
+            9.2089639,
+            44.3034139
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Belmond Hotel Caruso",
+          "address": "Belmond Hotel Caruso, Piazza San Giovanni del Toro, 2, 84011 Ravello SA, Italy",
+          "city": "Ravello",
+          "coordinates": [
+            14.6130683,
+            40.651529
+          ],
+          "result_type": "amenity",
+          "category": "building.accommodation",
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/taylor-swift-london-guide",
@@ -604,7 +1930,24 @@
       "spa & welness"
     ],
     "country": "Switzerland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "The Dolder Grand Hotel Zurich, Switzerland",
+      "candidates": [
+        {
+          "name": "The Dolder Grand",
+          "address": "The Dolder Grand, Kurhausstrasse 65, 8032 Zurich, Switzerland",
+          "city": "Zurich",
+          "coordinates": [
+            8.5733694,
+            47.3727936
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.9
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/the-witchery-edinburgh-review",
@@ -616,7 +1959,72 @@
       "Scotland"
     ],
     "country": "United Kingdom",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "The Witchery by the Castle, United Kingdom",
+      "candidates": [
+        {
+          "name": "The Witchery",
+          "address": "The Witchery, 352 Castlehill, Edinburgh, EH1 2NF, United Kingdom",
+          "city": "Edinburgh",
+          "coordinates": [
+            -3.195626,
+            55.948807
+          ],
+          "result_type": "amenity",
+          "category": "catering.restaurant",
+          "confidence": 0
+        },
+        {
+          "name": "Bay Close",
+          "address": "Bay Close, Canvey Island, SS8 0AF, United Kingdom",
+          "city": "Canvey Island",
+          "coordinates": [
+            0.585896,
+            51.515352
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Sandy Bay Drive",
+          "address": "Sandy Bay Drive, Canvey Island, SS8 0GH, United Kingdom",
+          "city": "Canvey Island",
+          "coordinates": [
+            0.579727,
+            51.509462
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Beach Bay Road",
+          "address": "Beach Bay Road, Canvey Island, SS8 0FA, United Kingdom",
+          "city": "Canvey Island",
+          "coordinates": [
+            0.581562,
+            51.511674
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Thorney Bay Road",
+          "address": "Thorney Bay Road, Canvey Island, SS8 0HU, United Kingdom",
+          "city": "Canvey Island",
+          "coordinates": [
+            0.579455,
+            51.515722
+          ],
+          "result_type": "street",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/theme-parks/disney/newport-bay-club",
@@ -630,7 +2038,60 @@
       "France"
     ],
     "country": "France",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Newport Bay Club, France",
+      "candidates": [
+        {
+          "name": "Disney Newport Bay Club®",
+          "address": "Disney Newport Bay Club®, Avenue Robert Schuman, 77700 Coupvray, France",
+          "city": "Coupvray",
+          "coordinates": [
+            2.7878443,
+            48.8661441
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0
+        },
+        {
+          "name": "Disney Newport Bay Club",
+          "address": "Disney Newport Bay Club, Avenue Paul Séramy, 77700 Coupvray, France",
+          "city": "Coupvray",
+          "coordinates": [
+            2.7891164,
+            48.8659766
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        },
+        {
+          "name": "Hôtel Newport Bay Club",
+          "address": "Hôtel Newport Bay Club, Avenue Paul Séramy, 77700 Coupvray, France",
+          "city": "Coupvray",
+          "coordinates": [
+            2.7884463,
+            48.8649853
+          ],
+          "result_type": "amenity",
+          "category": "public_transport.bus",
+          "confidence": 0
+        },
+        {
+          "name": "Disney's Newport Bay Club",
+          "address": "Disney's Newport Bay Club, Coupvray, Seine-et-Marne, France",
+          "city": "Coupvray",
+          "coordinates": [
+            2.7912,
+            48.8644
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/kimpton-fitzroy-review",
@@ -646,7 +2107,36 @@
       "europe"
     ],
     "country": "United Kingdom",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "Kimpton Fitzroy London Hotel, United Kingdom",
+      "candidates": [
+        {
+          "name": "Kimpton Fitzroy London Hotel",
+          "address": "Kimpton Fitzroy London Hotel, Russell Square, London, WC1B 5BE, United Kingdom",
+          "city": "Greater London",
+          "coordinates": [
+            -0.1250476,
+            51.5226813
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.9
+        },
+        {
+          "name": "Fitz's",
+          "address": "Fitz's, Russell Square, London, WC1B 5BE, United Kingdom",
+          "city": "Greater London",
+          "coordinates": [
+            -0.1249745,
+            51.5224194
+          ],
+          "result_type": "amenity",
+          "category": "catering.bar",
+          "confidence": 0
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/the-franklin-review",
@@ -662,7 +2152,36 @@
       "europe"
     ],
     "country": "United Kingdom",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "The Franklin London, United Kingdom",
+      "candidates": [
+        {
+          "name": "The Franklin London",
+          "address": "The Franklin London, 24 Egerton Gardens, London, SW3 2DD, United Kingdom",
+          "city": "Greater London",
+          "coordinates": [
+            -0.1686633,
+            51.4960516
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.81
+        },
+        {
+          "name": "The Benjamin Franklin",
+          "address": "The Benjamin Franklin, 11 Strand, London, WC2N 5HR, United Kingdom",
+          "city": "City of Westminster",
+          "coordinates": [
+            -0.1257393,
+            51.5081419
+          ],
+          "result_type": "amenity",
+          "category": "catering.pub",
+          "confidence": 0.15
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/the-lanesborough-hotel-review",
@@ -677,7 +2196,72 @@
       "London Hotels"
     ],
     "country": "United Kingdom",
-    "continent": "Europe"
+    "continent": "Europe",
+    "geocoding_preview": {
+      "query": "The Lanesborough London Hotel, United Kingdom",
+      "candidates": [
+        {
+          "name": "The London Hotel",
+          "address": "The London Hotel, 32 Sussex Gardens, London, W2 1UL, United Kingdom",
+          "city": "City of Westminster",
+          "coordinates": [
+            -0.1688879,
+            51.5176955
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.6488372093023256
+        },
+        {
+          "name": "The London Carlton Hotel",
+          "address": "The London Carlton Hotel, 120 Maida Vale, London, W9 1QA, United Kingdom",
+          "city": "City of Westminster",
+          "coordinates": [
+            -0.1879135,
+            51.534273
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.583953488372093
+        },
+        {
+          "name": "The Bentley Hotel London",
+          "address": "The Bentley Hotel London, 27-33 Harrington Gardens, London, SW7 4JX, United Kingdom",
+          "city": "Greater London",
+          "coordinates": [
+            -0.1841991,
+            51.4928243
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.2034418604651163
+        },
+        {
+          "name": "The Royal Horseguards Hotel, London",
+          "address": "The Royal Horseguards Hotel, London, The Royal Horseguards Hotel, 2 Whitehall Court, London, SW1A 2EJ, United Kingdom",
+          "city": "City of Westminster",
+          "coordinates": [
+            -0.124251,
+            51.5058001
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.hotel",
+          "confidence": 0.15258139534883722
+        },
+        {
+          "name": "The London Hotel",
+          "address": "The London Hotel, 2 Terminus Terrace, Southampton, SO14 3DT, United Kingdom",
+          "city": "Southampton",
+          "coordinates": [
+            -1.3970383,
+            50.8980665
+          ],
+          "result_type": "amenity",
+          "category": "catering.pub",
+          "confidence": 0.06428571428571428
+        }
+      ]
+    }
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/france/reims-travel-guide",
