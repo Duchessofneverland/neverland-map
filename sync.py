@@ -109,6 +109,34 @@ def classify(k,title,tags):
     if 'hotel reviews' in tags.lower(): return 'hotel_candidate'
     return None
 
+def preview_geocode(items):
+    import os, unicodedata, math
+    api_key=os.environ.get('GEOAPIFY_API_KEY')
+    if not api_key: raise RuntimeError('Missing GEOAPIFY_API_KEY secret')
+    def normalize(s):
+        return ' '.join(re.findall(r'[a-z0-9]+',unicodedata.normalize('NFKD',s.casefold()).encode('ascii','ignore').decode()))
+    for item in items:
+        if item['category']!='hotel' or not item.get('country'): continue
+        name=re.split(r'\breview\b',item['title'],maxsplit=1,flags=re.I)[0].strip(' :-')
+        if 'castle club' in name.casefold(): name='Disneyland Hotel Paris'
+        query=name+', '+item['country']
+        params=urllib.parse.urlencode({'text':query,'format':'json','limit':5,'lang':'en','apiKey':api_key})
+        try:
+            data=json.loads(fetch('https://api.geoapify.com/v1/geocode/search?'+params))
+            candidates=[]
+            for r in data.get('results',[]):
+                if normalize(COUNTRIES.get(str(r.get('country','')).casefold(),str(r.get('country',''))))!=normalize(item['country']): continue
+                lat,lon=r.get('lat'),r.get('lon')
+                if not all(isinstance(v,(float,int)) and math.isfinite(v) for v in (lat,lon)) or not (-90<=lat<=90 and -180<=lon<=180): continue
+                candidates.append({'name':r.get('name'),'address':r.get('formatted'),'city':r.get('city') or r.get('town') or r.get('village'),'coordinates':[lon,lat],'result_type':r.get('result_type'),'category':r.get('category'),'confidence':r.get('rank',{}).get('confidence')})
+            item['geocoding_preview']={'query':query,'candidates':candidates}
+        except Exception as e:
+            # Never log the request URL, which contains the secret.
+            item['geocoding_preview']={'query':query,'error':type(e).__name__}
+        time.sleep(.35)
+    hotels=[i for i in items if i['category']=='hotel']
+    print('Hotel searches with candidates:',sum(bool(i.get('geocoding_preview',{}).get('candidates')) for i in hotels),'of',len(hotels))
+
 def main():
     existing=json.loads((ROOT/'locations.json').read_text()); seeds=json.loads((ROOT/'locations.seed.json').read_text()); overrides=json.loads((ROOT/'overrides.json').read_text())
     roundup='/home/unique-hotels-in-paris'
@@ -146,5 +174,6 @@ def main():
     hotels=[h for h in pending if h['category']=='hotel']
     print('Pending hotels with tags:',sum(bool(h['metadata']) for h in hotels),'of',len(hotels))
     print('Pending hotels with continent and country:',sum(bool(h.get('continent') and h.get('country')) for h in hotels),'of',len(hotels))
+    preview_geocode(pending)
     for name,data in [('locations.json',result),('pending.json',pending)]: (ROOT/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__': main()
