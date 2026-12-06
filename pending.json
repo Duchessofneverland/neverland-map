@@ -52,6 +52,225 @@
     "continent": "Europe"
   },
   {
+    "url": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/gora-kadan-fuji",
+    "title": "Gora Kadan Fuji Review: A Luxury Ryokan Overlooking Mt. Fuji",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6b0c562e54bab20a5a3dc841/1796550226970/20260928_093944.jpg?format=300w",
+    "category": "hotel",
+    "metadata": [
+      "Hotel reviews",
+      "Japan",
+      "Asia",
+      "Japan Hotels"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "geocoding_preview": {
+      "query": "Gora Kadan Fuji, Japan",
+      "queries": [
+        "Gora Kadan Fuji, Japan",
+        "gora kadan fuji, Japan"
+      ],
+      "locality_hints": [
+        "Fuji"
+      ],
+      "strong_match": false,
+      "ambiguous": false,
+      "candidates": [
+        {
+          "name": "Fuji",
+          "address": "Fuji, Japan",
+          "city": "Fuji",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            138.6763863,
+            35.161852
+          ],
+          "result_type": "city",
+          "category": "administrative",
+          "confidence": 0.5,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": true,
+          "specific_place": false,
+          "score": 0.555
+        },
+        {
+          "name": "Mount Hoei",
+          "address": "Mount Hoei, Gotemba, Shizuoka Prefecture, Japan",
+          "city": "Gotemba",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            138.752078,
+            35.3429392
+          ],
+          "result_type": "amenity",
+          "category": "natural.mountain.peak",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
+        },
+        {
+          "name": "Mount Tenshi",
+          "address": "Mount Tenshi, Fujinomiya, 418-0107, Japan",
+          "city": "Fujinomiya",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            138.5367098,
+            35.3290744
+          ],
+          "result_type": "amenity",
+          "category": "natural.mountain.peak",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
+        },
+        {
+          "name": "Mount Maruyama",
+          "address": "Mount Maruyama, Narusawa, Minamitsuru County, Japan",
+          "city": "Narusawa",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            138.7283563,
+            35.4099166
+          ],
+          "result_type": "amenity",
+          "category": "natural.mountain.peak",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
+        },
+        {
+          "name": "Nount Katafuta",
+          "address": "Nount Katafuta, Narusawa, 401-0338, Japan",
+          "city": "Narusawa",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            138.6653137,
+            35.4251127
+          ],
+          "result_type": "amenity",
+          "category": "natural.mountain.peak",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
+        },
+        {
+          "name": "Nount Yumiizuka",
+          "address": "Nount Yumiizuka, Narusawa, 401-0300, Japan",
+          "city": "Narusawa",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            138.6826325,
+            35.4217941
+          ],
+          "result_type": "amenity",
+          "category": "natural.mountain.peak",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
+        },
+        {
+          "name": "Mount Omuro",
+          "address": "Mount Omuro, Fujikawaguchiko, 401-0392, Japan",
+          "city": "Fujikawaguchiko",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            138.653611,
+            35.440833
+          ],
+          "result_type": "amenity",
+          "category": "natural.mountain.peak",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
+        },
+        {
+          "name": "Nount Igadono",
+          "address": "Nount Igadono, Narusawa, 401-0300, Japan",
+          "city": "Narusawa",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            138.6864709,
+            35.431582
+          ],
+          "result_type": "amenity",
+          "category": "natural.mountain.peak",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
+        },
+        {
+          "name": "Mount Nagao",
+          "address": "Mount Nagao, Narusawa, 401-0300, Japan",
+          "city": "Narusawa",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            138.6771476,
+            35.4360228
+          ],
+          "result_type": "amenity",
+          "category": "natural.mountain.peak",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
+        },
+        {
+          "name": "Nount Tenjin",
+          "address": "Nount Tenjin, Narusawa, 401-0300, Japan",
+          "city": "Narusawa",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            138.6852693,
+            35.4353585
+          ],
+          "result_type": "amenity",
+          "category": "natural.mountain.peak",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.04
+        }
+      ],
+      "errors": []
+    }
+  },
+  {
     "url": "https://www.duchessofneverland.com/home/french-riviera-travel-guide",
     "title": "South of France Travel Guide: What To Know Before You Go",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/666590f68c31fc11c5ed7c68/1784543807466/20240523_162231+%281%29.jpg?format=300w",
