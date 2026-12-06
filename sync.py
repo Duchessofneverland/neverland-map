@@ -9,12 +9,14 @@ def fetch(url):
 
 class Meta(HTMLParser):
     def __init__(self):
-        super().__init__(); self.meta={}; self.tags=[]; self.original_tags=[]
+        super().__init__(); self.meta={}; self.tags=[]; self.original_tags=[]; self.heading=None; self.heading_text=[]; self.in_location=False; self.location_text=[]
     def add_tag(self,value):
         value=' '.join(value.split())
         if value and value.casefold() not in {t.casefold() for t in self.tags}: self.tags.append(value)
     def handle_starttag(self,tag,attrs):
         a=dict(attrs)
+        if tag in ("h1","h2","h3","h4"):
+            self.heading=tag; self.heading_text=[]
         if tag=='meta':
             k=a.get('property',a.get('name','')); v=a.get('content',''); self.meta[k]=v
             if k in ('article:tag','article:section','keywords'):
@@ -28,6 +30,16 @@ class Meta(HTMLParser):
             for k,values in urllib.parse.parse_qs(u.query).items():
                 if k.casefold()=='tag':
                     for value in values: self.add_tag(value)
+
+    def handle_data(self,data):
+        if self.heading: self.heading_text.append(data)
+        elif self.in_location and sum(map(len,self.location_text))<2500: self.location_text.append(data)
+    def handle_endtag(self,tag):
+        if tag==self.heading:
+            heading=' '.join(self.heading_text).strip().lower()
+            self.in_location=bool(re.search(r'\blocation\b|^where is ',heading))
+            self.heading=None
+
 
 CONTINENTS={x.casefold():x for x in ('Europe','Asia','Africa','North America','South America','Oceania','Antarctica')}
 CONTINENTS.update({'australasia':'Oceania'})
@@ -133,7 +145,7 @@ def search_names(title):
 
 
 def match_score(name,candidate,country):
-    generic={'hotel','resort','ryokan','the','and','a','by','spa','luxury','review'} | set(normalize(country).split())
+    generic={'hotel','resort','ryokan','the','and','a','by','spa','luxury','review','villas','villa','boutique','le','la','les'} | set(normalize(country).split())
     expected=set(normalize(name).split())-generic
     actual=set(normalize(candidate.get('name')).split())-generic
     if not expected or not actual: return 0
@@ -144,11 +156,11 @@ def match_score(name,candidate,country):
 # Country-scoped locality hints; extend naturally with candidate localities.
 LOCALITIES = {
  'United Arab Emirates': ['Dubai','Abu Dhabi'], 'France':['Paris','Chessy','Gordes','Provence','Nice','French Riviera','Marne-la-Vallee'],
- 'Italy':['Taormina','Lake Como','Tremezzo','Positano','Dolomites','Portofino','Hafling'],
- 'Switzerland':['Adelboden','Zurich'], 'United Kingdom':['London','Edinburgh','Knightsbridge','Scotland'],
- 'Japan':['Tokyo','Kyoto','Arashiyama','Toranomon','Urayasu'], 'Poland':['Warsaw','Warszawa'],
+ 'Italy':['Taormina','Lake Como','Tremezzo','Positano','Dolomites','Portofino','Hafling','Avelengo','Merano','South Tyrol'],
+ 'Switzerland':['Adelboden','Zurich'], 'United Kingdom':['London','Edinburgh','Knightsbridge','Scotland','Auchterarder'],
+ 'Japan':['Tokyo','Kyoto','Arashiyama','Toranomon','Urayasu','Maihama'], 'Poland':['Warsaw','Warszawa'],
  'Belgium':['Antwerp','Antwerpen'], 'Netherlands':['Maastricht','Kaatsheuvel'], 'Germany':['Brühl'],
- 'Sweden':['Stockholm'], 'Thailand':['Phuket'], 'Mauritius':['Trou d Eau Douce','Belle Mare'],
+ 'Sweden':['Stockholm'], 'Thailand':['Phuket'], 'Mauritius':['Trou d Eau Douce','Belle Mare','Pointe de Flacq'], 'Montenegro':['Herceg Novi','Kumbor'], 'Seychelles':['Mahé','Anse Boileau'],
 }
 LOCALITY_ALIASES = {'warsaw':['warszawa'], 'antwerp':['antwerpen'], 'zurich':['zuerich'],
  'paris':['chessy','marne la vallee','coupvray'], 'tokyo':['urayasu','maihama'],
@@ -158,25 +170,25 @@ def contains_phrase(text, phrase):
     return ' '+normalize(phrase)+' ' in ' '+normalize(text)+' '
 
 def locality_hints(item, candidates=()):
-    source=' '.join([item['title'],urllib.parse.unquote(key(item['url'])),*item.get('metadata',[])])
-    places=LOCALITIES.get(item['country'],[])+[c.get('city') or '' for c in candidates]
-    return list(dict.fromkeys(x for x in places if x and len(normalize(x))>=4 and contains_phrase(source,x)))
+    source=' '.join([item['title'],urllib.parse.unquote(key(item['url'])),*item.get('metadata',[]),item.get('location_excerpt','')])
+    places=LOCALITIES.get(item['country'],[])+[c.get('city') or '' for c in candidates if normalize(c.get('city')) != normalize(search_names(item['title'])[0])]
+    return sorted(dict.fromkeys(x for x in places if x and len(normalize(x))>=4 and contains_phrase(source,x)),key=lambda x: normalize(x) in {'provence','dolomites','south tyrol','french riviera','scotland'})
 
 def locality_match(c,hints):
-    address=' '.join(str(c.get(k) or '') for k in ('address','city','district','state'))
+    address=' '.join(str(c.get(k) or '') for k in ('city','district','state'))
     return any(contains_phrase(address,v) for h in hints for v in [h,*LOCALITY_ALIASES.get(normalize(h),[])])
 
 def property_score(names,c,country,hints):
     # Strip locality words from the expected name only, not the displayed title.
-    generic={'hotel','resort','ryokan','the','and','a','by','spa','luxury','review'} | set(normalize(country).split())
+    generic={'hotel','resort','ryokan','the','and','a','by','spa','luxury','review','villas','villa','boutique','le','la','les'} | set(normalize(country).split())
     geo={w for h in hints for w in normalize(h).split()}
     actual=set(normalize(c.get('name')).split())-generic
     scores=[]
     for n in names:
         expected=set(normalize(n).split())-generic
-        for e in (expected,expected-geo):
-            if e and actual:
-                scores.append(2*len(e&actual)/(len(e)+len(actual)))
+        for e,a in ((expected,actual),(expected-geo,actual-geo)):
+            if e and a:
+                scores.append(2*len(e&a)/(len(e)+len(a)))
     return round(max(scores,default=0),3)
 
 def rank_candidates(item,names,candidates):
@@ -185,7 +197,10 @@ def rank_candidates(item,names,candidates):
         c['name_score']=property_score(names,c,item['country'],hints)
         c['locality_match']=locality_match(c,hints)
         c['specific_place']=c.get('result_type') in ('amenity','building','point_of_interest') or c['accommodation']
-        c['score']=round(.75*c['name_score']+.18*c['locality_match']+.04*c['specific_place']+.03*c['accommodation'],3)
+        specific=[h for h in hints if normalize(h) not in {'provence','dolomites','south tyrol','french riviera','scotland'}]
+        local=locality_match(c,specific) if specific else c['locality_match']
+        conflict=normalize('Scotland') in [normalize(h) for h in hints] and normalize(c.get('state')) in {'england','wales','northern ireland'}
+        c['score']=round(.75*c['name_score']+.18*local+.04*c['specific_place']+.03*c['accommodation']-.25*conflict,3)
     return hints,sorted(candidates,key=lambda c:c['score'],reverse=True)
 
 def preview_geocode(items):
@@ -250,6 +265,7 @@ def main():
             if category!='hotel' or not all(h.get(x) for x in ('name','coordinates','continent','country','region','location')):
                 item={'url':u,'title':title,'image':img,'category':category,'metadata':p.tags}
                 item.update(geography(p.tags, title, k))
+                if category=='hotel': item['location_excerpt']=' '.join(' '.join(p.location_text).split())[:2500]
                 if k==roundup: item.update(continent='Europe',country='France',region='Paris & surroundings')
                 pending.append(item); continue
             h.update(review=u,category='hotel',linkLabel=h.get('linkLabel','Read my review'))
@@ -265,5 +281,6 @@ def main():
     print('Pending hotels with tags:',sum(bool(h['metadata']) for h in hotels),'of',len(hotels))
     print('Pending hotels with continent and country:',sum(bool(h.get('continent') and h.get('country')) for h in hotels),'of',len(hotels))
     preview_geocode(pending)
+    for item in pending: item.pop('location_excerpt',None)
     for name,data in [('locations.json',result),('pending.json',pending)]: (ROOT/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__': main()
