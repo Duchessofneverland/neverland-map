@@ -141,6 +141,53 @@ def match_score(name,candidate,country):
     return round(2*overlap/(len(expected)+len(actual)),3)
 
 
+# Country-scoped locality hints; extend naturally with candidate localities.
+LOCALITIES = {
+ 'United Arab Emirates': ['Dubai','Abu Dhabi'], 'France':['Paris','Chessy','Gordes','Provence','Nice','French Riviera','Marne-la-Vallee'],
+ 'Italy':['Taormina','Lake Como','Tremezzo','Positano','Dolomites','Portofino','Hafling'],
+ 'Switzerland':['Adelboden','Zurich'], 'United Kingdom':['London','Edinburgh','Knightsbridge','Scotland'],
+ 'Japan':['Tokyo','Kyoto','Arashiyama','Toranomon','Urayasu'], 'Poland':['Warsaw','Warszawa'],
+ 'Belgium':['Antwerp','Antwerpen'], 'Netherlands':['Maastricht','Kaatsheuvel'], 'Germany':['Brühl'],
+ 'Sweden':['Stockholm'], 'Thailand':['Phuket'], 'Mauritius':['Trou d Eau Douce','Belle Mare'],
+}
+LOCALITY_ALIASES = {'warsaw':['warszawa'], 'antwerp':['antwerpen'], 'zurich':['zuerich'],
+ 'paris':['chessy','marne la vallee','coupvray'], 'tokyo':['urayasu','maihama'],
+ 'knightsbridge':['london'], 'arashiyama':['kyoto'], 'lake como':['tremezzo','tremezzina']}
+
+def contains_phrase(text, phrase):
+    return ' '+normalize(phrase)+' ' in ' '+normalize(text)+' '
+
+def locality_hints(item, candidates=()):
+    source=' '.join([item['title'],urllib.parse.unquote(key(item['url'])),*item.get('metadata',[])])
+    places=LOCALITIES.get(item['country'],[])+[c.get('city') or '' for c in candidates]
+    return list(dict.fromkeys(x for x in places if x and len(normalize(x))>=4 and contains_phrase(source,x)))
+
+def locality_match(c,hints):
+    address=' '.join(str(c.get(k) or '') for k in ('address','city','district','state'))
+    return any(contains_phrase(address,v) for h in hints for v in [h,*LOCALITY_ALIASES.get(normalize(h),[])])
+
+def property_score(names,c,country,hints):
+    # Strip locality words from the expected name only, not the displayed title.
+    generic={'hotel','resort','ryokan','the','and','a','by','spa','luxury','review'} | set(normalize(country).split())
+    geo={w for h in hints for w in normalize(h).split()}
+    actual=set(normalize(c.get('name')).split())-generic
+    scores=[]
+    for n in names:
+        expected=set(normalize(n).split())-generic
+        for e in (expected,expected-geo):
+            if e and actual:
+                scores.append(2*len(e&actual)/(len(e)+len(actual)))
+    return round(max(scores,default=0),3)
+
+def rank_candidates(item,names,candidates):
+    hints=locality_hints(item,candidates)
+    for c in candidates:
+        c['name_score']=property_score(names,c,item['country'],hints)
+        c['locality_match']=locality_match(c,hints)
+        c['specific_place']=c.get('result_type') in ('amenity','building','point_of_interest') or c['accommodation']
+        c['score']=round(.75*c['name_score']+.18*c['locality_match']+.04*c['specific_place']+.03*c['accommodation'],3)
+    return hints,sorted(candidates,key=lambda c:c['score'],reverse=True)
+
 def preview_geocode(items):
     import os, math
     api_key=os.environ.get('GEOAPIFY_API_KEY')
@@ -148,8 +195,12 @@ def preview_geocode(items):
     for item in items:
         if item['category']!='hotel' or not item.get('country'): continue
         names=search_names(item['title']); country=item['country']; found={}; queries=[]; errors=[]
-        for name in names:
-            query=name+', '+country
+        hints=locality_hints(item)
+        # Prefer specific title clues, but retain the country-only fallback.
+        variants=[(n,h) for n in names[:3] for h in hints[:2]]+[(n,'') for n in names]
+        for name,hint in variants:
+            query=', '.join(dict.fromkeys(x for x in (name,hint,country) if x))
+            if query in queries: continue
             queries.append(query)
             params=urllib.parse.urlencode({'text':query,'format':'json','limit':10,'lang':'en','apiKey':api_key})
             try:
@@ -158,19 +209,23 @@ def preview_geocode(items):
                     if normalize(COUNTRIES.get(str(r.get('country','')).casefold(),str(r.get('country',''))))!=normalize(country): continue
                     lat,lon=r.get('lat'),r.get('lon')
                     if not all(isinstance(v,(float,int)) and math.isfinite(v) for v in (lat,lon)) or not (-90<=lat<=90 and -180<=lon<=180): continue
-                    c={'name':r.get('name'),'address':r.get('formatted'),'city':r.get('city') or r.get('town') or r.get('village'),'coordinates':[lon,lat],'result_type':r.get('result_type'),'category':r.get('category'),'confidence':r.get('rank',{}).get('confidence')}
-                    c['name_score']=max(match_score(n,c,country) for n in names)
+                    c={'name':r.get('name'),'address':r.get('formatted'),'city':r.get('city') or r.get('town') or r.get('village'),'district':r.get('district'),'state':r.get('state'),'coordinates':[lon,lat],'result_type':r.get('result_type'),'category':r.get('category'),'confidence':r.get('rank',{}).get('confidence')}
                     c['accommodation']=any(x in str(c['category'] or '').lower() for x in ('accommodation','hotel','resort','guest_house'))
                     found[(round(lon,5),round(lat,5),normalize(c['name']))]=c
-            except Exception as e:
-                errors.append(type(e).__name__)
+            except Exception as e: errors.append(type(e).__name__)
             finally: time.sleep(.35)
-            if any(c['name_score']>=.9 and c['accommodation'] for c in found.values()): break
-        candidates=sorted(found.values(),key=lambda c:(c['name_score']>=.7 and c['accommodation'],c['name_score'],c['accommodation']),reverse=True)
-        item['geocoding_preview']={'query':queries[0] if queries else '', 'queries':queries,'candidates':candidates[:10],'errors':errors}
+        hints,candidates=rank_candidates(item,names,list(found.values()))
+        top=candidates[0] if candidates else None
+        def distant(c):
+            return math.hypot((c['coordinates'][0]-top['coordinates'][0])*math.cos(math.radians(top['coordinates'][1])),c['coordinates'][1]-top['coordinates'][1])>.005
+        ambiguous=bool(top and any(c['score']>=top['score']-.06 and distant(c) for c in candidates[1:]))
+        strong=bool(top and top['name_score']>=.9 and top['specific_place'] and (not hints or top['locality_match']) and not ambiguous)
+        item['geocoding_preview']={'query':queries[0] if queries else '', 'queries':queries,'locality_hints':hints,'strong_match':strong,'ambiguous':ambiguous,'candidates':candidates[:10],'errors':errors}
     hotels=[i for i in items if i['category']=='hotel']
     print('Hotel searches with candidates:',sum(bool(i.get('geocoding_preview',{}).get('candidates')) for i in hotels),'of',len(hotels))
-    print('Hotels with strong name and accommodation matches:',sum(any(c['name_score']>=.9 and c['accommodation'] for c in i.get('geocoding_preview',{}).get('candidates',[])) for i in hotels),'of',len(hotels))
+    print('Hotels with locality clues:',sum(bool(i.get('geocoding_preview',{}).get('locality_hints')) for i in hotels),'of',len(hotels))
+    print('Hotels with strong unambiguous matches:',sum(bool(i.get('geocoding_preview',{}).get('strong_match')) for i in hotels),'of',len(hotels))
+    print('Hotels with competing locations:',sum(bool(i.get('geocoding_preview',{}).get('ambiguous')) for i in hotels),'of',len(hotels))
 
 def main():
     existing=json.loads((ROOT/'locations.json').read_text()); seeds=json.loads((ROOT/'locations.seed.json').read_text()); overrides=json.loads((ROOT/'overrides.json').read_text())
