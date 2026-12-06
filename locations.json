@@ -1,0 +1,77 @@
+[
+  {
+    "name": "Le Meurice",
+    "location": "Paris, France",
+    "coordinates": [
+      2.3276,
+      48.8651
+    ],
+    "image": "https://images.squarespace-cdn.com/content/v1/5f302b3111ac8562eda9e8a1/5695214f-982b-4b72-a313-c51cf9aa362f/Le_Meurice_Paris_Reviewjpg?format=500w",
+    "review": "https://www.duchessofneverland.com/home/le-meurice-paris-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "continent": "Europe",
+    "country": "France",
+    "region": "Paris & surroundings"
+  },
+  {
+    "name": "Shangri-La Paris",
+    "location": "Paris, France",
+    "coordinates": [
+      2.2937,
+      48.8637
+    ],
+    "image": "https://images.squarespace-cdn.com/content/v1/5f302b3111ac8562eda9e8a1/d4319f89-f15b-4777-8f6a-ab8fedad1f49/Shangri-La_Paris_Stairs.jpg?format=500w",
+    "review": "https://www.duchessofneverland.com/home/shangri-la-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "continent": "Europe",
+    "country": "France",
+    "region": "Paris & surroundings"
+  },
+  {
+    "name": "Le Metropolitan",
+    "location": "Paris, France",
+    "coordinates": [
+      2.2839,
+      48.8657
+    ],
+    "image": "https://images.squarespace-cdn.com/content/v1/5f302b3111ac8562eda9e8a1/777ace52-b734-47a6-8ff2-8bebfd7ae724/Le_Metropolita_Paris.jpg?format=500w",
+    "review": "https://www.duchessofneverland.com/home/unique-hotels-in-paris",
+    "category": "hotel",
+    "linkLabel": "Read the hotel guide",
+    "continent": "Europe",
+    "country": "France",
+    "region": "Paris & surroundings"
+  },
+  {
+    "name": "Le Grand Contrôle",
+    "location": "Versailles, France",
+    "coordinates": [
+      2.1244,
+      48.8024
+    ],
+    "image": "https://images.squarespace-cdn.com/content/v1/5f302b3111ac8562eda9e8a1/1c71e486-5ce4-408c-8f9c-188b07de719b/Airelles_Grand_Controle_Versailles_Room?format=500w",
+    "review": "https://www.duchessofneverland.com/home/le-grand-controle-chateau-de-versailles-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "continent": "Europe",
+    "country": "France",
+    "region": "Paris & surroundings"
+  },
+  {
+    "name": "Abbaye des Vaux de Cernay",
+    "location": "Cernay-la-Ville, France",
+    "coordinates": [
+      1.936,
+      48.685
+    ],
+    "image": "https://images.squarespace-cdn.com/content/v1/5f302b3111ac8562eda9e8a1/53b41d88-13a2-47dc-841d-279fef1fed48/Abbaye_des_Vaux_de_Cernay.jpg?format=500w",
+    "review": "https://www.duchessofneverland.com/home/hotel-reviews/abbaye-des-vaux-de-cernay-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "continent": "Europe",
+    "country": "France",
+    "region": "Paris & surroundings"
+  }
+]
