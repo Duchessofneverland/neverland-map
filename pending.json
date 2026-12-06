@@ -4,450 +4,817 @@
     "title": "Best Luxury Hotels in Europe: My Favorite Bucket List Stays",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67d6cb13c472c83183381ca9/1784988307849/20220504_181347.jpg?format=300w",
     "category": "hotel_roundup",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "hotel inspiration",
+      "travel inspiration"
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/address-sky-view-dubai-review",
     "title": "Address Sky View Hotel Review: Dubai's Peak of Luxury",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/661c1d452f2505447aedcb97/1796561508634/20211114_121426%2B%25281%2529.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "United Arab Emirates",
+      "Hotel reviews"
+    ],
+    "country": "United Arab Emirates"
   },
   {
     "url": "https://www.duchessofneverland.com/home/airelles-gordes-hotel-review",
     "title": "Airelles Gordes La Bastide Hotel Review: Luxury in the Provence",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a656d8dde7f80fc6247745/1796560767673/IMG-20240831-WA0012.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "France",
+      "Weekend getaway",
+      "europe",
+      "Hotel reviews"
+    ],
+    "continent": "Europe",
+    "country": "France"
   },
   {
     "url": "https://www.duchessofneverland.com/home/amsterdam-travel-guide",
     "title": "Discover Amsterdam: Tips and Tricks for a Perfect Visit",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/649a838f7372bf43831b44b0/1793985678351/IMG_20220818_181502_883+%281%29.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Netherlands",
+      "Travel guide",
+      "City trip"
+    ],
+    "country": "Netherlands"
   },
   {
     "url": "https://www.duchessofneverland.com/home/anantara-dubai-review",
     "title": "Anantara The Palm Dubai Resort Review",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/678f8f31b3866d4207598f8b/1793385530858/IMG_20211123_173631_386.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Resorts",
+      "United Arab Emirates",
+      "Middle East"
+    ],
+    "country": "United Arab Emirates"
   },
   {
     "url": "https://www.duchessofneverland.com/home/anantara-maia-seychelles-hotel-review",
     "title": "Anantara Maia Seychelles Resort Review: Paradise Found",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64b4ea3db5782a0bf88deaae/1796561019781/20210828_111145+%281%29.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Seychelles",
+      "Resorts",
+      "Hotel reviews",
+      "Honeymoon destinations"
+    ],
+    "country": "Seychelles"
   },
   {
     "url": "https://www.duchessofneverland.com/home/auschwitz-travel-guide",
     "title": "Auschwitz Guide: What to Expect & How to Prepare",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67fffe2d1709796fa50c7d0b/1785667171461/20220726_200026.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Poland",
+      "Travel guide"
+    ],
+    "country": "Poland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/belmond-grand-hotel-timeo-review",
     "title": "Belmond Grand Hotel Timeo Review: Quiet Luxury in Taormina",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6612716444a0f65a584808f0/1794230441509/20200923_141718%2B%25281%2529.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Italy",
+      "Hotel reviews",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "Italy"
   },
   {
     "url": "https://www.duchessofneverland.com/home/cambrian-adelboden-review",
     "title": "Cambrian Adelboden Hotel Review: Mountains & Modern Luxury",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65435709aea11a288b4275aa/1796561682147/20171026_100551+%283%29.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Winter",
+      "Switzerland",
+      "Hotel reviews",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "Switzerland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/canopy-hilton-london-city",
     "title": "Canopy by Hilton London City Hotel Review: A Modern Stay",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/683f28b459d444604f9945e8/1796561350310/20250511_170352.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "City trip",
+      "Hotel reviews",
+      "England",
+      "London",
+      "London Hotels"
+    ],
+    "country": "United Kingdom"
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/europe/united-kingdom/london/hotels/best-london-hotels",
     "title": "Where to Stay in London: My Favorite Hotels for Every Trip",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a99994c21ef6607b05c5d95/1792855956146/20260326_214007.jpg?format=300w",
     "category": "hotel_roundup",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "hotel inspiration",
+      "united kingdom",
+      "London",
+      "London Hotels",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "United Kingdom"
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/japan/disney/tokyo-disneyland-hotel-review",
     "title": "Tokyo Disneyland Hotel Review: Staying at Disney in Japan",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6acc7ca82eca04663d1be788/1794752787226/IMG-20260926-WA0049.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Theme parks",
+      "Hotel reviews",
+      "Japan",
+      "Tokyo Disney",
+      "disney",
+      "Japan Hotels"
+    ],
+    "country": "Japan"
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/japan/disney/tokyo-disneysea-hotel-miracosta-review",
     "title": "Tokyo DisneySea Hotel MiraCosta Review",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6acce50e5b8e3a0cec0ee98d/1795970367995/processed_20260924_172741.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Theme parks",
+      "Hotel reviews",
+      "Japan",
+      "Tokyo Disney",
+      "disney",
+      "Japan Hotels"
+    ],
+    "country": "Japan"
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/hoshinoya-kyoto",
     "title": "Hoshinoya Kyoto Hotel Review: Luxury Ryokan in Arashiyama",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6af9c93c6b6c3a05a6e9ca3f/1796550116478/IMG-20261005-WA0055.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "Japan",
+      "Asia",
+      "Japan Hotels"
+    ],
+    "continent": "Asia",
+    "country": "Japan"
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/park-hyatt-kyoto",
     "title": "Park Hyatt Kyoto Hotel Review: Luxury in Historic Kyoto",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6af8511f7d838631b8e6e6ef/1796550151019/20261001_172208.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "Japan",
+      "Asia",
+      "Japan Hotels"
+    ],
+    "continent": "Asia",
+    "country": "Japan"
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/tokyo-edition-toranomon",
     "title": "Tokyo EDITION Toranomon Hotel Review: Front-Row Tower Views",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6aff1a7cdf7af248891d3399/1796550396488/IMG-20260922-WA0040.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "Japan",
+      "Asia",
+      "Japan Hotels"
+    ],
+    "continent": "Asia",
+    "country": "Japan"
   },
   {
     "url": "https://www.duchessofneverland.com/home/disneyland-hotel-paris-review",
     "title": "Disneyland Hotel Paris Review: Once Upon a Dream",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702d64a0f58754aff56a6d7/1784560578197/20240927_121828+%281%29.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "disneyland",
+      "Theme parks",
+      "Hotel reviews",
+      "France"
+    ],
+    "country": "France"
   },
   {
     "url": "https://www.duchessofneverland.com/home/disneyland-paris-hotel-castle-club-review",
     "title": "Disneyland Paris Hotel Castle Club Rooms Review",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68ea0e6acb7a847a75e15203/1783177227860/20250925_221747+%282%29.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "disneyland",
+      "Hotel reviews",
+      "Theme parks",
+      "France"
+    ],
+    "country": "France"
   },
   {
     "url": "https://www.duchessofneverland.com/home/french-riviera-travel-guide",
     "title": "South of France Travel Guide: What To Know Before You Go",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/666590f68c31fc11c5ed7c68/1784543807466/20240523_162231+%281%29.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Travel guide",
+      "France",
+      "City trip"
+    ],
+    "country": "France"
   },
   {
     "url": "https://www.duchessofneverland.com/home/glenagles-hotel-review",
     "title": "Gleneagles Review: Inside Scotland’s Most Legendary Hotel",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6848366559533f6a48ebe3aa/1794504017308/IMG_20250605_095821_239.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "Scotland"
+    ],
+    "country": "United Kingdom"
   },
   {
     "url": "https://www.duchessofneverland.com/home/grand-hotel-tremezzo-review",
     "title": "Grand Hotel Tremezzo Review: La Dolce Vita on Lake Como",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702be75eabf811f9cd9e4a2/1794044975861/processed_20240903_145011.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Italy",
+      "Hotel reviews",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "Italy"
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-bristol-warsaw-review",
     "title": "Hotel Bristol Review: Elegance in the Heart of Warsaw",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a89d263cf9312ecb0078ff/1787819557085/20240731_174923+%282%29.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Poland",
+      "City trip",
+      "Hotel reviews"
+    ],
+    "country": "Poland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-reviews/botanic-sanctuary-antwerp-review",
     "title": "Botanic Sanctuary Antwerp Hotel Review: A Peaceful Getaway",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6932a80f8dbad7205549055a/1794915780607/20251123_171000.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "Weekend getaway",
+      "City trip"
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-reviews/efteling-grand-hotel-review",
     "title": "Efteling Grand Hotel Review: Sleep Inside a Fairy Tale",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/688e281ca39c756031033620/1795182853422/20250801_105254+%281%29.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Theme parks",
+      "Hotel reviews"
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-reviews/kruisheren-hotel-maastricht-review",
     "title": "Kruisherenhotel Maastricht Review: A Unique Boutique Stay",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/686947f99ab5492af5fbadda/1796561069682/IMG_20240827_112859_450.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "Netherlands"
+    ],
+    "country": "Netherlands"
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-reviews/phantasialand-hotel-charles-lindbergh",
     "title": "Phantasialand Charles Lindbergh Review: Best Themed Hotel",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/693195b58ff6be4f814c189b/1794916148692/20251114_162230.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "Theme parks"
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-rival-stockholm-review",
     "title": "Hotel Rival Review: The Perfect Stockholm Getaway",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66698e0e3512df563b62ad92/1784098967932/processed_20240515_143128.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Sweden",
+      "Hotel reviews",
+      "City trip"
+    ],
+    "country": "Sweden"
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-villa-honegg-review",
     "title": "Hotel Villa Honegg Review: Peaceful Escapes",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702ce53aee11e3b24ffd8e7/1784559445111/20240906_110704.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Switzerland",
+      "Hotel reviews",
+      "spa & welness"
+    ],
+    "country": "Switzerland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/kasteel-de-haar-travel-guide",
     "title": "Visiting Kasteel de Haar: Netherlands’ Most Beautiful Castle",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/683828777010955e22b12519/1794503009528/20250505_140815.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Netherlands",
+      "Travel guide"
+    ],
+    "country": "Netherlands"
   },
   {
     "url": "https://www.duchessofneverland.com/home/keemala-phuket-hotel-review",
     "title": "Keemala Phuket Review: Nature-Inspired Luxury",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65327ec7c6408833cb1e5624/1796560810563/IMG-20230609-WA0001+%281%29.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Thailand",
+      "Hotel reviews",
+      "Resorts"
+    ],
+    "country": "Thailand"
   },
   {
     "url": "https://www.duchessofneverland.com/home/keukenhof-travel-guide",
     "title": "Keukenhof Guide - All You Need To Know",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6804a869df4b1d0721b2757c/1785667279602/IMG_20190422_132725_416.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Netherlands",
+      "Travel guide"
+    ],
+    "country": "Netherlands"
   },
   {
     "url": "https://www.duchessofneverland.com/home/kings-day-travel-guide",
     "title": "King’s Day Amsterdam: Your Guide to the City’s Biggest Party",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68385a625638d32feeba908c/1793984995140/IMG-20250529-WA0007.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Netherlands",
+      "Travel guide"
+    ],
+    "country": "Netherlands"
   },
   {
     "url": "https://www.duchessofneverland.com/home/krakow-long-weekend-travel-guide",
     "title": "Kraków Weekend Itinerary: How To Spend 3 Days in the City",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64983ecbc7fb5134d637c143/1787818851837/20230819_193054%2B%25281%2529.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Poland",
+      "Travel guide",
+      "City trip"
+    ],
+    "country": "Poland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/le-negresco-hotel-review",
     "title": "Le Negresco Nice Review: The Iconic French Riviera Hotel",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66e68f187e70cc34bc668842/1784544862091/processed_20240831_193000.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "France",
+      "Hotel reviews",
+      "City trip"
+    ],
+    "country": "France"
   },
   {
     "url": "https://www.duchessofneverland.com/home/le-sirenuse-hotel-review-is-it-the-best-hotel-in-positano",
     "title": "Le Sirenuse Review: Staying at Positano’s Most Iconic Hotel",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/62aa2a6298b63103651296ad/1793372491165/20220505_123705.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Italy",
+      "Hotel reviews"
+    ],
+    "country": "Italy"
   },
   {
     "url": "https://www.duchessofneverland.com/home/mauritius-luxury-hotels",
     "title": "Best Luxury Hotels in Mauritius: Where to Stay",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65a282552e601b5d7dc08b0d/1796562824642/2023-10-04+17_51_33.428%2B0400+%282%29.jpg?format=300w",
     "category": "hotel_roundup",
-    "metadata": []
+    "metadata": [
+      "Mauritius",
+      "Resorts",
+      "Honeymoon destinations",
+      "hotel inspiration",
+      "Hotel reviews",
+      "Africa"
+    ],
+    "continent": "Africa",
+    "country": "Mauritius"
   },
   {
     "url": "https://www.duchessofneverland.com/home/miramonti-boutique-hotel-review",
     "title": "Miramonti Boutique Hotel Review: Getaway to the Dolomites",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a5ffc82c21bf1de437d3c4/1793904072920/Shared%2Bfrom%2BLightroom%2Bmobile%2B%25288%2529.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Italy",
+      "Hotel reviews",
+      "spa & welness",
+      "Weekend getaway",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "Italy"
   },
   {
     "url": "https://www.duchessofneverland.com/home/old-town-chambers-edinburgh-review",
     "title": "Old Town Chambers Edinburgh Hotel Review: An Apartment Stay",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68483676189cdc4ccfb30ff7/1796561782644/20250608_110156.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "Scotland",
+      "City trip"
+    ],
+    "country": "United Kingdom"
   },
   {
     "url": "https://www.duchessofneverland.com/home/one-and-only-portonovi-review",
     "title": "One&Only Portonovi Resort Review: Luxury in Montenegro",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/662803deaf5c50577f7fcc19/1796561480020/20220902_191238.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Resorts",
+      "Hotel reviews",
+      "Weekend getaway",
+      "Montenegro",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "Montenegro"
   },
   {
     "url": "https://www.duchessofneverland.com/home/one-only-le-saint-geran-review",
     "title": "One&Only Le Saint Géran Mauritius Hotel Review",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67e2a20905c25332c6132d5d/1796562810664/20231004_134337+%281%29.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Mauritius",
+      "Resorts",
+      "Hotel reviews",
+      "Honeymoon destinations",
+      "Africa"
+    ],
+    "continent": "Africa",
+    "country": "Mauritius"
   },
   {
     "url": "https://www.duchessofneverland.com/home/qasr-al-sarab-review",
     "title": "Qasr Al Sarab Review: A Luxury UAE Desert Resort",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64b4e12a3ee306752cdbdd42/1793983009901/20181005_105446%2B%25282%2529.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "United Arab Emirates",
+      "Hotel reviews",
+      "Resorts",
+      "Middle East"
+    ],
+    "country": "United Arab Emirates"
   },
   {
     "url": "https://www.duchessofneverland.com/home/shangri-la-le-touessrok-mauritius-review",
     "title": "Shangri-La Le Touessrok Mauritius Hotel Review",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67e587805b58951a13277b86/1796458118731/processed_20230930_104933.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Mauritius",
+      "Resorts",
+      "Hotel reviews",
+      "Honeymoon destinations"
+    ],
+    "country": "Mauritius"
   },
   {
     "url": "https://www.duchessofneverland.com/home/splendido-belmond-review",
     "title": "Belmond Hotel Splendido Review: Portofino's Italian Glamour",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66e6e1ef5235e30f46f33898/1794131161291/20240902_093805.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Italy",
+      "Hotel reviews",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "Italy"
   },
   {
     "url": "https://www.duchessofneverland.com/home/taylor-swift-london-guide",
     "title": "A Taylor Swift Travel Guide to London — So Long, London? Not Yet",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6804e70f040c0a5ab0ebdad7/1794046319926/20250510_184048.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Taylor Swift",
+      "Travel guide",
+      "Music",
+      "England",
+      "London",
+      "City trip"
+    ],
+    "country": "United Kingdom"
   },
   {
     "url": "https://www.duchessofneverland.com/home/the-dolder-grand-zurich-review",
     "title": "The Dolder Grand Hotel Zurich Review: From Spa Days to Mountain Views",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67fd6114e51bd36170e016d6/1785664845311/20190216_172141.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "Switzerland",
+      "City trip",
+      "spa & welness"
+    ],
+    "country": "Switzerland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/the-witchery-edinburgh-review",
     "title": "The Witchery by the Castle Review: Edinburgh's Haunted Hotel",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/684836834dfc221f8fb6edcb/1794991485267/20250608_155154+%281%29.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "Scotland"
+    ],
+    "country": "United Kingdom"
   },
   {
     "url": "https://www.duchessofneverland.com/home/theme-parks/disney/newport-bay-club",
     "title": "Newport Bay Club Review: Best Mid-Range Disneyland Paris Hotel?",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69ef6a82275f1e097cc12a0c/1794916972144/20260419_112359.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "disneyland",
+      "Theme parks",
+      "Hotel reviews",
+      "France"
+    ],
+    "country": "France"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/kimpton-fitzroy-review",
     "title": "Kimpton Fitzroy London Hotel Review: Luxury & Titanic History",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a132a4b2063d776bd580aee/1794914719794/IMG-20260815-WA0012.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "City trip",
+      "Hotel reviews",
+      "London",
+      "England",
+      "London Hotels",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "United Kingdom"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/the-franklin-review",
     "title": "The Franklin London Review: Boutique Hotel in Knightsbridge",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6adc9fb9d7d58634f9505d93/1794658623209/20260908_130142.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "City trip",
+      "Hotel reviews",
+      "London",
+      "England",
+      "London Hotels",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "United Kingdom"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/the-lanesborough-hotel-review",
     "title": "The Lanesborough London Hotel Review: Luxury in Knightsbridge",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69a9d8f310ba8177fc3766e3/1794915676753/IMG-20260219-WA0056+%281%29.jpg?format=300w",
     "category": "hotel",
-    "metadata": []
+    "metadata": [
+      "City trip",
+      "Hotel reviews",
+      "London",
+      "England",
+      "London Hotels"
+    ],
+    "country": "United Kingdom"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/france/reims-travel-guide",
     "title": "Reims Travel Guide: What to Do, Where to Stay & Champagne",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a1ff363041e435ca2683ee2/1793120373207/20260529_155435.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "City trip",
+      "France",
+      "Travel guide"
+    ],
+    "country": "France"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/krakow-christmas-market",
     "title": "Kraków Christmas Market: What to Expect & My Tips",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a6080881393633efb6e5fb7/1788093024737/20231223_173049.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Travel guide",
+      "Poland",
+      "Winter",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "Poland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/krakow-travel-guide",
     "title": "Kraków Travel Guide: My Tips for First-Time Visitors",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a607e687b76d338bcf47205/1791461163298/20260814_164119.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Poland",
+      "City trip",
+      "europe",
+      "Travel guide"
+    ],
+    "continent": "Europe",
+    "country": "Poland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/where-to-stay-in-zakopane",
     "title": "Where to Stay in Zakopane: Best Areas & My Recommendations",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a97e78213784d4bcb5bcf54/1794040012608/20260502_081752.jpg?format=300w",
     "category": "hotel_roundup",
-    "metadata": []
+    "metadata": [
+      "Poland",
+      "City trip",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "Poland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/zakopane-travel-guide",
     "title": "Zakopane Travel Guide: Plan the Perfect Trip",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a3d19c05ad70f62f985b0eb/1794919434879/20230808_160808.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Poland",
+      "City trip",
+      "Summer",
+      "europe"
+    ],
+    "continent": "Europe",
+    "country": "Poland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/christmas-markets-colmar-strasbourg",
     "title": "Colmar vs Strasbourg: The Ultimate Christmas Market Showdown",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/659a845524f1a5401cc27a55/1792674227043/Shared%2Bfrom%2BLightroom%2Bmobile%2B%25283%2529.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "France",
+      "Winter"
+    ],
+    "country": "France"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/disneyland-travel-guide",
     "title": "Disneyland Paris Travel Guide: Tips, Tricks & What to Know",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67f2591e9499af65ed4cf628/1785662940220/20180428_094304+%283%29.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "disneyland",
+      "Travel guide",
+      "Theme parks",
+      "France"
+    ],
+    "country": "France"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/efteling-travel-guide",
     "title": "Efteling Travel Guide: What to Know Before Visiting",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/676284f9a94557760e160ade/1784710969681/IMG_20190323_202946_309.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Theme parks",
+      "Netherlands",
+      "Travel guide"
+    ],
+    "country": "Netherlands"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/mauritius-travel-guide",
     "title": "Mauritius Travel Guide: Your Ticket To Paradise",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65377f1ac5cb997698ed981f/1792666295837/20231005_153811.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Mauritius",
+      "Travel guide",
+      "Honeymoon destinations"
+    ],
+    "country": "Mauritius"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/phantasialand-travel-guide",
     "title": "Phantasialand Germany Travel Guide: Tips & What to Know",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6919d7c0080a0e2f5e128ffc/1794916264808/20251115_090032%2B%25282%2529.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Travel guide",
+      "Theme parks"
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/santorini-travel-guide",
     "title": "Santorini Travel Guide: Where to Stay, Eat & Explore",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/688a014fc8d7df63b63e4653/1795077541075/IMG_20190830_195547_967+%281%29.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Greece",
+      "Travel guide"
+    ],
+    "country": "Greece"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/travel-guides/puglia-travel-guide",
     "title": "Puglia Travel Guide: What to See, Do & Eat",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68c6d3739f3c6b1dccaa0f8c/1783177717741/Pastel+Elegant+Aesthetic+Valentine%27s+Day+Moodboard+Pinterest+Pin.png?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Italy",
+      "Travel guide",
+      "puglia"
+    ],
+    "country": "Italy"
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/zakopane-winter-travel-guide",
     "title": "Zakopane Travel Guide: The Perfect Winter Escape",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65464857341d672e354e727b/1794045249410/20211220_185006%2B%25281%2529.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Poland",
+      "Winter",
+      "Travel guide",
+      "City trip"
+    ],
+    "country": "Poland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/unique-hotels-in-paris",
     "title": "Unique Hotels in Paris: The Coolest Places to Stay",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64145a5daaedd6346d2e4c9b/1794046773524/20220924_161659.jpg?format=300w",
     "category": "hotel_roundup",
-    "metadata": [],
-    "continent": "Europe",
+    "metadata": [
+      "France",
+      "Hotel reviews",
+      "hotel inspiration"
+    ],
     "country": "France",
+    "continent": "Europe",
     "region": "Paris & surroundings"
   },
   {
@@ -455,20 +822,33 @@
     "title": "Unforgettable Stays: 8 Unique Hotels Around the World I Highly Recommend",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/649aa634d4a77f48b6c6cd65/1784971210708/20181008_162002%2B%25281%2529.jpg?format=300w",
     "category": "hotel_roundup",
-    "metadata": []
+    "metadata": [
+      "Hotel reviews",
+      "travel inspiration",
+      "hotel inspiration"
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/zakopane-summer-travel-guide",
     "title": "Zakopane Summer Travel Guide: What to See, Do & Stay",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6498303e297cff63428c17a6/1794045116097/20260501_165711.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Poland",
+      "City trip",
+      "Summer"
+    ],
+    "country": "Poland"
   },
   {
     "url": "https://www.duchessofneverland.com/home/zakrzowek-krakow-travel-guide",
     "title": "Zakrzówek Travel Guide: All You Need To Know Before Visiting Kraków's Hidden Pools",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64eb251dbe1fbe3f7e50cf52/1788080303173/20230815_122117.jpg?format=300w",
     "category": "destination_guide",
-    "metadata": []
+    "metadata": [
+      "Travel guide",
+      "Poland"
+    ],
+    "country": "Poland"
   }
 ]
