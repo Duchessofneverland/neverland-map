@@ -109,33 +109,68 @@ def classify(k,title,tags):
     if 'hotel reviews' in tags.lower(): return 'hotel_candidate'
     return None
 
+def normalize(s):
+    import unicodedata
+    s=unicodedata.normalize('NFKD',str(s or '').casefold())
+    return ' '.join(re.findall(r'[a-z0-9]+',''.join(c for c in s if not unicodedata.combining(c)).replace('&',' and ')))
+
+
+def search_names(title):
+    name=re.split(r'\breview\b',title,maxsplit=1,flags=re.I)[0].strip(' :-')
+    if 'castle club' in name.casefold(): name='Disneyland Hotel Paris'
+    clean=normalize(name)
+    aliases=[]
+    for pattern, variants in [
+        ('old town chambers',['Old Town Chambers Edinburgh','Cheval Old Town Chambers Edinburgh']),
+        ('saint geran',['One & Only Le Saint Geran','Le Saint Geran']),
+        ('touessrok',['Shangri-La Le Touessrok','Le Touessrok Resort','Le Touessrok']),
+        ('disneyland hotel paris',['Disneyland Hotel Chessy','Disneyland Hotel Marne-la-Vallee']),
+    ]:
+        if pattern in clean: aliases.extend(variants)
+    simplified=re.sub(r'\b(hotel|resort|ryokan)\b',' ',clean)
+    simplified=' '.join(simplified.split())
+    return list(dict.fromkeys(x for x in [name, *aliases, clean, simplified] if x))
+
+
+def match_score(name,candidate,country):
+    generic={'hotel','resort','ryokan','the','and','a','by','spa','luxury','review'} | set(normalize(country).split())
+    expected=set(normalize(name).split())-generic
+    actual=set(normalize(candidate.get('name')).split())-generic
+    if not expected or not actual: return 0
+    overlap=len(expected & actual)
+    return round(2*overlap/(len(expected)+len(actual)),3)
+
+
 def preview_geocode(items):
-    import os, unicodedata, math
+    import os, math
     api_key=os.environ.get('GEOAPIFY_API_KEY')
     if not api_key: raise RuntimeError('Missing GEOAPIFY_API_KEY secret')
-    def normalize(s):
-        return ' '.join(re.findall(r'[a-z0-9]+',unicodedata.normalize('NFKD',s.casefold()).encode('ascii','ignore').decode()))
     for item in items:
         if item['category']!='hotel' or not item.get('country'): continue
-        name=re.split(r'\breview\b',item['title'],maxsplit=1,flags=re.I)[0].strip(' :-')
-        if 'castle club' in name.casefold(): name='Disneyland Hotel Paris'
-        query=name+', '+item['country']
-        params=urllib.parse.urlencode({'text':query,'format':'json','limit':5,'lang':'en','apiKey':api_key})
-        try:
-            data=json.loads(fetch('https://api.geoapify.com/v1/geocode/search?'+params))
-            candidates=[]
-            for r in data.get('results',[]):
-                if normalize(COUNTRIES.get(str(r.get('country','')).casefold(),str(r.get('country',''))))!=normalize(item['country']): continue
-                lat,lon=r.get('lat'),r.get('lon')
-                if not all(isinstance(v,(float,int)) and math.isfinite(v) for v in (lat,lon)) or not (-90<=lat<=90 and -180<=lon<=180): continue
-                candidates.append({'name':r.get('name'),'address':r.get('formatted'),'city':r.get('city') or r.get('town') or r.get('village'),'coordinates':[lon,lat],'result_type':r.get('result_type'),'category':r.get('category'),'confidence':r.get('rank',{}).get('confidence')})
-            item['geocoding_preview']={'query':query,'candidates':candidates}
-        except Exception as e:
-            # Never log the request URL, which contains the secret.
-            item['geocoding_preview']={'query':query,'error':type(e).__name__}
-        time.sleep(.35)
+        names=search_names(item['title']); country=item['country']; found={}; queries=[]; errors=[]
+        for name in names:
+            query=name+', '+country
+            queries.append(query)
+            params=urllib.parse.urlencode({'text':query,'format':'json','limit':10,'lang':'en','apiKey':api_key})
+            try:
+                data=json.loads(fetch('https://api.geoapify.com/v1/geocode/search?'+params))
+                for r in data.get('results',[]):
+                    if normalize(COUNTRIES.get(str(r.get('country','')).casefold(),str(r.get('country',''))))!=normalize(country): continue
+                    lat,lon=r.get('lat'),r.get('lon')
+                    if not all(isinstance(v,(float,int)) and math.isfinite(v) for v in (lat,lon)) or not (-90<=lat<=90 and -180<=lon<=180): continue
+                    c={'name':r.get('name'),'address':r.get('formatted'),'city':r.get('city') or r.get('town') or r.get('village'),'coordinates':[lon,lat],'result_type':r.get('result_type'),'category':r.get('category'),'confidence':r.get('rank',{}).get('confidence')}
+                    c['name_score']=max(match_score(n,c,country) for n in names)
+                    c['accommodation']=any(x in str(c['category'] or '').lower() for x in ('accommodation','hotel','resort','guest_house'))
+                    found[(round(lon,5),round(lat,5),normalize(c['name']))]=c
+            except Exception as e:
+                errors.append(type(e).__name__)
+            finally: time.sleep(.35)
+            if any(c['name_score']>=.9 and c['accommodation'] for c in found.values()): break
+        candidates=sorted(found.values(),key=lambda c:(c['name_score']>=.7 and c['accommodation'],c['name_score'],c['accommodation']),reverse=True)
+        item['geocoding_preview']={'query':queries[0] if queries else '', 'queries':queries,'candidates':candidates[:10],'errors':errors}
     hotels=[i for i in items if i['category']=='hotel']
     print('Hotel searches with candidates:',sum(bool(i.get('geocoding_preview',{}).get('candidates')) for i in hotels),'of',len(hotels))
+    print('Hotels with strong name and accommodation matches:',sum(any(c['name_score']>=.9 and c['accommodation'] for c in i.get('geocoding_preview',{}).get('candidates',[])) for i in hotels),'of',len(hotels))
 
 def main():
     existing=json.loads((ROOT/'locations.json').read_text()); seeds=json.loads((ROOT/'locations.seed.json').read_text()); overrides=json.loads((ROOT/'overrides.json').read_text())
