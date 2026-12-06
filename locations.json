@@ -6,7 +6,7 @@
       2.3276,
       48.8651
     ],
-    "image": "https://images.squarespace-cdn.com/content/v1/5f302b3111ac8562eda9e8a1/5695214f-982b-4b72-a313-c51cf9aa362f/Le_Meurice_Paris_Reviewjpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702d610cd23d0206a29ef5b/1796561418076/20240926_100015.jpg?format=300w",
     "review": "https://www.duchessofneverland.com/home/le-meurice-paris-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
@@ -21,7 +21,7 @@
       2.2937,
       48.8637
     ],
-    "image": "https://images.squarespace-cdn.com/content/v1/5f302b3111ac8562eda9e8a1/d4319f89-f15b-4777-8f6a-ab8fedad1f49/Shangri-La_Paris_Stairs.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/648bf90f81f51d666e65756f/1794504143573/20210926_101106.jpg?format=300w",
     "review": "https://www.duchessofneverland.com/home/shangri-la-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
@@ -36,7 +36,7 @@
       2.1244,
       48.8024
     ],
-    "image": "https://images.squarespace-cdn.com/content/v1/5f302b3111ac8562eda9e8a1/1c71e486-5ce4-408c-8f9c-188b07de719b/Airelles_Grand_Controle_Versailles_Room?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64aaa7cb3cc1765a582acea0/1795103784712/Shared%2Bfrom%2BLightroom%2Bmobile%2B%252820%2529.jpg?format=300w",
     "review": "https://www.duchessofneverland.com/home/le-grand-controle-chateau-de-versailles-review",
     "category": "hotel",
     "linkLabel": "Read my review",
@@ -51,12 +51,597 @@
       1.936,
       48.685
     ],
-    "image": "https://images.squarespace-cdn.com/content/v1/5f302b3111ac8562eda9e8a1/53b41d88-13a2-47dc-841d-279fef1fed48/Abbaye_des_Vaux_de_Cernay.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68fdf89c3a025f7373a756e7/1794917666224/20250927_122109%2B%25281%2529.jpg?format=300w",
     "review": "https://www.duchessofneverland.com/home/hotel-reviews/abbaye-des-vaux-de-cernay-review",
     "category": "hotel",
     "linkLabel": "Read my review",
     "continent": "Europe",
     "country": "France",
     "region": "Paris & surroundings"
+  },
+  {
+    "name": "Address Sky View",
+    "region": "Dubai",
+    "location": "Dubai, United Arab Emirates",
+    "country": "United Arab Emirates",
+    "continent": "Asia",
+    "coordinates": [
+      55.2706854,
+      25.2014019
+    ],
+    "review": "https://www.duchessofneverland.com/home/address-sky-view-dubai-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/661c1d452f2505447aedcb97/1796561508634/20211114_121426%2B%25281%2529.jpg?format=300w"
+  },
+  {
+    "name": "Airelles Gordes, La Bastide",
+    "region": "Provence",
+    "location": "Gordes, France",
+    "country": "France",
+    "continent": "Europe",
+    "coordinates": [
+      5.198745,
+      43.911606
+    ],
+    "review": "https://www.duchessofneverland.com/home/airelles-gordes-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a656d8dde7f80fc6247745/1796560767673/IMG-20240831-WA0012.jpg?format=300w"
+  },
+  {
+    "name": "Anantara The Palm Dubai",
+    "region": "Dubai",
+    "location": "Dubai, United Arab Emirates",
+    "country": "United Arab Emirates",
+    "continent": "Asia",
+    "coordinates": [
+      55.1528873,
+      25.1296342
+    ],
+    "review": "https://www.duchessofneverland.com/home/anantara-dubai-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/678f8f31b3866d4207598f8b/1793385530858/IMG_20211123_173631_386.jpg?format=300w"
+  },
+  {
+    "name": "Anantara Maia Seychelles",
+    "region": "Mahé",
+    "location": "Anse Boileau, Seychelles",
+    "country": "Seychelles",
+    "continent": "Africa",
+    "coordinates": [
+      55.4798589,
+      -4.7172646
+    ],
+    "review": "https://www.duchessofneverland.com/home/anantara-maia-seychelles-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64b4ea3db5782a0bf88deaae/1796561019781/20210828_111145+%281%29.jpg?format=300w"
+  },
+  {
+    "name": "Grand Hotel Timeo, A Belmond Hotel",
+    "region": "Taormina",
+    "location": "Taormina, Italy",
+    "country": "Italy",
+    "continent": "Europe",
+    "coordinates": [
+      15.29076,
+      37.85261
+    ],
+    "review": "https://www.duchessofneverland.com/home/belmond-grand-hotel-timeo-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6612716444a0f65a584808f0/1794230441509/20200923_141718%2B%25281%2529.jpg?format=300w"
+  },
+  {
+    "name": "The Cambrian",
+    "region": "Adelboden",
+    "location": "Adelboden, Switzerland",
+    "country": "Switzerland",
+    "continent": "Europe",
+    "coordinates": [
+      7.5611808,
+      46.4935487
+    ],
+    "review": "https://www.duchessofneverland.com/home/cambrian-adelboden-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65435709aea11a288b4275aa/1796561682147/20171026_100551+%283%29.jpg?format=300w"
+  },
+  {
+    "name": "Canopy by Hilton London City",
+    "region": "London",
+    "location": "London, United Kingdom",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "coordinates": [
+      -0.075287,
+      51.51293
+    ],
+    "review": "https://www.duchessofneverland.com/home/canopy-hilton-london-city",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/683f28b459d444604f9945e8/1796561350310/20250511_170352.jpg?format=300w"
+  },
+  {
+    "name": "Tokyo Disneyland Hotel",
+    "region": "Tokyo Disney Resort",
+    "location": "Urayasu, Japan",
+    "country": "Japan",
+    "continent": "Asia",
+    "coordinates": [
+      139.8782719,
+      35.6368248
+    ],
+    "review": "https://www.duchessofneverland.com/home/destinations/japan/disney/tokyo-disneyland-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6acc7ca82eca04663d1be788/1794752787226/IMG-20260926-WA0049.jpg?format=300w"
+  },
+  {
+    "name": "Tokyo DisneySea Hotel MiraCosta",
+    "region": "Tokyo Disney Resort",
+    "location": "Urayasu, Japan",
+    "country": "Japan",
+    "continent": "Asia",
+    "coordinates": [
+      139.8879707,
+      35.6273011
+    ],
+    "review": "https://www.duchessofneverland.com/home/destinations/japan/disney/tokyo-disneysea-hotel-miracosta-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6acce50e5b8e3a0cec0ee98d/1795970367995/processed_20260924_172741.jpg?format=300w"
+  },
+  {
+    "name": "HOSHINOYA Kyoto",
+    "region": "Kyoto",
+    "location": "Kyoto, Japan",
+    "country": "Japan",
+    "continent": "Asia",
+    "coordinates": [
+      135.6666274,
+      35.0162666
+    ],
+    "review": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/hoshinoya-kyoto",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6af9c93c6b6c3a05a6e9ca3f/1796550116478/IMG-20261005-WA0055.jpg?format=300w"
+  },
+  {
+    "name": "Park Hyatt Kyoto",
+    "region": "Kyoto",
+    "location": "Kyoto, Japan",
+    "country": "Japan",
+    "continent": "Asia",
+    "coordinates": [
+      135.7810481,
+      34.998989
+    ],
+    "review": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/park-hyatt-kyoto",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6af8511f7d838631b8e6e6ef/1796550151019/20261001_172208.jpg?format=300w"
+  },
+  {
+    "name": "The Tokyo EDITION, Toranomon",
+    "region": "Tokyo",
+    "location": "Tokyo, Japan",
+    "country": "Japan",
+    "continent": "Asia",
+    "coordinates": [
+      139.7454448,
+      35.6647099
+    ],
+    "review": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/tokyo-edition-toranomon",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6aff1a7cdf7af248891d3399/1796550396488/IMG-20260922-WA0040.jpg?format=300w"
+  },
+  {
+    "name": "Disneyland Hotel Paris",
+    "region": "Paris & surroundings",
+    "location": "Chessy, France",
+    "country": "France",
+    "continent": "Europe",
+    "coordinates": [
+      2.7810101,
+      48.8709272
+    ],
+    "review": "https://www.duchessofneverland.com/home/disneyland-hotel-paris-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702d64a0f58754aff56a6d7/1784560578197/20240927_121828+%281%29.jpg?format=300w"
+  },
+  {
+    "name": "Disneyland Hotel Paris – Castle Club",
+    "region": "Paris & surroundings",
+    "location": "Chessy, France",
+    "country": "France",
+    "continent": "Europe",
+    "coordinates": [
+      2.7810101,
+      48.8709272
+    ],
+    "review": "https://www.duchessofneverland.com/home/disneyland-paris-hotel-castle-club-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68ea0e6acb7a847a75e15203/1783177227860/20250925_221747+%282%29.jpg?format=300w"
+  },
+  {
+    "name": "Gleneagles",
+    "region": "Scotland",
+    "location": "Auchterarder, United Kingdom",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "coordinates": [
+      -3.7517422,
+      56.2834115
+    ],
+    "review": "https://www.duchessofneverland.com/home/glenagles-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6848366559533f6a48ebe3aa/1796567962272/IMG_20250605_095821_239.jpg?format=300w"
+  },
+  {
+    "name": "Grand Hotel Tremezzo",
+    "region": "Lake Como",
+    "location": "Tremezzina, Italy",
+    "country": "Italy",
+    "continent": "Europe",
+    "coordinates": [
+      9.2284382,
+      45.9848932
+    ],
+    "review": "https://www.duchessofneverland.com/home/grand-hotel-tremezzo-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702be75eabf811f9cd9e4a2/1794044975861/processed_20240903_145011.jpg?format=300w"
+  },
+  {
+    "name": "Hotel Bristol",
+    "region": "Warsaw",
+    "location": "Warsaw, Poland",
+    "country": "Poland",
+    "continent": "Europe",
+    "coordinates": [
+      21.0157244,
+      52.2424038
+    ],
+    "review": "https://www.duchessofneverland.com/home/hotel-bristol-warsaw-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a89d263cf9312ecb0078ff/1796568017605/20240731_174923+%282%29.jpg?format=300w"
+  },
+  {
+    "name": "Botanic Sanctuary Antwerp",
+    "region": "Antwerp",
+    "location": "Antwerp, Belgium",
+    "country": "Belgium",
+    "continent": "Europe",
+    "coordinates": [
+      4.4057049,
+      51.2136338
+    ],
+    "review": "https://www.duchessofneverland.com/home/hotel-reviews/botanic-sanctuary-antwerp-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6932a80f8dbad7205549055a/1794915780607/20251123_171000.jpg?format=300w"
+  },
+  {
+    "name": "Efteling Grand Hotel",
+    "region": "Kaatsheuvel",
+    "location": "Kaatsheuvel, Netherlands",
+    "country": "Netherlands",
+    "continent": "Europe",
+    "coordinates": [
+      5.0450988,
+      51.6494048
+    ],
+    "review": "https://www.duchessofneverland.com/home/hotel-reviews/efteling-grand-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/688e281ca39c756031033620/1795182853422/20250801_105254+%281%29.jpg?format=300w"
+  },
+  {
+    "name": "Kruisherenhotel Maastricht",
+    "region": "Maastricht",
+    "location": "Maastricht, Netherlands",
+    "country": "Netherlands",
+    "continent": "Europe",
+    "coordinates": [
+      5.6838029,
+      50.8487435
+    ],
+    "review": "https://www.duchessofneverland.com/home/hotel-reviews/kruisheren-hotel-maastricht-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/686947f99ab5492af5fbadda/1796561069682/IMG_20240827_112859_450.jpg?format=300w"
+  },
+  {
+    "name": "Hotel Charles Lindbergh",
+    "region": "Brühl",
+    "location": "Brühl, Germany",
+    "country": "Germany",
+    "continent": "Europe",
+    "coordinates": [
+      6.8792554,
+      50.8005076
+    ],
+    "review": "https://www.duchessofneverland.com/home/hotel-reviews/phantasialand-hotel-charles-lindbergh",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/693195b58ff6be4f814c189b/1796568065342/20251114_162230.jpg?format=300w"
+  },
+  {
+    "name": "Hotel Rival",
+    "region": "Stockholm",
+    "location": "Stockholm, Sweden",
+    "country": "Sweden",
+    "continent": "Europe",
+    "coordinates": [
+      18.063769,
+      59.318234
+    ],
+    "review": "https://www.duchessofneverland.com/home/hotel-rival-stockholm-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66698e0e3512df563b62ad92/1784098967932/processed_20240515_143128.jpg?format=300w"
+  },
+  {
+    "name": "Hotel Villa Honegg",
+    "region": "Lake Lucerne",
+    "location": "Ennetbürgen, Switzerland",
+    "country": "Switzerland",
+    "continent": "Europe",
+    "coordinates": [
+      8.4029759,
+      46.9948098
+    ],
+    "review": "https://www.duchessofneverland.com/home/hotel-villa-honegg-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702ce53aee11e3b24ffd8e7/1796568282962/20240906_110704.jpg?format=300w"
+  },
+  {
+    "name": "Keemala",
+    "region": "Phuket",
+    "location": "Kamala, Thailand",
+    "country": "Thailand",
+    "continent": "Asia",
+    "coordinates": [
+      98.2788779,
+      7.9431911
+    ],
+    "review": "https://www.duchessofneverland.com/home/keemala-phuket-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65327ec7c6408833cb1e5624/1796568329736/IMG-20230609-WA0001+%281%29.jpg?format=300w"
+  },
+  {
+    "name": "Le Negresco",
+    "region": "Nice",
+    "location": "Nice, France",
+    "country": "France",
+    "continent": "Europe",
+    "coordinates": [
+      7.2577521,
+      43.6947097
+    ],
+    "review": "https://www.duchessofneverland.com/home/le-negresco-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66e68f187e70cc34bc668842/1784544862091/processed_20240831_193000.jpg?format=300w"
+  },
+  {
+    "name": "Le Sirenuse",
+    "region": "Positano",
+    "location": "Positano, Italy",
+    "country": "Italy",
+    "continent": "Europe",
+    "coordinates": [
+      14.4876265,
+      40.6287732
+    ],
+    "review": "https://www.duchessofneverland.com/home/le-sirenuse-hotel-review-is-it-the-best-hotel-in-positano",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/62aa2a6298b63103651296ad/1793372491165/20220505_123705.jpg?format=300w"
+  },
+  {
+    "name": "Miramonti Boutique Hotel",
+    "region": "South Tyrol",
+    "location": "Hafling - Avelengo, Italy",
+    "country": "Italy",
+    "continent": "Europe",
+    "coordinates": [
+      11.208877,
+      46.650047
+    ],
+    "review": "https://www.duchessofneverland.com/home/miramonti-boutique-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a5ffc82c21bf1de437d3c4/1796566926299/Shared%2Bfrom%2BLightroom%2Bmobile%2B%25288%2529.jpg?format=300w"
+  },
+  {
+    "name": "Old Town Chambers",
+    "region": "Edinburgh",
+    "location": "Edinburgh, United Kingdom",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "coordinates": [
+      -3.1908838,
+      55.9498687
+    ],
+    "review": "https://www.duchessofneverland.com/home/old-town-chambers-edinburgh-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68483676189cdc4ccfb30ff7/1796561782644/20250608_110156.jpg?format=300w"
+  },
+  {
+    "name": "One&Only Portonovi",
+    "region": "Herceg Novi",
+    "location": "Kumbor, Montenegro",
+    "country": "Montenegro",
+    "continent": "Europe",
+    "coordinates": [
+      18.598953,
+      42.43529
+    ],
+    "review": "https://www.duchessofneverland.com/home/one-and-only-portonovi-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/662803deaf5c50577f7fcc19/1796568043186/20220902_191238.jpg?format=300w"
+  },
+  {
+    "name": "One&Only Le Saint Géran",
+    "region": "Pointe de Flacq",
+    "location": "Pointe de Flacq, Mauritius",
+    "country": "Mauritius",
+    "continent": "Africa",
+    "coordinates": [
+      57.757,
+      -20.16014
+    ],
+    "review": "https://www.duchessofneverland.com/home/one-only-le-saint-geran-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67e2a20905c25332c6132d5d/1796568111853/20231004_134337+%281%29.jpg?format=300w"
+  },
+  {
+    "name": "Qasr Al Sarab",
+    "region": "Abu Dhabi",
+    "location": "Al Mirayr, United Arab Emirates",
+    "country": "United Arab Emirates",
+    "continent": "Asia",
+    "coordinates": [
+      54.3363345,
+      22.9003451
+    ],
+    "review": "https://www.duchessofneverland.com/home/qasr-al-sarab-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64b4e12a3ee306752cdbdd42/1793983009901/20181005_105446%2B%25282%2529.jpg?format=300w"
+  },
+  {
+    "name": "Shangri-La Le Touessrok",
+    "region": "Trou d’Eau Douce",
+    "location": "Trou d’Eau Douce VCA, Mauritius",
+    "country": "Mauritius",
+    "continent": "Africa",
+    "coordinates": [
+      57.797108,
+      -20.25208
+    ],
+    "review": "https://www.duchessofneverland.com/home/shangri-la-le-touessrok-mauritius-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67e587805b58951a13277b86/1796458118731/processed_20230930_104933.jpg?format=300w"
+  },
+  {
+    "name": "Splendido, A Belmond Hotel",
+    "region": "Portofino",
+    "location": "Portofino, Italy",
+    "country": "Italy",
+    "continent": "Europe",
+    "coordinates": [
+      9.21056,
+      44.3064
+    ],
+    "review": "https://www.duchessofneverland.com/home/splendido-belmond-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66e6e1ef5235e30f46f33898/1794131161291/20240902_093805.jpg?format=300w"
+  },
+  {
+    "name": "The Dolder Grand",
+    "region": "Zurich",
+    "location": "Zurich, Switzerland",
+    "country": "Switzerland",
+    "continent": "Europe",
+    "coordinates": [
+      8.5733694,
+      47.3727936
+    ],
+    "review": "https://www.duchessofneverland.com/home/the-dolder-grand-zurich-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67fd6114e51bd36170e016d6/1785664845311/20190216_172141.jpg?format=300w"
+  },
+  {
+    "name": "The Witchery by the Castle",
+    "region": "Edinburgh",
+    "location": "Edinburgh, United Kingdom",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "coordinates": [
+      -3.195626,
+      55.948807
+    ],
+    "review": "https://www.duchessofneverland.com/home/the-witchery-edinburgh-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/684836834dfc221f8fb6edcb/1794991485267/20250608_155154+%281%29.jpg?format=300w"
+  },
+  {
+    "name": "Disney Newport Bay Club",
+    "region": "Paris & surroundings",
+    "location": "Coupvray, France",
+    "country": "France",
+    "continent": "Europe",
+    "coordinates": [
+      2.7884463,
+      48.8649853
+    ],
+    "review": "https://www.duchessofneverland.com/home/theme-parks/disney/newport-bay-club",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69ef6a82275f1e097cc12a0c/1794916972144/20260419_112359.jpg?format=300w"
+  },
+  {
+    "name": "Kimpton Fitzroy London",
+    "region": "London",
+    "location": "London, United Kingdom",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "coordinates": [
+      -0.1250476,
+      51.5226813
+    ],
+    "review": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/kimpton-fitzroy-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a132a4b2063d776bd580aee/1794914719794/IMG-20260815-WA0012.jpg?format=300w"
+  },
+  {
+    "name": "The Franklin London",
+    "region": "London",
+    "location": "London, United Kingdom",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "coordinates": [
+      -0.1686633,
+      51.4960516
+    ],
+    "review": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/the-franklin-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6adc9fb9d7d58634f9505d93/1794658623209/20260908_130142.jpg?format=300w"
+  },
+  {
+    "name": "The Lanesborough",
+    "region": "London",
+    "location": "London, United Kingdom",
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "coordinates": [
+      -0.1526534,
+      51.5023351
+    ],
+    "review": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/the-lanesborough-hotel-review",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69a9d8f310ba8177fc3766e3/1796567995981/IMG-20260219-WA0056+%281%29.jpg?format=300w"
   }
 ]
