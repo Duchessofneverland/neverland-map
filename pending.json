@@ -2700,11 +2700,13 @@
   {
     "url": "https://www.duchessofneverland.com/home/glenagles-hotel-review",
     "title": "Gleneagles Review: Inside Scotland’s Most Legendary Hotel",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6848366559533f6a48ebe3aa/1794504017308/IMG_20250605_095821_239.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6848366559533f6a48ebe3aa/1796567962272/IMG_20250605_095821_239.jpg?format=300w",
     "category": "hotel",
     "metadata": [
       "Hotel reviews",
-      "Scotland"
+      "Scotland",
+      "united kingdom",
+      "europe"
     ],
     "country": "United Kingdom",
     "continent": "Europe",
@@ -3146,12 +3148,14 @@
   {
     "url": "https://www.duchessofneverland.com/home/hotel-bristol-warsaw-review",
     "title": "Hotel Bristol Review: Elegance in the Heart of Warsaw",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a89d263cf9312ecb0078ff/1787819557085/20240731_174923+%282%29.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a89d263cf9312ecb0078ff/1796568017605/20240731_174923+%282%29.jpg?format=300w",
     "category": "hotel",
     "metadata": [
       "Poland",
       "City trip",
-      "Hotel reviews"
+      "Hotel reviews",
+      "Europe",
+      "Warsaw"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -3875,11 +3879,12 @@
   {
     "url": "https://www.duchessofneverland.com/home/hotel-reviews/phantasialand-hotel-charles-lindbergh",
     "title": "Phantasialand Charles Lindbergh Review: Best Themed Hotel",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/693195b58ff6be4f814c189b/1794916148692/20251114_162230.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/693195b58ff6be4f814c189b/1796568065342/20251114_162230.jpg?format=300w",
     "category": "hotel",
     "metadata": [
       "Hotel reviews",
-      "Theme parks"
+      "Theme parks",
+      "Phantasialand"
     ],
     "country": "Germany",
     "continent": "Europe",
@@ -4254,13 +4259,15 @@
   },
   {
     "url": "https://www.duchessofneverland.com/home/hotel-villa-honegg-review",
-    "title": "Hotel Villa Honegg Review: Peaceful Escapes",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702ce53aee11e3b24ffd8e7/1784559445111/20240906_110704.jpg?format=300w",
+    "title": "Hotel Villa Honegg Review: A Quiet Stay Above Lake Lucerne",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702ce53aee11e3b24ffd8e7/1796568282962/20240906_110704.jpg?format=300w",
     "category": "hotel",
     "metadata": [
       "Switzerland",
       "Hotel reviews",
-      "spa & welness"
+      "spa & welness",
+      "Europe",
+      "Lake Lucerne"
     ],
     "country": "Switzerland",
     "continent": "Europe",
@@ -4489,12 +4496,13 @@
   {
     "url": "https://www.duchessofneverland.com/home/keemala-phuket-hotel-review",
     "title": "Keemala Phuket Review: Nature-Inspired Luxury",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65327ec7c6408833cb1e5624/1796560810563/IMG-20230609-WA0001+%281%29.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65327ec7c6408833cb1e5624/1796568329736/IMG-20230609-WA0001+%281%29.jpg?format=300w",
     "category": "hotel",
     "metadata": [
       "Thailand",
       "Hotel reviews",
-      "Resorts"
+      "Resorts",
+      "Phuket"
     ],
     "country": "Thailand",
     "continent": "Asia",
@@ -5264,28 +5272,53 @@
   {
     "url": "https://www.duchessofneverland.com/home/one-and-only-portonovi-review",
     "title": "One&Only Portonovi Resort Review: Luxury in Montenegro",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/662803deaf5c50577f7fcc19/1796561480020/20220902_191238.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/662803deaf5c50577f7fcc19/1796568043186/20220902_191238.jpg?format=300w",
     "category": "hotel",
     "metadata": [
       "Resorts",
       "Hotel reviews",
       "Weekend getaway",
       "Montenegro",
-      "europe"
+      "europe",
+      "Herceg Novi"
     ],
     "country": "Montenegro",
     "continent": "Europe",
     "geocoding_preview": {
-      "query": "One&Only Portonovi Resort, Montenegro",
+      "query": "One&Only Portonovi Resort, Herceg Novi, Montenegro",
       "queries": [
+        "One&Only Portonovi Resort, Herceg Novi, Montenegro",
+        "one and only portonovi resort, Herceg Novi, Montenegro",
+        "one and only portonovi, Herceg Novi, Montenegro",
         "One&Only Portonovi Resort, Montenegro",
         "one and only portonovi resort, Montenegro",
         "one and only portonovi, Montenegro"
       ],
-      "locality_hints": [],
+      "locality_hints": [
+        "Herceg Novi"
+      ],
       "strong_match": false,
       "ambiguous": false,
       "candidates": [
+        {
+          "name": "Only One",
+          "address": "Only One, Osječka, 85340 Herceg Novi, Montenegro",
+          "city": "Herceg Novi",
+          "district": null,
+          "state": "Herceg Novi",
+          "coordinates": [
+            18.5191775,
+            42.4605195
+          ],
+          "result_type": "amenity",
+          "category": "accommodation.apartment",
+          "confidence": 0.5,
+          "accommodation": true,
+          "name_score": 0.8,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.85
+        },
         {
           "name": "Portonovi Resort",
           "address": "Portonovi Resort, Hillside Street, 83450 Kumbor, Montenegro",
@@ -5304,6 +5337,158 @@
           "locality_match": false,
           "specific_place": true,
           "score": 0.445
+        },
+        {
+          "name": "ONLY",
+          "address": "ONLY, Vuka Kneževića, 84210 Pljevlja, Montenegro",
+          "city": "Pljevlja",
+          "district": null,
+          "state": "Pljevlja",
+          "coordinates": [
+            19.3591513,
+            43.3573841
+          ],
+          "result_type": "amenity",
+          "category": "commercial.clothing.clothes",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.5,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.415
+        },
+        {
+          "name": "Only Fry",
+          "address": "Only Fry, Njegoševa, 85313 Budva, Montenegro",
+          "city": "Budva",
+          "district": "Stari Grad",
+          "state": null,
+          "coordinates": [
+            18.8376567,
+            42.2778501
+          ],
+          "result_type": "amenity",
+          "category": "catering.fast_food",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.4,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.34
+        },
+        {
+          "name": "Only frame, without roof",
+          "address": "Only frame, without roof, Only frame, M-11, 85230 Mrčevac, Montenegro",
+          "city": "Mrčevac",
+          "district": null,
+          "state": "Tivat",
+          "coordinates": [
+            18.7269381,
+            42.4092208
+          ],
+          "result_type": "amenity",
+          "category": "building.garage",
+          "confidence": 1,
+          "accommodation": false,
+          "name_score": 0.286,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.254
+        },
+        {
+          "name": "Old house (only tents)",
+          "address": "Old house (only tents), R-15, Livari, Montenegro",
+          "city": "Livari",
+          "district": null,
+          "state": "Bar",
+          "coordinates": [
+            19.2139602,
+            42.1290089
+          ],
+          "result_type": "amenity",
+          "category": "camping.camp_site",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.286,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.254
+        },
+        {
+          "name": "Mini camp tents only",
+          "address": "Mini camp tents only, R-15, Livari, Montenegro",
+          "city": "Livari",
+          "district": null,
+          "state": "Bar",
+          "coordinates": [
+            19.2275599,
+            42.1300666
+          ],
+          "result_type": "amenity",
+          "category": "camping.camp_site",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.286,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.254
+        },
+        {
+          "name": "Bus Station only for tourist buses",
+          "address": "Bus Station only for tourist buses, XXII ulica, 83510 Budva, Montenegro",
+          "city": "Budva",
+          "district": "Budva Centar",
+          "state": null,
+          "coordinates": [
+            18.8401621,
+            42.2851516
+          ],
+          "result_type": "amenity",
+          "category": "public_transport.bus",
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.222,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.207
+        },
+        {
+          "name": "Further up by car, only for disabled & babys",
+          "address": "Further up by car, only for disabled & babys, Further up by car, R-23, Ribljak, Montenegro",
+          "city": "Ribljak",
+          "district": null,
+          "state": "Danilovgrad",
+          "coordinates": [
+            19.0295039,
+            42.6737824
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.2,
+          "locality_match": false,
+          "specific_place": true,
+          "score": 0.19
+        },
+        {
+          "name": "Herceg Novi",
+          "address": "Herceg Novi, Montenegro",
+          "city": "Herceg Novi",
+          "district": null,
+          "state": null,
+          "coordinates": [
+            18.5367516,
+            42.4517622
+          ],
+          "result_type": "city",
+          "category": "administrative",
+          "confidence": 0.25,
+          "accommodation": false,
+          "name_score": 0.0,
+          "locality_match": true,
+          "specific_place": false,
+          "score": 0.18
         }
       ],
       "errors": []
@@ -5312,27 +5497,33 @@
   {
     "url": "https://www.duchessofneverland.com/home/one-only-le-saint-geran-review",
     "title": "One&Only Le Saint Géran Mauritius Hotel Review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67e2a20905c25332c6132d5d/1796562810664/20231004_134337+%281%29.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67e2a20905c25332c6132d5d/1796568111853/20231004_134337+%281%29.jpg?format=300w",
     "category": "hotel",
     "metadata": [
       "Mauritius",
       "Resorts",
       "Hotel reviews",
       "Honeymoon destinations",
-      "Africa"
+      "Africa",
+      "Pointe de Flacq"
     ],
     "country": "Mauritius",
     "continent": "Africa",
     "geocoding_preview": {
-      "query": "One&Only Le Saint Géran Mauritius Hotel, Mauritius",
+      "query": "One&Only Le Saint Géran Mauritius Hotel, Pointe de Flacq, Mauritius",
       "queries": [
+        "One&Only Le Saint Géran Mauritius Hotel, Pointe de Flacq, Mauritius",
+        "One & Only Le Saint Geran, Pointe de Flacq, Mauritius",
+        "Le Saint Geran, Pointe de Flacq, Mauritius",
         "One&Only Le Saint Géran Mauritius Hotel, Mauritius",
         "One & Only Le Saint Geran, Mauritius",
         "Le Saint Geran, Mauritius",
         "one and only le saint geran mauritius hotel, Mauritius",
         "one and only le saint geran mauritius, Mauritius"
       ],
-      "locality_hints": [],
+      "locality_hints": [
+        "Pointe de Flacq"
+      ],
       "strong_match": false,
       "ambiguous": true,
       "candidates": [
@@ -6612,6 +6803,25 @@
           "score": 0.863
         },
         {
+          "name": "Disney Newport Bay Club®",
+          "address": "Disney Newport Bay Club®, Avenue Robert Schuman, 77700 Coupvray, France",
+          "city": "Coupvray",
+          "district": "Coupvray",
+          "state": "Ile-of-France",
+          "coordinates": [
+            2.790252,
+            48.866147
+          ],
+          "result_type": "amenity",
+          "category": null,
+          "confidence": 0,
+          "accommodation": false,
+          "name_score": 0.857,
+          "locality_match": true,
+          "specific_place": true,
+          "score": 0.863
+        },
+        {
           "name": "Disney's Newport Bay Club",
           "address": "Disney's Newport Bay Club, Coupvray, Seine-et-Marne, France",
           "city": "Coupvray",
@@ -6724,25 +6934,6 @@
           "locality_match": false,
           "specific_place": true,
           "score": 0.29
-        },
-        {
-          "name": "Club Amiral by Forest Hill",
-          "address": "Club Amiral by Forest Hill, 40 Avenue du Maréchal de Lattre de Tassigny, 92360 Meudon, France",
-          "city": "Meudon",
-          "district": "Écoquartier de la Pointe de Trivaux",
-          "state": "Ile-de-France",
-          "coordinates": [
-            2.2254858,
-            48.7847961
-          ],
-          "result_type": "amenity",
-          "category": "sport.fitness.fitness_centre",
-          "confidence": 0,
-          "accommodation": false,
-          "name_score": 0.286,
-          "locality_match": false,
-          "specific_place": true,
-          "score": 0.254
         }
       ],
       "errors": []
@@ -7050,7 +7241,7 @@
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/the-lanesborough-hotel-review",
     "title": "The Lanesborough London Hotel Review: Luxury in Knightsbridge",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69a9d8f310ba8177fc3766e3/1794915676753/IMG-20260219-WA0056+%281%29.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69a9d8f310ba8177fc3766e3/1796567995981/IMG-20260219-WA0056+%281%29.jpg?format=300w",
     "category": "hotel",
     "metadata": [
       "City trip",
