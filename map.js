@@ -14,7 +14,7 @@ function travel(d){
     ['North America','South America'].includes(d.continent)?'Americas':d.continent
 }
 
-// Approximate editorial destination centers, not hotel coordinates.
+// Approximate editorial destination centers.
 const centers={
   'Dubai':[55.27,25.20],
   'Europe':[15,50],
@@ -99,7 +99,7 @@ function mean(es){
   ]:null
 }
 
-// Approximate attraction centers (longitude, latitude).
+// Approximate attraction centers.
 const editorialPlaces=[
   [/disneyland paris|disneyland-paris/, 'Disneyland Paris',[2.776,48.872]],
   [/zakrzowek/, 'Zakrzówek',[19.914,50.035]],
@@ -166,7 +166,6 @@ for(const a of pending){
 
     const place=editorialPlace(a,d,path);
 
-    // V10K: Disneyland Paris has its own destination.
     if(d.country==='France'&&place.name==='Disneyland Paris'){
       path=[travel(d),d.country,place.name]
     }
@@ -527,7 +526,7 @@ function select(g){
   }
 }
 
-// V10K: Stable geographical identities.
+// Stable geographical identities.
 function clusterIdentity(g){
   const e=g.items[0];
   const depth=detailLevel();
@@ -538,7 +537,6 @@ function clusterIdentity(g){
   ).join('|');
 }
 
-// V10K: Place names only on markers.
 function clusterName(members){
   const titles=members.map(m=>m.name);
 
@@ -559,7 +557,6 @@ function clusterName(members){
     .at(-1)||members[0].name;
 }
 
-// Earlier separation of geographical markers.
 function clusterGroups(gs){
   const out=gs.filter(g=>valid(g.coordinates));
 
@@ -602,12 +599,10 @@ function clusterGroups(gs){
           ...(b.members||[b])
         ];
 
-        // V10K: Never merge unrelated destinations.
         if(!members.every(m=>
           clusterIdentity(m)===clusterIdentity(members[0])
         ))continue;
 
-        // Avoid chaining distant cities into one stack.
         if(!members.every(m=>
           members.every(n=>{
             const u=map.project(m.coordinates);
@@ -644,7 +639,6 @@ function clusterGroups(gs){
   return out;
 }
 
-// Zoom into geographical stacks before opening lists.
 function selectMixed(g){
   const geographic=g.members.every(m=>
     m.path&&!m.leaf&&!m.editorial
@@ -693,7 +687,6 @@ function contentLabel(es){
   ].filter(Boolean).join(' · ');
 }
 
-// V10K: Explore is reserved for popup headings.
 function openMixed(g){
   popup?.remove();
 
@@ -876,7 +869,6 @@ function draw(){
       el.append(pill)
     }
 
-    // Fixed short marker lines.
     const line=node('span','dn-line');
 
     line.style.height='19px';
@@ -926,7 +918,6 @@ function draw(){
     label(scope())||'No matching content';
 }
 
-// Retain earlier geographical transitions.
 function detailLevel(){
   const z=map.getZoom();
 
@@ -935,7 +926,6 @@ function detailLevel(){
     z<6.8?2:3
 }
 
-// Preserve country-level editorial markers.
 function visibleGroups(){
   const depth=Math.max(detailLevel(),path.length);
   const parents=new Map();
@@ -1007,7 +997,100 @@ function contextualEditorial(){
   }));
 }
 
+// V10L: Collapsible content below the map.
+const contentToggle=$('dn-content-toggle');
+
+contentToggle.onclick=()=>{
+  const hidden=!$('dn-content').hidden;
+
+  $('dn-content').hidden=hidden;
+
+  contentToggle.setAttribute(
+    'aria-expanded',
+    String(!hidden)
+  );
+
+  contentToggle.textContent=
+    hidden?'Show details ↓':'Hide details ↑';
+};
+
+// V10L: Return to world view.
+map.addControl({
+  onAdd(){
+    const group=node(
+      'div',
+      'maplibregl-ctrl maplibregl-ctrl-group'
+    );
+
+    const b=node('button','dn-world-control');
+
+    b.type='button';
+    b.title='Return to world view';
+    b.setAttribute('aria-label',b.title);
+
+    b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>';
+
+    b.onclick=()=>fly([]);
+
+    group.append(b);
+
+    this.container=group;
+
+    return group;
+  },
+
+  onRemove(){
+    this.container.remove()
+  }
+
+},'top-right');
+
+// V10L: Fullscreen mode.
+map.addControl(
+  new maplibregl.FullscreenControl({
+    container:$('dn-map-wrap')
+  }),
+  'top-right'
+);
+
+// V10L: Softer map palette.
+function softenMap(){
+  const layers=map.getStyle().layers||[];
+
+  for(const l of layers){
+    const id=l.id.toLowerCase();
+
+    if(
+      l.type==='fill'&&
+      (
+        /^(water|water_fill|water-fill)$/.test(id)||
+        l['source-layer']==='water'
+      )
+    ){
+      map.setPaintProperty(
+        l.id,
+        'fill-color',
+        '#a8c2d5'
+      );
+
+    }else if(l.type==='background'){
+
+      map.setPaintProperty(
+        l.id,
+        'background-color',
+        '#f1eee5'
+      );
+    }
+  }
+}
+
 map.on('load',()=>{
+  try{
+    softenMap()
+  }catch(e){
+    console.warn('Optional map palette:',e)
+  }
+
   ready=true;
   draw()
 });
