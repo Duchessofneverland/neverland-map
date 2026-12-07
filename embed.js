@@ -1,5 +1,5 @@
 
-/* V11.2 — Map interaction and Squarespace integration */
+/* V11.3 — Responsive world framing and Squarespace integration */
 
 (function () {
   'use strict';
@@ -28,6 +28,22 @@
       window.parent.postMessage(data, origin);
     });
   }
+
+  /* Desktop map proportions */
+
+  const style = document.createElement('style');
+
+  style.textContent = `
+    @media (min-width: 601px) {
+      #dn-map,
+      .dn-embedded #dn-map,
+      .dn-embedded #dn-explore.dn-collapsed #dn-map {
+        height: clamp(450px, 52vw, 850px);
+      }
+    }
+  `;
+
+  document.head.appendChild(style);
 
   /* Automatic iframe height */
 
@@ -91,7 +107,7 @@
     reportHeight();
   }
 
-  /* Integrate with the existing MapLibre map */
+  /* MapLibre integration */
 
   const OriginalMap = maplibregl.Map;
 
@@ -100,13 +116,14 @@
     constructor(options) {
 
       const worldView = mobile()
-        ? { center: [5, 25], zoom: 0 }
-        : { center: [25, 38], zoom: 0.8 };
+        ? { center: [30, 25], zoom: 0 }
+        : { center: [10, 25], zoom: 0 };
 
       super({
         ...options,
         ...worldView,
         minZoom: 0,
+        renderWorldCopies: false,
         cooperativeGestures: touchDevice(),
         scrollZoom: touchDevice(),
         attributionControl: {
@@ -176,23 +193,21 @@
 
       function getWorldCamera() {
 
-        if (!mobile()) {
-          return {
-            center: [25, 38],
-            zoom: 0.8
-          };
-        }
-
-        const bounds = new maplibregl.LngLatBounds(
-          [-165, -55],
-          [155, 78]
-        );
+        const bounds = mobile()
+          ? new maplibregl.LngLatBounds(
+              [-105, -55],
+              [165, 78]
+            )
+          : new maplibregl.LngLatBounds(
+              [-175, -58],
+              [175, 83]
+            );
 
         const camera = map.cameraForBounds(
           bounds,
           {
             padding: {
-              top: 24,
+              top: 16,
               bottom: 12,
               left: 8,
               right: 8
@@ -208,13 +223,20 @@
           };
         }
 
-        return {
-          center: [0, 25],
-          zoom: 0
-        };
+        return mobile()
+          ? {
+              center: [30, 25],
+              zoom: 0
+            }
+          : {
+              center: [10, 25],
+              zoom: 0
+            };
       }
 
-      /* Keep attribution accessible but collapsed */
+      /* Compact attribution */
+
+      let attributionObserver = null;
 
       function collapseAttribution() {
 
@@ -248,7 +270,44 @@
         }
       }
 
-      /* Keep the globe and World buttons working */
+      function setupAttribution() {
+
+        collapseAttribution();
+
+        const attribution = container.querySelector(
+          '.maplibregl-ctrl-attrib'
+        );
+
+        if (!attribution) return;
+
+        let manuallyOpened = false;
+
+        attribution.addEventListener('click', () => {
+          manuallyOpened = true;
+          attributionObserver?.disconnect();
+        }, true);
+
+        attributionObserver = new MutationObserver(() => {
+
+          if (manuallyOpened) return;
+
+          if (
+            attribution.classList.contains(
+              'maplibregl-compact-show'
+            ) ||
+            attribution.open === true
+          ) {
+            collapseAttribution();
+          }
+        });
+
+        attributionObserver.observe(attribution, {
+          attributes: true,
+          attributeFilter: ['class', 'open']
+        });
+      }
+
+      /* Globe and World reset buttons */
 
       const originalFlyTo = map.flyTo.bind(map);
 
@@ -289,16 +348,10 @@
           map.jumpTo(getWorldCamera());
         }
 
-        collapseAttribution();
+        setupAttribution();
       });
 
-      map.once('idle', () => {
-        if (!userInteracted) {
-          collapseAttribution();
-        }
-      });
-
-      /* Preserve fullscreen map interaction */
+      /* Preserve fullscreen interaction */
 
       document.addEventListener(
         'fullscreenchange',
