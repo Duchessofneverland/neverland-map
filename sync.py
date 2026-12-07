@@ -370,4 +370,10 @@ def main():
     print('Map tag inventory:', dict(Counter(t.casefold() for item in result+pending if item.get('category') in ('hotel','hotel_roundup','destination_guide') for t in item.get('metadata',[]))))
     for item in pending: item.pop('location_excerpt',None)
     for name,data in [('locations.json',result),('pending.json',pending)]: (ROOT/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
-if __name__=='__main__': main()
+# Permanent Phantasialand destination grouping
+BOOTSTRAP['/home/hotel-reviews/phantasialand-hotel-charles-lindbergh']['region'] = 'Phantasialand'
+
+EDITORIAL_PLACES['Phantasialand'] = ('Germany', 'Phantasialand')
+
+if __name__ == '__main__':
+    main()
