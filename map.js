@@ -20,7 +20,8 @@ const map=new maplibregl.Map({
   center:[0,20],
   zoom:1.2,
   maxZoom:18,
-  renderWorldCopies:false
+  renderWorldCopies:false,
+  attributionControl:{compact:true}
 });
 
 map.addControl(
