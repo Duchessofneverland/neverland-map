@@ -199,8 +199,8 @@
               [165, 78]
             )
           : new maplibregl.LngLatBounds(
-              [-175, -58],
-              [175, 83]
+              [-175, -60],
+              [175, 75]
             );
 
         const camera = map.cameraForBounds(
