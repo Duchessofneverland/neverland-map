@@ -12,7 +12,11 @@
     "linkLabel": "Read my review",
     "continent": "Europe",
     "country": "France",
-    "region": "Paris & surroundings"
+    "region": "Paris & surroundings",
+    "metadata": [
+      "France",
+      "Hotel reviews"
+    ]
   },
   {
     "name": "Shangri-La Paris",
@@ -27,7 +31,13 @@
     "linkLabel": "Read my review",
     "continent": "Europe",
     "country": "France",
-    "region": "Paris & surroundings"
+    "region": "Paris & surroundings",
+    "metadata": [
+      "France",
+      "City trip",
+      "Hotel reviews",
+      "Paris"
+    ]
   },
   {
     "name": "Le Grand Contrôle",
@@ -42,7 +52,13 @@
     "linkLabel": "Read my review",
     "continent": "Europe",
     "country": "France",
-    "region": "Paris & surroundings"
+    "region": "Paris & surroundings",
+    "metadata": [
+      "France",
+      "City trip",
+      "europe",
+      "Hotel reviews"
+    ]
   },
   {
     "name": "Abbaye des Vaux de Cernay",
@@ -57,7 +73,13 @@
     "linkLabel": "Read my review",
     "continent": "Europe",
     "country": "France",
-    "region": "Paris & surroundings"
+    "region": "Paris & surroundings",
+    "metadata": [
+      "France",
+      "Hotel reviews",
+      "Weekend getaway",
+      "europe"
+    ]
   },
   {
     "name": "Address Sky View",
@@ -72,7 +94,11 @@
     "review": "https://www.duchessofneverland.com/home/address-sky-view-dubai-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/661c1d452f2505447aedcb97/1796561508634/20211114_121426%2B%25281%2529.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/661c1d452f2505447aedcb97/1796561508634/20211114_121426%2B%25281%2529.jpg?format=300w",
+    "metadata": [
+      "United Arab Emirates",
+      "Hotel reviews"
+    ]
   },
   {
     "name": "Airelles Gordes, La Bastide",
@@ -87,7 +113,13 @@
     "review": "https://www.duchessofneverland.com/home/airelles-gordes-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a656d8dde7f80fc6247745/1796560767673/IMG-20240831-WA0012.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a656d8dde7f80fc6247745/1796560767673/IMG-20240831-WA0012.jpg?format=300w",
+    "metadata": [
+      "France",
+      "Weekend getaway",
+      "europe",
+      "Hotel reviews"
+    ]
   },
   {
     "name": "Anantara The Palm Dubai",
@@ -102,7 +134,12 @@
     "review": "https://www.duchessofneverland.com/home/anantara-dubai-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/678f8f31b3866d4207598f8b/1793385530858/IMG_20211123_173631_386.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/678f8f31b3866d4207598f8b/1793385530858/IMG_20211123_173631_386.jpg?format=300w",
+    "metadata": [
+      "Resorts",
+      "United Arab Emirates",
+      "Middle East"
+    ]
   },
   {
     "name": "Anantara Maia Seychelles",
@@ -117,7 +154,13 @@
     "review": "https://www.duchessofneverland.com/home/anantara-maia-seychelles-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64b4ea3db5782a0bf88deaae/1796561019781/20210828_111145+%281%29.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64b4ea3db5782a0bf88deaae/1796561019781/20210828_111145+%281%29.jpg?format=300w",
+    "metadata": [
+      "Seychelles",
+      "Resorts",
+      "Hotel reviews",
+      "Honeymoon destinations"
+    ]
   },
   {
     "name": "Grand Hotel Timeo, A Belmond Hotel",
@@ -132,7 +175,12 @@
     "review": "https://www.duchessofneverland.com/home/belmond-grand-hotel-timeo-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6612716444a0f65a584808f0/1794230441509/20200923_141718%2B%25281%2529.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6612716444a0f65a584808f0/1794230441509/20200923_141718%2B%25281%2529.jpg?format=300w",
+    "metadata": [
+      "Italy",
+      "Hotel reviews",
+      "europe"
+    ]
   },
   {
     "name": "The Cambrian",
@@ -147,7 +195,13 @@
     "review": "https://www.duchessofneverland.com/home/cambrian-adelboden-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65435709aea11a288b4275aa/1796561682147/20171026_100551+%283%29.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65435709aea11a288b4275aa/1796561682147/20171026_100551+%283%29.jpg?format=300w",
+    "metadata": [
+      "Winter",
+      "Switzerland",
+      "Hotel reviews",
+      "europe"
+    ]
   },
   {
     "name": "Canopy by Hilton London City",
@@ -162,7 +216,14 @@
     "review": "https://www.duchessofneverland.com/home/canopy-hilton-london-city",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/683f28b459d444604f9945e8/1796561350310/20250511_170352.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/683f28b459d444604f9945e8/1796561350310/20250511_170352.jpg?format=300w",
+    "metadata": [
+      "City trip",
+      "Hotel reviews",
+      "England",
+      "London",
+      "London Hotels"
+    ]
   },
   {
     "name": "Tokyo Disneyland Hotel",
@@ -177,7 +238,15 @@
     "review": "https://www.duchessofneverland.com/home/destinations/japan/disney/tokyo-disneyland-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6acc7ca82eca04663d1be788/1794752787226/IMG-20260926-WA0049.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6acc7ca82eca04663d1be788/1794752787226/IMG-20260926-WA0049.jpg?format=300w",
+    "metadata": [
+      "Theme parks",
+      "Hotel reviews",
+      "Japan",
+      "Tokyo Disney",
+      "disney",
+      "Japan Hotels"
+    ]
   },
   {
     "name": "Tokyo DisneySea Hotel MiraCosta",
@@ -192,7 +261,15 @@
     "review": "https://www.duchessofneverland.com/home/destinations/japan/disney/tokyo-disneysea-hotel-miracosta-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6acce50e5b8e3a0cec0ee98d/1795970367995/processed_20260924_172741.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6acce50e5b8e3a0cec0ee98d/1795970367995/processed_20260924_172741.jpg?format=300w",
+    "metadata": [
+      "Theme parks",
+      "Hotel reviews",
+      "Japan",
+      "Tokyo Disney",
+      "disney",
+      "Japan Hotels"
+    ]
   },
   {
     "name": "HOSHINOYA Kyoto",
@@ -207,7 +284,13 @@
     "review": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/hoshinoya-kyoto",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6af9c93c6b6c3a05a6e9ca3f/1796550116478/IMG-20261005-WA0055.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6af9c93c6b6c3a05a6e9ca3f/1796550116478/IMG-20261005-WA0055.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Japan",
+      "Asia",
+      "Japan Hotels"
+    ]
   },
   {
     "name": "Park Hyatt Kyoto",
@@ -222,7 +305,13 @@
     "review": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/park-hyatt-kyoto",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6af8511f7d838631b8e6e6ef/1796550151019/20261001_172208.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6af8511f7d838631b8e6e6ef/1796550151019/20261001_172208.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Japan",
+      "Asia",
+      "Japan Hotels"
+    ]
   },
   {
     "name": "The Tokyo EDITION, Toranomon",
@@ -237,7 +326,13 @@
     "review": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/tokyo-edition-toranomon",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6aff1a7cdf7af248891d3399/1796550396488/IMG-20260922-WA0040.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6aff1a7cdf7af248891d3399/1796550396488/IMG-20260922-WA0040.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Japan",
+      "Asia",
+      "Japan Hotels"
+    ]
   },
   {
     "name": "Disneyland Hotel Paris",
@@ -252,7 +347,13 @@
     "review": "https://www.duchessofneverland.com/home/disneyland-hotel-paris-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702d64a0f58754aff56a6d7/1784560578197/20240927_121828+%281%29.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702d64a0f58754aff56a6d7/1784560578197/20240927_121828+%281%29.jpg?format=300w",
+    "metadata": [
+      "disneyland",
+      "Theme parks",
+      "Hotel reviews",
+      "France"
+    ]
   },
   {
     "name": "Disneyland Hotel Paris – Castle Club",
@@ -267,7 +368,13 @@
     "review": "https://www.duchessofneverland.com/home/disneyland-paris-hotel-castle-club-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68ea0e6acb7a847a75e15203/1783177227860/20250925_221747+%282%29.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68ea0e6acb7a847a75e15203/1783177227860/20250925_221747+%282%29.jpg?format=300w",
+    "metadata": [
+      "disneyland",
+      "Hotel reviews",
+      "Theme parks",
+      "France"
+    ]
   },
   {
     "name": "Gleneagles",
@@ -282,7 +389,13 @@
     "review": "https://www.duchessofneverland.com/home/glenagles-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6848366559533f6a48ebe3aa/1796567962272/IMG_20250605_095821_239.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6848366559533f6a48ebe3aa/1796567962272/IMG_20250605_095821_239.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Scotland",
+      "united kingdom",
+      "europe"
+    ]
   },
   {
     "name": "Grand Hotel Tremezzo",
@@ -297,7 +410,12 @@
     "review": "https://www.duchessofneverland.com/home/grand-hotel-tremezzo-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702be75eabf811f9cd9e4a2/1794044975861/processed_20240903_145011.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702be75eabf811f9cd9e4a2/1794044975861/processed_20240903_145011.jpg?format=300w",
+    "metadata": [
+      "Italy",
+      "Hotel reviews",
+      "europe"
+    ]
   },
   {
     "name": "Hotel Bristol",
@@ -312,7 +430,14 @@
     "review": "https://www.duchessofneverland.com/home/hotel-bristol-warsaw-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a89d263cf9312ecb0078ff/1796568017605/20240731_174923+%282%29.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a89d263cf9312ecb0078ff/1796568017605/20240731_174923+%282%29.jpg?format=300w",
+    "metadata": [
+      "Poland",
+      "City trip",
+      "Hotel reviews",
+      "Europe",
+      "Warsaw"
+    ]
   },
   {
     "name": "Botanic Sanctuary Antwerp",
@@ -327,7 +452,12 @@
     "review": "https://www.duchessofneverland.com/home/hotel-reviews/botanic-sanctuary-antwerp-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6932a80f8dbad7205549055a/1794915780607/20251123_171000.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6932a80f8dbad7205549055a/1794915780607/20251123_171000.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Weekend getaway",
+      "City trip"
+    ]
   },
   {
     "name": "Efteling Grand Hotel",
@@ -342,7 +472,11 @@
     "review": "https://www.duchessofneverland.com/home/hotel-reviews/efteling-grand-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/688e281ca39c756031033620/1795182853422/20250801_105254+%281%29.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/688e281ca39c756031033620/1795182853422/20250801_105254+%281%29.jpg?format=300w",
+    "metadata": [
+      "Theme parks",
+      "Hotel reviews"
+    ]
   },
   {
     "name": "Kruisherenhotel Maastricht",
@@ -357,7 +491,11 @@
     "review": "https://www.duchessofneverland.com/home/hotel-reviews/kruisheren-hotel-maastricht-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/686947f99ab5492af5fbadda/1796561069682/IMG_20240827_112859_450.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/686947f99ab5492af5fbadda/1796561069682/IMG_20240827_112859_450.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Netherlands"
+    ]
   },
   {
     "name": "Hotel Charles Lindbergh",
@@ -372,7 +510,12 @@
     "review": "https://www.duchessofneverland.com/home/hotel-reviews/phantasialand-hotel-charles-lindbergh",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/693195b58ff6be4f814c189b/1796568065342/20251114_162230.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/693195b58ff6be4f814c189b/1796568065342/20251114_162230.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Theme parks",
+      "Phantasialand"
+    ]
   },
   {
     "name": "Hotel Rival",
@@ -387,7 +530,12 @@
     "review": "https://www.duchessofneverland.com/home/hotel-rival-stockholm-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66698e0e3512df563b62ad92/1784098967932/processed_20240515_143128.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66698e0e3512df563b62ad92/1784098967932/processed_20240515_143128.jpg?format=300w",
+    "metadata": [
+      "Sweden",
+      "Hotel reviews",
+      "City trip"
+    ]
   },
   {
     "name": "Hotel Villa Honegg",
@@ -402,7 +550,14 @@
     "review": "https://www.duchessofneverland.com/home/hotel-villa-honegg-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702ce53aee11e3b24ffd8e7/1796568282962/20240906_110704.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6702ce53aee11e3b24ffd8e7/1796568282962/20240906_110704.jpg?format=300w",
+    "metadata": [
+      "Switzerland",
+      "Hotel reviews",
+      "spa & welness",
+      "Europe",
+      "Lake Lucerne"
+    ]
   },
   {
     "name": "Keemala",
@@ -417,7 +572,13 @@
     "review": "https://www.duchessofneverland.com/home/keemala-phuket-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65327ec7c6408833cb1e5624/1796568329736/IMG-20230609-WA0001+%281%29.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65327ec7c6408833cb1e5624/1796568329736/IMG-20230609-WA0001+%281%29.jpg?format=300w",
+    "metadata": [
+      "Thailand",
+      "Hotel reviews",
+      "Resorts",
+      "Phuket"
+    ]
   },
   {
     "name": "Le Negresco",
@@ -432,7 +593,12 @@
     "review": "https://www.duchessofneverland.com/home/le-negresco-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66e68f187e70cc34bc668842/1784544862091/processed_20240831_193000.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66e68f187e70cc34bc668842/1784544862091/processed_20240831_193000.jpg?format=300w",
+    "metadata": [
+      "France",
+      "Hotel reviews",
+      "City trip"
+    ]
   },
   {
     "name": "Le Sirenuse",
@@ -447,7 +613,11 @@
     "review": "https://www.duchessofneverland.com/home/le-sirenuse-hotel-review-is-it-the-best-hotel-in-positano",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/62aa2a6298b63103651296ad/1793372491165/20220505_123705.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/62aa2a6298b63103651296ad/1793372491165/20220505_123705.jpg?format=300w",
+    "metadata": [
+      "Italy",
+      "Hotel reviews"
+    ]
   },
   {
     "name": "Miramonti Boutique Hotel",
@@ -462,7 +632,15 @@
     "review": "https://www.duchessofneverland.com/home/miramonti-boutique-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a5ffc82c21bf1de437d3c4/1796566926299/Shared%2Bfrom%2BLightroom%2Bmobile%2B%25288%2529.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66a5ffc82c21bf1de437d3c4/1796566926299/Shared%2Bfrom%2BLightroom%2Bmobile%2B%25288%2529.jpg?format=300w",
+    "metadata": [
+      "Italy",
+      "Hotel reviews",
+      "spa & welness",
+      "Weekend getaway",
+      "europe",
+      "Dolomites"
+    ]
   },
   {
     "name": "Old Town Chambers",
@@ -477,7 +655,12 @@
     "review": "https://www.duchessofneverland.com/home/old-town-chambers-edinburgh-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68483676189cdc4ccfb30ff7/1796561782644/20250608_110156.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68483676189cdc4ccfb30ff7/1796561782644/20250608_110156.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Scotland",
+      "City trip"
+    ]
   },
   {
     "name": "One&Only Portonovi",
@@ -492,7 +675,15 @@
     "review": "https://www.duchessofneverland.com/home/one-and-only-portonovi-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/662803deaf5c50577f7fcc19/1796568043186/20220902_191238.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/662803deaf5c50577f7fcc19/1796568043186/20220902_191238.jpg?format=300w",
+    "metadata": [
+      "Resorts",
+      "Hotel reviews",
+      "Weekend getaway",
+      "Montenegro",
+      "europe",
+      "Herceg Novi"
+    ]
   },
   {
     "name": "One&Only Le Saint Géran",
@@ -507,7 +698,15 @@
     "review": "https://www.duchessofneverland.com/home/one-only-le-saint-geran-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67e2a20905c25332c6132d5d/1796568111853/20231004_134337+%281%29.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67e2a20905c25332c6132d5d/1796568111853/20231004_134337+%281%29.jpg?format=300w",
+    "metadata": [
+      "Mauritius",
+      "Resorts",
+      "Hotel reviews",
+      "Honeymoon destinations",
+      "Africa",
+      "Pointe de Flacq"
+    ]
   },
   {
     "name": "Qasr Al Sarab",
@@ -522,7 +721,13 @@
     "review": "https://www.duchessofneverland.com/home/qasr-al-sarab-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64b4e12a3ee306752cdbdd42/1793983009901/20181005_105446%2B%25282%2529.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64b4e12a3ee306752cdbdd42/1793983009901/20181005_105446%2B%25282%2529.jpg?format=300w",
+    "metadata": [
+      "United Arab Emirates",
+      "Hotel reviews",
+      "Resorts",
+      "Middle East"
+    ]
   },
   {
     "name": "Shangri-La Le Touessrok",
@@ -537,7 +742,13 @@
     "review": "https://www.duchessofneverland.com/home/shangri-la-le-touessrok-mauritius-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67e587805b58951a13277b86/1796458118731/processed_20230930_104933.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67e587805b58951a13277b86/1796458118731/processed_20230930_104933.jpg?format=300w",
+    "metadata": [
+      "Mauritius",
+      "Resorts",
+      "Hotel reviews",
+      "Honeymoon destinations"
+    ]
   },
   {
     "name": "Splendido, A Belmond Hotel",
@@ -552,7 +763,12 @@
     "review": "https://www.duchessofneverland.com/home/splendido-belmond-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66e6e1ef5235e30f46f33898/1794131161291/20240902_093805.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/66e6e1ef5235e30f46f33898/1794131161291/20240902_093805.jpg?format=300w",
+    "metadata": [
+      "Italy",
+      "Hotel reviews",
+      "europe"
+    ]
   },
   {
     "name": "The Dolder Grand",
@@ -567,7 +783,13 @@
     "review": "https://www.duchessofneverland.com/home/the-dolder-grand-zurich-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67fd6114e51bd36170e016d6/1785664845311/20190216_172141.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67fd6114e51bd36170e016d6/1785664845311/20190216_172141.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Switzerland",
+      "City trip",
+      "spa & welness"
+    ]
   },
   {
     "name": "The Witchery by the Castle",
@@ -582,7 +804,11 @@
     "review": "https://www.duchessofneverland.com/home/the-witchery-edinburgh-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/684836834dfc221f8fb6edcb/1794991485267/20250608_155154+%281%29.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/684836834dfc221f8fb6edcb/1794991485267/20250608_155154+%281%29.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Scotland"
+    ]
   },
   {
     "name": "Disney Newport Bay Club",
@@ -597,7 +823,13 @@
     "review": "https://www.duchessofneverland.com/home/theme-parks/disney/newport-bay-club",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69ef6a82275f1e097cc12a0c/1794916972144/20260419_112359.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69ef6a82275f1e097cc12a0c/1794916972144/20260419_112359.jpg?format=300w",
+    "metadata": [
+      "disneyland",
+      "Theme parks",
+      "Hotel reviews",
+      "France"
+    ]
   },
   {
     "name": "Kimpton Fitzroy London",
@@ -612,7 +844,15 @@
     "review": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/kimpton-fitzroy-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a132a4b2063d776bd580aee/1794914719794/IMG-20260815-WA0012.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a132a4b2063d776bd580aee/1794914719794/IMG-20260815-WA0012.jpg?format=300w",
+    "metadata": [
+      "City trip",
+      "Hotel reviews",
+      "London",
+      "England",
+      "London Hotels",
+      "europe"
+    ]
   },
   {
     "name": "The Franklin London",
@@ -627,7 +867,15 @@
     "review": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/the-franklin-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6adc9fb9d7d58634f9505d93/1794658623209/20260908_130142.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6adc9fb9d7d58634f9505d93/1794658623209/20260908_130142.jpg?format=300w",
+    "metadata": [
+      "City trip",
+      "Hotel reviews",
+      "London",
+      "England",
+      "London Hotels",
+      "europe"
+    ]
   },
   {
     "name": "The Lanesborough",
@@ -642,7 +890,14 @@
     "review": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/the-lanesborough-hotel-review",
     "category": "hotel",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69a9d8f310ba8177fc3766e3/1796567995981/IMG-20260219-WA0056+%281%29.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69a9d8f310ba8177fc3766e3/1796567995981/IMG-20260219-WA0056+%281%29.jpg?format=300w",
+    "metadata": [
+      "City trip",
+      "Hotel reviews",
+      "London",
+      "England",
+      "London Hotels"
+    ]
   },
   {
     "name": "Gora Kadan Fuji",
@@ -657,6 +912,12 @@
     "category": "hotel",
     "review": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/gora-kadan-fuji",
     "linkLabel": "Read my review",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6b0c562e54bab20a5a3dc841/1796550226970/20260928_093944.jpg?format=300w"
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6b0c562e54bab20a5a3dc841/1796550226970/20260928_093944.jpg?format=300w",
+    "metadata": [
+      "Hotel reviews",
+      "Japan",
+      "Asia",
+      "Japan Hotels"
+    ]
   }
 ]
