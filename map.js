@@ -1,5 +1,6 @@
 
 (async function(){
+
 const get=async f=>{
   const r=await fetch(f,{cache:'no-cache'});
   if(!r.ok)throw Error(f+' unavailable');
@@ -47,6 +48,7 @@ function regionName(name){
   return name==='Paris & surroundings'?'Paris':name
 }
 
+// Approximate destination centers.
 const centers={
   'Europe':[15,50],
   'Asia':[105,32],
@@ -131,13 +133,17 @@ const editorialPlaces=[
   [/disneyland paris|disneyland-paris/,'Disneyland Paris',[2.776,48.872]],
   [/zakrzowek/,'Zakrzówek',[19.914,50.035]],
   [/krakow.*christmas market|krakow-christmas-market/,'Kraków Christmas Market',[19.937,50.0617]],
-  [/efteling/,'Efteling',[5.287,51.65]],
+  [/efteling/,'Efteling',[5.048,51.65]],
   [/phantasialand/,'Phantasialand',[6.88,50.80]]
 ];
 
 function editorialPlace(a,d,path){
-  if(path.length<3)
-    return {name:null,coordinates:null};
+  if(path.length<3){
+    return {
+      name:null,
+      coordinates:null
+    }
+  }
 
   const match=editorialPlaces.find(([re])=>
     re.test(norm(a.title+' '+a.url))
@@ -342,8 +348,9 @@ function photo(e){
   im.alt='';
   im.loading='lazy';
 
-  if(e?.image)
-    im.src=e.image.replace(/format=\d+w/,'format=300w');
+  if(e?.image){
+    im.src=e.image.replace(/format=\d+w/,'format=300w')
+  }
 
   return im
 }
@@ -431,7 +438,7 @@ function fly(p){
   })
 }
 
-// Editorial popup with article thumbnails.
+// Editorial popups with article photography.
 function openEditorial(g){
   popup?.remove();
 
@@ -442,7 +449,8 @@ function openEditorial(g){
   const items=unique(g.items);
   const list=node('div');
 
-  list.style.cssText='max-height:300px;overflow-y:auto';
+  list.style.cssText=
+    'max-height:300px;overflow-y:auto';
 
   for(const e of items){
     const a=link(e);
@@ -493,6 +501,11 @@ function openEditorial(g){
 }
 
 function select(g){
+  if(g.mixed){
+    openMixed(g);
+    return
+  }
+
   if(g.editorial){
     openEditorial(g);
     return
@@ -518,55 +531,108 @@ function select(g){
   }
 }
 
-// Nearby hotels are grouped into Polaroid stacks.
+// V10G: cluster nearby markers instead of
+// extending their lines across the map.
 function clusterGroups(gs){
-  if(path.length!==3)return gs;
+  const out=gs.filter(g=>valid(g.coordinates));
 
-  const remaining=gs.filter(g=>
-    g.leaf&&valid(g.coordinates)
-  );
+  const width=150;
+  const height=path.length===1?42:145;
 
-  const out=gs.filter(g=>!remaining.includes(g));
+  for(let changed=true;changed;){
+    changed=false;
 
-  const threshold=
-    map.getContainer().clientWidth<600?92:118;
+    outer:
+    for(let i=0;i<out.length;i++){
+      for(let j=i+1;j<out.length;j++){
+        const a=out[i];
+        const b=out[j];
 
-  while(remaining.length){
-    const members=[remaining.shift()];
+        const p=map.project(a.coordinates);
+        const q=map.project(b.coordinates);
 
-    for(let i=0;i<remaining.length;){
-      const p=map.project(remaining[i].coordinates);
+        if(
+          Math.abs(p.x-q.x)>=width||
+          Math.abs(p.y-q.y)>=height
+        ){
+          continue
+        }
 
-      if(members.some(m=>{
-        const q=map.project(m.coordinates);
+        const members=[
+          ...(a.members||[a]),
+          ...(b.members||[b])
+        ];
 
-        return Math.abs(p.x-q.x)<threshold&&
-          Math.abs(p.y-q.y)<threshold
-      })){
-        members.push(remaining.splice(i,1)[0]);
-        i=0
-      }else{
-        i++
+        const items=unique(
+          members.flatMap(m=>m.items)
+        );
+
+        const onlyHotels=members.every(m=>m.leaf);
+        const coordinates=mean(members);
+
+        out.splice(j,1);
+
+        out.splice(i,1,{
+          members,
+          items,
+          coordinates,
+          cluster:onlyHotels,
+          mixed:!onlyHotels,
+          name:members.length+
+            (
+              onlyHotels?' nearby hotels':
+              path.length===1?' countries':
+              path.length===3?' nearby places':
+              ' destinations'
+            )
+        });
+
+        changed=true;
+        break outer
       }
-    }
-
-    if(members.length===1){
-      out.push(members[0])
-    }else{
-      const items=members.flatMap(m=>m.items);
-
-      out.push({
-        cluster:true,
-        name:items.length+' nearby hotels',
-        items,
-        coordinates:mean(items)
-      })
     }
   }
 
   return out
 }
 
+// Mixed destination clusters.
+function openMixed(g){
+  popup?.remove();
+
+  const c=node('div','dn-popup dn-cluster-list');
+
+  c.append(node('h2','',g.name));
+
+  const list=node('div');
+
+  list.style.cssText=
+    'max-height:300px;overflow:auto';
+
+  for(const m of g.members){
+    const b=node(
+      'button',
+      '',
+      m.name+' · '+label(m.items)
+    );
+
+    b.type='button';
+    b.onclick=()=>select(m);
+
+    list.append(b)
+  }
+
+  c.append(list);
+
+  popup=new maplibregl.Popup({
+    maxWidth:'300px'
+  })
+    .setLngLat(g.coordinates)
+    .setDOMContent(c)
+    .addTo(map)
+}
+
+// Nearby hotel clusters.
 function openCluster(g){
   popup?.remove();
 
@@ -638,13 +704,15 @@ function draw(){
     b.type='button';
     b.onclick=()=>fly(path.slice(0,i));
 
-    if(i===path.length)
-      b.setAttribute('aria-current','page');
+    if(i===path.length){
+      b.setAttribute('aria-current','page')
+    }
 
     crumb.append(b);
 
-    if(i<path.length)
+    if(i<path.length){
       crumb.append(node('span','','›'))
+    }
   });
 
   const gs=groups();
@@ -652,7 +720,8 @@ function draw(){
   for(const g of gs){
     if(g.editorial)continue;
 
-    const rep=g.items.find(e=>e.kind==='hotel')||
+    const rep=
+      g.items.find(e=>e.kind==='hotel')||
       g.items[0];
 
     const b=node('button');
@@ -670,16 +739,21 @@ function draw(){
     list.append(b)
   }
 
-  const occupied=[];
-
+  // V10G: Polaroids for hotels AND travel guides.
   for(const g of clusterGroups(gs)){
-    if(!valid(g.coordinates))continue;
+    const hs=unique(
+      g.items.filter(e=>e.kind==='hotel')
+    );
 
-    const hs=unique(g.items.filter(e=>e.kind==='hotel'));
-    const rep=hs[0]||g.items[0];
+    const rep=
+      hs.find(e=>e.image)||
+      g.items.find(e=>e.image)||
+      g.items[0];
+
     const count=unique(g.items).length;
 
-    const polaroid=hs.length>0&&path.length!==1;
+    const polaroid=
+      path.length!==1&&!!rep?.image;
 
     const el=node('button','dn-marker');
 
@@ -693,12 +767,16 @@ function draw(){
     if(polaroid){
       const card=node(
         'span',
-        'dn-photo'+(hs.length>1?' dn-stack':'')
+        'dn-photo'+(count>1?' dn-stack':'')
       );
 
       card.append(
         photo(rep),
-        node('span','dn-name',g.name)
+        node(
+          'span',
+          'dn-name',
+          (!hs.length&&!g.mixed?'▤ ':'')+g.name
+        )
       );
 
       if(count>1){
@@ -712,62 +790,45 @@ function draw(){
       const pill=node(
         'span',
         'dn-pill',
-        (hs.length?'':'▤  ')+g.name
+        (!hs.length&&!g.mixed?'▤  ':'')+g.name
       );
 
-      if(!g.leaf&&(!g.editorial||count>1)){
-        pill.append(node('b','',String(count)))
+      if(count>1){
+        pill.append(
+          node('b','',String(count))
+        )
       }
 
       el.append(pill)
     }
 
+    // Fixed short marker lines.
     const line=node('span','dn-line');
 
-    el.append(line,node('span','dn-dot'));
+    line.style.height='19px';
+
+    el.append(
+      line,
+      node('span','dn-dot')
+    );
 
     el.onclick=e=>{
       e.stopPropagation();
       select(g)
     };
 
-    const marker=new maplibregl.Marker({
-      element:el,
-      anchor:'bottom',
-      offset:[0,6]
-    })
-      .setLngLat(g.coordinates)
-      .addTo(map);
-
-    markers.push(marker);
-
-    const pt=map.project(g.coordinates);
-    const w=el.offsetWidth+12;
-    const h=el.offsetHeight+8;
-
-    let lift=0;
-
-    while(
-      occupied.some(o=>
-        Math.abs(o.x-pt.x)<(o.w+w)/2&&
-        pt.y-lift>o.top&&
-        pt.y-lift-h<o.bottom
-      )&&lift<600
-    ){
-      lift+=h+8
-    }
-
-    line.style.height=(19+lift)+'px';
-
-    occupied.push({
-      x:pt.x,
-      w,
-      top:pt.y-lift-h,
-      bottom:pt.y-lift
-    })
+    markers.push(
+      new maplibregl.Marker({
+        element:el,
+        anchor:'bottom',
+        offset:[0,6]
+      })
+        .setLngLat(g.coordinates)
+        .addTo(map)
+    )
   }
 
-  // Broader guides remain accessible without extra pins.
+  // Broader guides remain under Explore further.
   const editorial=unique(
     scope().filter(e=>
       e.kind!=='hotel'&&
