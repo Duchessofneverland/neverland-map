@@ -1,6 +1,44 @@
-<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="preconnect" href="https://tiles.openfreemap.org"><link rel="preconnect" href="https://images.squarespace-cdn.com"><meta name="robots" content="noindex"><title>Explore the world</title></head><body style="margin:0"><link href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" rel="stylesheet">
+
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Explore the world</title>
+<link rel="preconnect" href="https://tiles.openfreemap.org">
+<link rel="preconnect" href="https://images.squarespace-cdn.com">
+<link href="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.css" rel="stylesheet">
+<link rel="stylesheet" href="map.css?v=10b">
 <script src="https://unpkg.com/maplibre-gl@5.6.1/dist/maplibre-gl.js"></script>
-<link rel="stylesheet" href="map.css">
-<div id="dn-explore"><div class="dn-head"><h1>Explore the world</h1><p>Extraordinary stays · Duchess of Neverland</p></div><div class="dn-tools"><nav id="dn-crumb" aria-label="Map navigation" class="dn-tools"></nav><a href="https://www.duchessofneverland.com/home/unique-hotels-in-paris" target="_blank" rel="noopener">Read the Paris hotel guide ↗</a></div><div id="dn-map-wrap"><div id="dn-map"></div><div id="dn-loading" role="status">Explore the world…</div></div><div class="dn-list" id="dn-hotel-list" aria-label="Browse hotels"></div><div class="dn-note">Prototype · Hotel coordinates are approximate</div></div>
-<script src="map.js" defer></script>
-</body></html>
+</head>
+<body style="margin:0">
+<main id="dn-explore">
+<header class="dn-head">
+<h1>Explore the world</h1>
+<p>Extraordinary stays · Duchess of Neverland</p>
+</header>
+<div class="dn-tools">
+<input id="dn-search" type="search" placeholder="Search hotels or destinations" aria-label="Search hotels or destinations">
+<div id="dn-filters" aria-label="Content filter">
+<button data-filter="all" aria-pressed="true">All</button>
+<button data-filter="hotel" aria-pressed="false">Hotels</button>
+<button data-filter="guide" aria-pressed="false">Travel guides</button>
+</div>
+</div>
+<nav id="dn-crumb" class="dn-tools" aria-label="Map navigation"></nav>
+<div id="dn-map-wrap">
+<div id="dn-map"></div>
+<div id="dn-loading" role="status">Explore the world…</div>
+</div>
+<div id="dn-status" role="status"></div>
+<div class="dn-list" id="dn-hotel-list" aria-label="Browse destinations"></div>
+<section id="dn-editorial" hidden>
+<h2>Explore further</h2>
+<div class="dn-list" id="dn-articles"></div>
+</section>
+<div class="dn-note">Hotel and destination coordinates are approximate.</div>
+</main>
+<script src="map.js?v=10b" defer></script>
+</body>
+</html>
