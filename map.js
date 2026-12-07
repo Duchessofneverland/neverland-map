@@ -7,7 +7,7 @@ const split=s=>s.split('|'), indian=split('Maldives|Mauritius|Seychelles|Réunio
 function travel(d){return indian.includes(d.country)?'Indian Ocean':middle.includes(d.country)?'Middle East':caribbean.includes(d.country)?'Caribbean':['North America','South America'].includes(d.continent)?'Americas':d.continent}
 
 // Approximate editorial destination centers, not hotel coordinates.
-const centers={'Europe':[15,50],'Asia':[105,32],'Middle East':[48,26],'Indian Ocean':[65,-9],'Africa':[20,0],'Americas':[-85,15],'Caribbean':[-70,18],'Oceania':[145,-25],'France':[2.3,46.6],'United Kingdom':[-2,54],'Netherlands':[5.3,52.1],'Poland':[19.2,52],'Germany':[10.4,51],'Italy':[12.5,42.5],'Greece':[22,39],'Japan':[138,37],'Maldives':[73.2,3.2],'Seychelles':[55.45,-4.65],'Mauritius':[57.5,-20.2],'Amsterdam':[4.9,52.37],'Auschwitz':[19.2,50.03],'South of France':[6.1,43.6],'Kasteel de Haar':[4.99,52.12],'Keukenhof':[4.55,52.27],'Kraków':[19.94,50.06],'Zakopane':[19.95,49.3],'Colmar':[7.36,48.08],'Strasbourg':[7.75,48.58],'Reims':[4.03,49.26],'Paris':[2.35,48.86],'London':[-.12,51.51],'Kaatsheuvel':[5.05,51.65],'Brühl':[6.88,50.8],'Santorini':[25.46,36.4],'Puglia':[17.1,40.9]};
+const centers={'Dubai':[55.27,25.20],'Europe':[15,50],'Asia':[105,32],'Middle East':[48,26],'Indian Ocean':[65,-9],'Africa':[20,0],'Americas':[-85,15],'Caribbean':[-70,18],'Oceania':[145,-25],'France':[2.3,46.6],'United Kingdom':[-2,54],'Netherlands':[5.3,52.1],'Poland':[19.2,52],'Germany':[10.4,51],'Italy':[12.5,42.5],'Greece':[22,39],'Japan':[138,37],'Maldives':[73.2,3.2],'Seychelles':[55.45,-4.65],'Mauritius':[57.5,-20.2],'Amsterdam':[4.9,52.37],'Auschwitz':[19.2,50.03],'South of France':[6.1,43.6],'Kasteel de Haar':[4.99,52.12],'Keukenhof':[4.55,52.27],'Kraków':[19.94,50.06],'Zakopane':[19.95,49.3],'Colmar':[7.36,48.08],'Strasbourg':[7.75,48.58],'Reims':[4.03,49.26],'Paris':[2.35,48.86],'London':[-.12,51.51],'Kaatsheuvel':[5.05,51.65],'Brühl':[6.88,50.8],'Santorini':[25.46,36.4],'Puglia':[17.1,40.9]};
 
 const valid=c=>Array.isArray(c)&&c.length===2&&c.every(Number.isFinite);
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -43,7 +43,7 @@ function mean(es){
   ]:null
 }
 
-// Approximate attraction centers (longitude, latitude).
+// Approximate attraction centers (longitude, latitude); not surveyed entrances.
 const editorialPlaces=[
   [/disneyland paris|disneyland-paris/, 'Disneyland Paris',[2.776,48.872]],
   [/zakrzowek/, 'Zakrzówek',[19.914,50.035]],
@@ -53,8 +53,16 @@ const editorialPlaces=[
 ];
 
 function editorialPlace(a,d,path){
-  if(path.length<3)
+  if(path.length<2)
     return {name:null,coordinates:null};
+
+  if(path.length===2)
+    return {
+      name:d.country,
+      coordinates:d.coordinates||
+        centers[d.country]||
+        mean(hotelEntries.filter(h=>h.path[1]===d.country))
+    };
 
   if(d.country==='Japan'&&d.region==='Tokyo Disney Resort')
     return {
@@ -76,7 +84,12 @@ function editorialPlace(a,d,path){
 
   return {
     name,
-    coordinates:d.coordinates||centers[name]||null
+    coordinates:d.coordinates||
+      centers[name]||
+      mean(hotelEntries.filter(h=>
+        path.every((v,i)=>h.path[i]===v)
+      ))||
+      null
   };
 }
 
@@ -217,7 +230,7 @@ function groups(p=path){
           leaf:true,
           coordinates:e.coordinates
         })
-      }else if(p.length===3&&valid(e.coordinates)){
+      }else if(p.length>=2&&valid(e.coordinates)){
         const k='editorial:'+e.editorialName;
 
         if(!by.has(k)){
@@ -466,7 +479,7 @@ function clusterGroups(gs){
   const height=
     level===1?42:z>=16?18:z>=14?90:145;
 
-  // Merge colliding groups.
+  // Merge colliding groups, including collisions introduced by a merged marker.
   for(let changed=true;changed;){
     changed=false;
 
@@ -609,8 +622,6 @@ function draw(){
   const gs=path.length?groups():visibleGroups();
 
   for(const g of gs){
-    if(g.editorial)continue;
-
     const rep=
       g.items.find(e=>e.kind==='hotel')||
       g.items[0];
@@ -710,16 +721,8 @@ function draw(){
     );
   }
 
-  const editorial=unique(
-    scope().filter(e=>
-      e.kind!=='hotel'&&
-      (
-        query||
-        e.path.length===path.length||
-        (!valid(e.coordinates)&&path.length&&prefix(path,e.path))
-      )
-    )
-  );
+  // V10I: Contextual Explore further.
+  const editorial=contextualEditorial();
 
   for(const e of editorial){
     const a=link(e);
@@ -743,13 +746,14 @@ function draw(){
     label(scope())||'No matching content';
 }
 
-// V10H: Zoom controls detail, not destination selection.
+// Zoom controls detail, not destination selection.
 function detailLevel(){
   const z=map.getZoom();
 
   return z<2.5?0:z<4.4?1:z<7.5?2:3
 }
 
+// V10I: Preserve country-level editorial markers.
 function visibleGroups(){
   const depth=Math.max(detailLevel(),path.length);
   const parents=new Map();
@@ -757,16 +761,73 @@ function visibleGroups(){
   for(const e of entries.filter(eligible)){
     const p=e.path.slice(0,depth);
 
-    if(p.length===depth)
+    if(
+      p.length===depth||
+      (p.length>=2&&p.length<depth)
+    ){
       parents.set(p.join('|'),p)
+    }
   }
 
   return [...parents.values()]
-    .flatMap(p=>groups(p))
+    .flatMap(p=>
+      groups(p).filter(g=>
+        p.length===depth||g.editorial
+      )
+    )
     .filter(g=>
       valid(g.coordinates)&&
       map.getBounds().contains(g.coordinates)
+    );
+}
+
+// V10I: Relevant editorial content based on visible geography.
+function contextualEditorial(){
+  const depth=Math.max(detailLevel(),path.length);
+  const bounds=map.getBounds();
+
+  const pool=entries.filter(eligible);
+
+  const visible=pool.filter(e=>
+    valid(e.coordinates)&&
+    bounds.contains(e.coordinates)
+  );
+
+  return unique(pool.filter(e=>{
+    if(e.kind==='hotel')
+      return false;
+
+    // Worldwide inspiration only at world level.
+    if(!e.path.length)
+      return depth===0;
+
+    if(depth===0)
+      return false;
+
+    // Continent-wide inspiration only at continent level.
+    if(e.path.length===1)
+      return depth===1&&
+        visible.some(v=>prefix(e.path,v.path));
+
+    // Explicit destination selection.
+    if(
+      path.length&&
+      (prefix(path,e.path)||prefix(e.path,path))
     )
+      return true;
+
+    // Editorial marker within the visible map.
+    if(
+      valid(e.coordinates)&&
+      bounds.contains(e.coordinates)
+    )
+      return true;
+
+    // Include related broader guides.
+    return visible.some(v=>
+      prefix(e.path,v.path)
+    );
+  }));
 }
 
 map.on('load',()=>{
