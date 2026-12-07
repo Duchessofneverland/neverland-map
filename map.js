@@ -2,7 +2,9 @@
 (async function(){
 const get=async f=>{const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw Error(f+' unavailable');return r.json()};
 const [hotels,pending]=await Promise.all([get('./locations.json'),get('./pending.json')]);
-const $=id=>document.getElementById(id), map=new maplibregl.Map({container:'dn-map',style:'https://tiles.openfreemap.org/styles/liberty',center:[0,20],zoom:1.2,maxZoom:18,renderWorldCopies:false});map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
+const $=id=>document.getElementById(id), map=new maplibregl.Map({container:'dn-map',style:'https://tiles.openfreemap.org/styles/liberty',center:[0,20],zoom:1.2,maxZoom:18,renderWorldCopies:false});
+map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
+
 const split=s=>s.split('|'), indian=split('Maldives|Mauritius|Seychelles|Réunion|Comoros|Mayotte|Madagascar|Sri Lanka'), middle=split('United Arab Emirates|Oman|Qatar|Bahrain|Saudi Arabia|Kuwait|Jordan|Israel|Palestinian Territories|Lebanon|Iraq|Iran|Syria|Yemen'), caribbean=split('Anguilla|Antigua & Barbuda|Aruba|Bahamas|Barbados|British Virgin Islands|Caribbean Netherlands|Cayman Islands|Cuba|Curaçao|Dominica|Dominican Republic|Grenada|Guadeloupe|Haiti|Jamaica|Martinique|Montserrat|Puerto Rico|Sint Maarten|St. Barthélemy|St. Kitts & Nevis|St. Lucia|St. Martin|St. Vincent & Grenadines|Trinidad & Tobago|Turks & Caicos Islands|U.S. Virgin Islands');
 
 function travel(d){
@@ -44,6 +46,7 @@ const centers={
   'Colmar':[7.36,48.08],
   'Strasbourg':[7.75,48.58],
   'Reims':[4.03,49.26],
+  'Disneyland Paris':[2.776,48.872],
   'Paris':[2.35,48.86],
   'London':[-.12,51.51],
   'Kaatsheuvel':[5.05,51.65],
@@ -74,7 +77,12 @@ for(const h of hotels){
       path:[
         travel(h),
         h.country,
-        (h.region==='Paris & surroundings'?'Paris':h.region)||h.location||h.country
+        (
+          h.country==='France'&&/disney/i.test(h.name)?
+            'Disneyland Paris':
+            h.region==='Paris & surroundings'?
+              'Paris':h.region
+        )||h.location||h.country
       ],
       raw:h
     })
@@ -146,7 +154,7 @@ for(const a of pending){
     continue;
 
   for(const d of a.destinations||[]){
-    const path=d.scope==='world'?[]:[
+    let path=d.scope==='world'?[]:[
       travel(d),
       d.country,
       d.region==='Paris & surroundings'?'Paris':d.region
@@ -157,6 +165,12 @@ for(const a of pending){
     );
 
     const place=editorialPlace(a,d,path);
+
+    // V10K: Disneyland Paris has its own destination.
+    if(d.country==='France'&&place.name==='Disneyland Paris'){
+      path=[travel(d),d.country,place.name]
+    }
+
     const coordinates=place.coordinates;
 
     entries.push({
@@ -283,9 +297,7 @@ function groups(p=path){
 
         if(!by.has(k)){
           by.set(k,{
-            name:e.editorialName+
-              (e.editorialName===p[p.length-1]||
-               e.editorialName==='Paris'?' guides':''),
+            name:e.editorialName,
             place:e.editorialName,
             items:[],
             editorial:true,
@@ -515,19 +527,19 @@ function select(g){
   }
 }
 
-// V10J: Contextual cluster names.
+// V10K: Stable geographical identities.
+function clusterIdentity(g){
+  const e=g.items[0];
+  const depth=detailLevel();
+
+  return e.path.slice(
+    0,
+    depth===0?1:depth===1?2:3
+  ).join('|');
+}
+
+// V10K: Place names only on markers.
 function clusterName(members){
-  const paths=members.flatMap(m=>
-    m.items.map(e=>e.path)
-  );
-
-  const shared=(paths[0]||[]).filter((v,i)=>
-    paths.every(p=>
-      p.slice(0,i+1).join('|')===
-      paths[0].slice(0,i+1).join('|')
-    )
-  );
-
   const titles=members.map(m=>m.name);
 
   if(members.every(m=>m.leaf)){
@@ -542,12 +554,12 @@ function clusterName(members){
     }
   }
 
-  return shared.length?
-    'Explore '+shared.at(-1):
-    'Explore destinations';
+  return clusterIdentity(members[0])
+    .split('|')
+    .at(-1)||members[0].name;
 }
 
-// V10J: Earlier separation of geographical markers.
+// Earlier separation of geographical markers.
 function clusterGroups(gs){
   const out=gs.filter(g=>valid(g.coordinates));
 
@@ -590,6 +602,11 @@ function clusterGroups(gs){
           ...(b.members||[b])
         ];
 
+        // V10K: Never merge unrelated destinations.
+        if(!members.every(m=>
+          clusterIdentity(m)===clusterIdentity(members[0])
+        ))continue;
+
         // Avoid chaining distant cities into one stack.
         if(!members.every(m=>
           members.every(n=>{
@@ -627,7 +644,7 @@ function clusterGroups(gs){
   return out;
 }
 
-// V10J: Zoom into geographical stacks before opening lists.
+// Zoom into geographical stacks before opening lists.
 function selectMixed(g){
   const geographic=g.members.every(m=>
     m.path&&!m.leaf&&!m.editorial
@@ -663,7 +680,6 @@ function selectMixed(g){
   openMixed(g);
 }
 
-// V10J: Cleaner editorial content labels.
 function contentLabel(es){
   const u=unique(es);
   const h=u.filter(e=>e.kind==='hotel').length;
@@ -677,13 +693,13 @@ function contentLabel(es){
   ].filter(Boolean).join(' · ');
 }
 
-// Photographic cluster popups.
+// V10K: Explore is reserved for popup headings.
 function openMixed(g){
   popup?.remove();
 
   const c=node('div','dn-popup dn-cluster-list');
 
-  c.append(node('h2','',g.name));
+  c.append(node('h2','','Explore '+g.name));
 
   const list=node('div');
 
@@ -910,7 +926,7 @@ function draw(){
     label(scope())||'No matching content';
 }
 
-// V10J: Earlier transitions between geographical levels.
+// Retain earlier geographical transitions.
 function detailLevel(){
   const z=map.getZoom();
 
