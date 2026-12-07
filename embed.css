@@ -1,0 +1,179 @@
+
+/* V11 — Responsive map integration */
+
+html.dn-embedded,
+html.dn-embedded body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.dn-embedded #dn-explore,
+.dn-embedded #dn-explore.dn-collapsed {
+  width: 100%;
+  min-height: 0;
+  height: auto;
+  display: block;
+}
+
+.dn-embedded #dn-map-wrap,
+.dn-embedded #dn-explore.dn-collapsed #dn-map-wrap {
+  display: block;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.dn-embedded #dn-map,
+.dn-embedded #dn-explore.dn-collapsed #dn-map {
+  width: 100%;
+  height: clamp(400px, 48vw, 600px);
+  min-height: 0;
+  flex: none;
+}
+
+/* Desktop interaction hint */
+
+.dn-interaction-hint {
+  position: absolute;
+  bottom: 30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #faf7ef;
+  color: #252525;
+  padding: 8px 14px;
+  border-radius: 20px;
+  box-shadow: 0 2px 8px #0002;
+  font: 12px Arial, sans-serif;
+  pointer-events: none;
+  z-index: 4;
+  white-space: nowrap;
+}
+
+.dn-interaction-hint[hidden] {
+  display: none;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+  #dn-explore,
+  #dn-explore.dn-collapsed {
+    min-height: 0;
+    height: auto;
+    display: block;
+  }
+
+  #dn-map-wrap,
+  #dn-explore.dn-collapsed #dn-map-wrap {
+    display: block;
+    border-radius: 8px;
+    overflow: hidden;
+  }
+
+  #dn-map,
+  #dn-explore.dn-collapsed #dn-map,
+  .dn-embedded #dn-map,
+  .dn-embedded #dn-explore.dn-collapsed #dn-map {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    min-height: 0;
+    flex: none;
+  }
+
+  .dn-head {
+    padding: 10px 6px 6px;
+  }
+
+  .dn-head h1 {
+    font-size: 25px;
+  }
+
+  .dn-head p {
+    font-size: 11px;
+  }
+
+  .dn-tools {
+    gap: 5px;
+    padding: 4px 5px;
+  }
+
+  .dn-tools button {
+    font-size: 11px;
+    padding: 7px 10px;
+  }
+
+  .dn-tools input {
+    font-size: 16px;
+    padding: 8px 12px;
+  }
+
+  #dn-search-wrap {
+    width: min(100%, 340px);
+  }
+
+  .dn-photo {
+    width: 60px;
+    padding: 3px 3px 4px;
+  }
+
+  .dn-name {
+    font-size: 10px;
+    padding-top: 3px;
+  }
+
+  .dn-count {
+    width: 19px;
+    height: 19px;
+    font-size: 10px;
+  }
+
+  .dn-line {
+    height: 12px !important;
+  }
+
+  .dn-dot {
+    width: 8px;
+    height: 8px;
+  }
+
+  .dn-content-bar {
+    gap: 6px;
+    padding: 5px;
+  }
+
+  #dn-status {
+    font-size: 11px;
+  }
+
+  .dn-content-bar button {
+    font-size: 11px;
+    padding: 6px 9px;
+  }
+
+  .dn-interaction-hint {
+    display: none;
+  }
+}
+
+/* Preserve fullscreen functionality */
+
+#dn-map-wrap:fullscreen {
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 0 !important;
+}
+
+#dn-explore #dn-map-wrap:fullscreen #dn-map {
+  width: 100% !important;
+  height: 100% !important;
+  aspect-ratio: auto !important;
+}
+
+#dn-explore #dn-map:fullscreen {
+  width: 100% !important;
+  height: 100% !important;
+  aspect-ratio: auto !important;
+}
