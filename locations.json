@@ -643,5 +643,20 @@
     "category": "hotel",
     "linkLabel": "Read my review",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69a9d8f310ba8177fc3766e3/1796567995981/IMG-20260219-WA0056+%281%29.jpg?format=300w"
+  },
+  {
+    "name": "Gora Kadan Fuji",
+    "location": "Subashiri, Japan",
+    "coordinates": [
+      138.860756,
+      35.367044
+    ],
+    "continent": "Asia",
+    "country": "Japan",
+    "region": "Mount Fuji",
+    "category": "hotel",
+    "review": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/gora-kadan-fuji",
+    "linkLabel": "Read my review",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6b0c562e54bab20a5a3dc841/1796550226970/20260928_093944.jpg?format=300w"
   }
 ]
