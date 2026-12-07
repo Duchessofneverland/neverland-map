@@ -255,7 +255,7 @@ def promote(item):
     def tokens(s): return set(normalize(s).split())-generic
     if not any(tokens(n)==tokens(c["name"]) and tokens(n) for n in search_names(item["title"])): return None
     city=c["city"]
-    return dict(name=search_names(item["title"])[0],coordinates=c["coordinates"],continent=item["continent"],country=item["country"],region=city,location=city+", "+item["country"],image=item["image"],review=item["url"],category="hotel",linkLabel="Read my review")
+    return dict(name=search_names(item["title"])[0],coordinates=c["coordinates"],continent=item["continent"],country=item["country"],region=city,location=city+", "+item["country"],image=item["image"],review=item["url"],category="hotel",linkLabel="Read my review",metadata=item.get("metadata",[]))
 
 # V10: editorial destinations are independent of hotel geocoding.
 EDITORIAL_PLACES = {
@@ -329,7 +329,7 @@ def main():
                 if category in ('hotel_roundup','destination_guide'):
                     item['destinations']=overrides.get(k,{}).get('destinations',editorial_destinations(item))
                 pending.append(item); continue
-            h.update(review=u,category='hotel',linkLabel=h.get('linkLabel','Read my review'))
+            h.update(review=u,category='hotel',linkLabel=h.get('linkLabel','Read my review'),metadata=p.tags)
             h['image']=image_url(img or h.get('image'))
             if h['image']: by[k]=h
         except Exception as e: errors+=1; print('Skipped',u,str(e))
@@ -349,8 +349,9 @@ def main():
         else: remaining.append(item)
     pending=remaining
     result=[h for k,h in by.items() if not (k in overrides and overrides[k] is None)]
-    print('V10A final map hotels:',len(result),'Remaining pending hotels:',sum(i['category']=='hotel' for i in pending))
+    print('V10D final map hotels:',len(result),'Remaining pending hotels:',sum(i['category']=='hotel' for i in pending))
     print('Editorial articles with destinations:',sum(bool(i.get('destinations')) for i in pending),'of',sum(i['category'] in ('hotel_roundup','destination_guide') for i in pending))
+    print('Map tag inventory:', dict(Counter(t.casefold() for item in result+pending if item.get('category') in ('hotel','hotel_roundup','destination_guide') for t in item.get('metadata',[]))))
     for item in pending: item.pop('location_excerpt',None)
     for name,data in [('locations.json',result),('pending.json',pending)]: (ROOT/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__': main()
