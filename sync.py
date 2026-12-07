@@ -257,6 +257,50 @@ def promote(item):
     city=c["city"]
     return dict(name=search_names(item["title"])[0],coordinates=c["coordinates"],continent=item["continent"],country=item["country"],region=city,location=city+", "+item["country"],image=item["image"],review=item["url"],category="hotel",linkLabel="Read my review")
 
+# V10: editorial destinations are independent of hotel geocoding.
+EDITORIAL_PLACES = {
+ 'Amsterdam':('Netherlands','Amsterdam'), 'Kasteel de Haar':('Netherlands','Kasteel de Haar'),
+ 'Keukenhof':('Netherlands','Keukenhof'), 'Efteling':('Netherlands','Kaatsheuvel'),
+ 'Krakow':('Poland','Kraków'), 'Zakopane':('Poland','Zakopane'), 'Auschwitz':('Poland','Auschwitz'),
+ 'London':('United Kingdom','London'), 'Paris':('France','Paris & surroundings'),
+ 'Disneyland Paris':('France','Paris & surroundings'), 'Reims':('France','Reims'),
+ 'Colmar':('France','Colmar'), 'Strasbourg':('France','Strasbourg'),
+ 'French Riviera':('France','South of France'), 'South of France':('France','South of France'),
+ 'Phantasialand':('Germany','Brühl'), 'Santorini':('Greece','Santorini'), 'Puglia':('Italy','Puglia'),
+ 'Tokyo':('Japan','Tokyo'), 'Kyoto':('Japan','Kyoto'), 'Osaka':('Japan','Osaka'),
+ 'Dubai':('United Arab Emirates','Dubai'), 'Abu Dhabi':('United Arab Emirates','Abu Dhabi'),
+}
+
+def editorial_destinations(item):
+    source=' '.join([item['title'], key(item['url']).replace('-', ' ')])
+    tags=item.get('metadata',[])
+    countries={COUNTRIES[t.strip().casefold()] for t in tags if t.strip().casefold() in COUNTRIES and t.strip().casefold() not in CONTINENTS}
+    # Avoid ambiguous short aliases (us, uk) and country names embedded in other names.
+    for country in set(COUNTRIES.values()):
+        if contains_phrase(source,country): countries.add(country)
+    if item.get('country'): countries.add(item['country'])
+    local={}
+    for phrase,(country,region) in EDITORIAL_PLACES.items():
+        if contains_phrase(source,phrase) or any(normalize(t)==normalize(phrase) for t in tags):
+            if not countries or country in countries: local.setdefault(country,set()).add(region)
+    countries.update(local)
+    if countries:
+        return [dict(country=c,continent=COUNTRY_CONTINENT.get(c),**({'region':r} if r else {})) for c in sorted(countries) for r in sorted(local.get(c,{''}))]
+    continents={c for c in CONTINENTS.values() if contains_phrase(source,c)}
+    if item.get('continent'): continents.add(item['continent'])
+    if continents: return [{'continent':c} for c in sorted(continents)]
+    if item['category']=='hotel_roundup' and contains_phrase(source,'around the world'): return [{'scope':'world'}]
+    return []
+
+def editorial_category(k,title,tags):
+    original=classify(k,title,tags)
+    if original in ('hotel','hotel_roundup','destination_guide'): return original
+    if not k.startswith('/home/') or re.search(r'/(category|tag)(/|$)',k): return original
+    item={'url':BASE+k,'title':title,'metadata':[],'category':'destination_guide'}
+    destinations=editorial_destinations(item)
+    if re.search(r'\b(vs|versus)\b',normalize(title+' '+k)) and len(destinations)>=2: return 'destination_guide'
+    return original
+
 def main():
     existing=json.loads((ROOT/'locations.json').read_text()); seeds=json.loads((ROOT/'locations.seed.json').read_text()); overrides=json.loads((ROOT/'overrides.json').read_text())
     roundup='/home/unique-hotels-in-paris'
@@ -270,9 +314,9 @@ def main():
         if k in overrides and overrides[k] is None: continue
         try:
             p=Meta(); p.feed(fetch(u)); m=p.meta; title=m.get('og:title') or fallback_title; img=image_url(m.get('og:image') or fallback_img); tags='; '.join(p.original_tags)
-            h=BOOTSTRAP.get(k,{}).copy(); h.update(by.get(k,{})); h.update(overrides.get(k,{})); category='hotel' if k in by or k in BOOTSTRAP else classify(k,title,tags)
+            h=BOOTSTRAP.get(k,{}).copy(); h.update(by.get(k,{})); h.update(overrides.get(k,{})); category='hotel' if k in by or k in BOOTSTRAP else editorial_category(k,title,tags)
             if category not in ('hotel','hotel_roundup','destination_guide') and fallback_title:
-                fallback_category=classify(k,fallback_title,tags)
+                fallback_category=editorial_category(k,fallback_title,tags)
                 if fallback_category: category=fallback_category; title=fallback_title
             if k==roundup: category='hotel_roundup'
             if not category and not h: continue
@@ -282,6 +326,8 @@ def main():
                 item.update(geography(p.tags, title, k))
                 if category=='hotel': item['location_excerpt']=' '.join(' '.join(p.location_text).split())[:2500]
                 if k==roundup: item.update(continent='Europe',country='France',region='Paris & surroundings')
+                if category in ('hotel_roundup','destination_guide'):
+                    item['destinations']=overrides.get(k,{}).get('destinations',editorial_destinations(item))
                 pending.append(item); continue
             h.update(review=u,category='hotel',linkLabel=h.get('linkLabel','Read my review'))
             h['image']=image_url(img or h.get('image'))
@@ -303,7 +349,8 @@ def main():
         else: remaining.append(item)
     pending=remaining
     result=[h for k,h in by.items() if not (k in overrides and overrides[k] is None)]
-    print('V9 final map hotels:',len(result),'Remaining pending hotels:',sum(i['category']=='hotel' for i in pending))
+    print('V10A final map hotels:',len(result),'Remaining pending hotels:',sum(i['category']=='hotel' for i in pending))
+    print('Editorial articles with destinations:',sum(bool(i.get('destinations')) for i in pending),'of',sum(i['category'] in ('hotel_roundup','destination_guide') for i in pending))
     for item in pending: item.pop('location_excerpt',None)
     for name,data in [('locations.json',result),('pending.json',pending)]: (ROOT/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
 if __name__=='__main__': main()
