@@ -1,11 +1,40 @@
 
 (async function(){
-const get=async f=>{const r=await fetch(f,{cache:'no-cache'});if(!r.ok)throw Error(f+' unavailable');return r.json()};
-const [hotels,pending]=await Promise.all([get('./locations.json'),get('./pending.json')]);
-const $=id=>document.getElementById(id), map=new maplibregl.Map({container:'dn-map',style:'https://tiles.openfreemap.org/styles/liberty',center:[0,20],zoom:1.2,maxZoom:18,renderWorldCopies:false});
-map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
 
-const split=s=>s.split('|'), indian=split('Maldives|Mauritius|Seychelles|Réunion|Comoros|Mayotte|Madagascar|Sri Lanka'), middle=split('United Arab Emirates|Oman|Qatar|Bahrain|Saudi Arabia|Kuwait|Jordan|Israel|Palestinian Territories|Lebanon|Iraq|Iran|Syria|Yemen'), caribbean=split('Anguilla|Antigua & Barbuda|Aruba|Bahamas|Barbados|British Virgin Islands|Caribbean Netherlands|Cayman Islands|Cuba|Curaçao|Dominica|Dominican Republic|Grenada|Guadeloupe|Haiti|Jamaica|Martinique|Montserrat|Puerto Rico|Sint Maarten|St. Barthélemy|St. Kitts & Nevis|St. Lucia|St. Martin|St. Vincent & Grenadines|Trinidad & Tobago|Turks & Caicos Islands|U.S. Virgin Islands');
+const get=async f=>{
+  const r=await fetch(f,{cache:'no-cache'});
+  if(!r.ok)throw Error(f+' unavailable');
+  return r.json()
+};
+
+const [hotels,pending]=await Promise.all([
+  get('./locations.json'),
+  get('./pending.json')
+]);
+
+const $=id=>document.getElementById(id);
+
+const map=new maplibregl.Map({
+  container:'dn-map',
+  style:'https://tiles.openfreemap.org/styles/liberty',
+  center:[0,20],
+  zoom:1.2,
+  maxZoom:18,
+  renderWorldCopies:false
+});
+
+map.addControl(
+  new maplibregl.NavigationControl({showCompass:false}),
+  'top-right'
+);
+
+const split=s=>s.split('|');
+
+const indian=split('Maldives|Mauritius|Seychelles|Réunion|Comoros|Mayotte|Madagascar|Sri Lanka');
+
+const middle=split('United Arab Emirates|Oman|Qatar|Bahrain|Saudi Arabia|Kuwait|Jordan|Israel|Palestinian Territories|Lebanon|Iraq|Iran|Syria|Yemen');
+
+const caribbean=split('Anguilla|Antigua & Barbuda|Aruba|Bahamas|Barbados|British Virgin Islands|Caribbean Netherlands|Cayman Islands|Cuba|Curaçao|Dominica|Dominican Republic|Grenada|Guadeloupe|Haiti|Jamaica|Martinique|Montserrat|Puerto Rico|Sint Maarten|St. Barthélemy|St. Kitts & Nevis|St. Lucia|St. Martin|St. Vincent & Grenadines|Trinidad & Tobago|Turks & Caicos Islands|U.S. Virgin Islands');
 
 function travel(d){
   return indian.includes(d.country)?'Indian Ocean':
@@ -14,7 +43,6 @@ function travel(d){
     ['North America','South America'].includes(d.continent)?'Americas':d.continent
 }
 
-// Approximate editorial destination centers.
 const centers={
   'Dubai':[55.27,25.20],
   'Europe':[15,50],
@@ -55,7 +83,8 @@ const centers={
   'Puglia':[17.1,40.9]
 };
 
-const valid=c=>Array.isArray(c)&&c.length===2&&c.every(Number.isFinite);
+const valid=c=>
+  Array.isArray(c)&&c.length===2&&c.every(Number.isFinite);
 
 const norm=s=>String(s||'')
   .normalize('NFD')
@@ -99,13 +128,12 @@ function mean(es){
   ]:null
 }
 
-// Approximate attraction centers.
 const editorialPlaces=[
-  [/disneyland paris|disneyland-paris/, 'Disneyland Paris',[2.776,48.872]],
-  [/zakrzowek/, 'Zakrzówek',[19.914,50.035]],
-  [/krakow.*christmas market|krakow-christmas-market/, 'Kraków Christmas Market',[19.937,50.0617]],
-  [/efteling/, 'Efteling',[5.048,51.65]],
-  [/phantasialand/, 'Phantasialand',[6.88,50.80]]
+  [/disneyland paris|disneyland-paris/,'Disneyland Paris',[2.776,48.872]],
+  [/zakrzowek/,'Zakrzówek',[19.914,50.035]],
+  [/krakow.*christmas market|krakow-christmas-market/,'Kraków Christmas Market',[19.937,50.0617]],
+  [/efteling/,'Efteling',[5.048,51.65]],
+  [/phantasialand/,'Phantasialand',[6.88,50.80]]
 ];
 
 function editorialPlace(a,d,path){
@@ -160,17 +188,11 @@ for(const a of pending){
       d.region==='Paris & surroundings'?'Paris':d.region
     ].filter(Boolean);
 
-    const related=hotelEntries.filter(e=>
-      path.every((v,i)=>e.path[i]===v)
-    );
-
     const place=editorialPlace(a,d,path);
 
     if(d.country==='France'&&place.name==='Disneyland Paris'){
       path=[travel(d),d.country,place.name]
     }
-
-    const coordinates=place.coordinates;
 
     entries.push({
       editorialName:place.name,
@@ -180,7 +202,7 @@ for(const a of pending){
       image:a.image,
       url:a.url,
       path,
-      coordinates,
+      coordinates:place.coordinates,
       location:path.slice(1).reverse().join(', '),
       raw:a
     })
@@ -283,9 +305,7 @@ function groups(p=path){
   for(const e of es){
     if(e.path.length<=p.length){
       if(e.kind==='hotel'){
-        const k=e.id;
-
-        by.set(k,{
+        by.set(e.id,{
           name:e.title,
           items:[e],
           leaf:true,
@@ -378,11 +398,15 @@ function show(e){
 
   popup=new maplibregl.Popup({
     offset:18,
-    maxWidth:'260px'
+    maxWidth:'260px',
+    ...(matchMedia('(max-width:600px)').matches?
+      {anchor:'bottom'}:{})
   })
     .setLngLat(e.coordinates)
     .setDOMContent(c)
-    .addTo(map)
+    .addTo(map);
+
+  schedulePopupFit()
 }
 
 function fly(p){
@@ -431,7 +455,6 @@ function fly(p){
   })
 }
 
-// Editorial popups with photographs.
 function openEditorial(g){
   popup?.remove();
 
@@ -486,11 +509,15 @@ function openEditorial(g){
   c.append(list);
 
   popup=new maplibregl.Popup({
-    maxWidth:'320px'
+    maxWidth:'320px',
+    ...(matchMedia('(max-width:600px)').matches?
+      {anchor:'bottom'}:{})
   })
     .setLngLat(g.coordinates)
     .setDOMContent(c)
-    .addTo(map)
+    .addTo(map);
+
+  schedulePopupFit()
 }
 
 function select(g){
@@ -526,7 +553,6 @@ function select(g){
   }
 }
 
-// Stable geographical identities.
 function clusterIdentity(g){
   const e=g.items[0];
   const depth=detailLevel();
@@ -753,11 +779,15 @@ function openMixed(g){
   c.append(list);
 
   popup=new maplibregl.Popup({
-    maxWidth:'300px'
+    maxWidth:'300px',
+    ...(matchMedia('(max-width:600px)').matches?
+      {anchor:'bottom'}:{})
   })
     .setLngLat(g.coordinates)
     .setDOMContent(c)
     .addTo(map);
+
+  schedulePopupFit()
 }
 
 function openCluster(g){
@@ -918,11 +948,13 @@ function draw(){
     label(scope())||'No matching content';
 }
 
+/* Revised zoom thresholds */
+
 function detailLevel(){
   const z=map.getZoom();
 
   return z<2.5?0:
-    z<3.8?1:
+    z<4.8?1:
     z<6.8?2:3
 }
 
@@ -953,7 +985,6 @@ function visibleGroups(){
     );
 }
 
-// Contextual Explore further.
 function contextualEditorial(){
   const depth=Math.max(detailLevel(),path.length);
   const bounds=map.getBounds();
@@ -997,13 +1028,76 @@ function contextualEditorial(){
   }));
 }
 
-// V10L: Collapsible content below the map.
+/* Keep mobile popups within the map */
+
+function fitPopup(){
+  const container=map.getContainer();
+
+  container.style.setProperty(
+    '--dn-popup-height',
+    Math.max(
+      100,
+      Math.floor(container.clientHeight-64)
+    )+'px'
+  );
+
+  if(
+    !matchMedia('(max-width:600px)').matches||
+    !popup?.isOpen()||
+    map.isMoving()
+  )return;
+
+  const el=popup.getElement();
+
+  if(!el)return;
+
+  const a=container.getBoundingClientRect();
+  const b=el.getBoundingClientRect();
+  const pad=12;
+
+  let dx=0,dy=0;
+
+  if(b.left<a.left+pad)
+    dx=b.left-a.left-pad;
+  else if(b.right>a.right-pad)
+    dx=b.right-a.right+pad;
+
+  if(b.top<a.top+pad)
+    dy=b.top-a.top-pad;
+  else if(b.bottom>a.bottom-pad)
+    dy=b.bottom-a.bottom+pad;
+
+  if(Math.abs(dx)>2||Math.abs(dy)>2){
+    programmatic=true;
+
+    map.panBy([dx,dy],{
+      duration:0
+    });
+  }
+}
+
+function schedulePopupFit(){
+  requestAnimationFrame(fitPopup);
+}
+
+/* Expand and collapse details */
+
 const contentToggle=$('dn-content-toggle');
 
 contentToggle.onclick=()=>{
   const hidden=!$('dn-content').hidden;
 
   $('dn-content').hidden=hidden;
+
+  $('dn-explore').classList.toggle(
+    'dn-collapsed',
+    hidden
+  );
+
+  requestAnimationFrame(()=>{
+    map.resize();
+    fitPopup();
+  });
 
   contentToggle.setAttribute(
     'aria-expanded',
@@ -1014,7 +1108,8 @@ contentToggle.onclick=()=>{
     hidden?'Show details ↓':'Hide details ↑';
 };
 
-// V10L: Return to world view.
+/* Return to world view */
+
 map.addControl({
   onAdd(){
     const group=node(
@@ -1045,7 +1140,8 @@ map.addControl({
 
 },'top-right');
 
-// V10L: Fullscreen mode.
+/* Fullscreen */
+
 map.addControl(
   new maplibregl.FullscreenControl({
     container:$('dn-map-wrap')
@@ -1053,7 +1149,8 @@ map.addControl(
   'top-right'
 );
 
-// V10L: Softer map palette.
+/* Muted map colors */
+
 function softenMap(){
   const layers=map.getStyle().layers||[];
 
@@ -1121,7 +1218,8 @@ map.on('moveend',()=>{
   draw()
 });
 
-// Content filters.
+/* Content filters */
+
 $('dn-filters').addEventListener('click',e=>{
   const b=e.target.closest('button[data-filter]');
 
@@ -1139,7 +1237,8 @@ $('dn-filters').addEventListener('click',e=>{
   draw()
 });
 
-// Search autocomplete.
+/* Search autocomplete */
+
 const input=$('dn-search');
 const results=$('dn-suggestions');
 
@@ -1288,10 +1387,15 @@ function choose(item){
     c.append(node('h2','',e.title),a);
 
     if(valid(e.coordinates)){
-      popup=new maplibregl.Popup()
+      popup=new maplibregl.Popup(
+        matchMedia('(max-width:600px)').matches?
+          {anchor:'bottom'}:{}
+      )
         .setLngLat(e.coordinates)
         .setDOMContent(c)
-        .addTo(map)
+        .addTo(map);
+
+      schedulePopupFit()
     }else{
       $('dn-editorial').scrollIntoView({
         block:'nearest'
@@ -1323,7 +1427,8 @@ document.addEventListener('click',e=>{
     closeSearch()
 });
 
-// Trip-type filters.
+/* Trip-type filters */
+
 const toggle=$('dn-tag-toggle');
 const panel=$('dn-tag-panel');
 const options=$('dn-tag-options');
@@ -1383,6 +1488,16 @@ $('dn-tag-clear').onclick=()=>{
   activeTags.clear();
   updateTags()
 };
+
+/* Responsive popup positioning */
+
+map.on('moveend',schedulePopupFit);
+map.on('resize',schedulePopupFit);
+
+new MutationObserver(schedulePopupFit).observe(
+  map.getContainer(),
+  {childList:true}
+);
 
 const reveal=()=>
   $('dn-loading').classList.add('dn-ready');
