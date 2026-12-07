@@ -1,1 +1,11 @@
-{}
+{
+  "/home/destinations/japan/hotel-reviews/gora-kadan-fuji": {
+    "name": "Gora Kadan Fuji",
+    "location": "Subashiri, Japan",
+    "coordinates": [138.860756, 35.367044],
+    "continent": "Asia",
+    "country": "Japan",
+    "region": "Mount Fuji",
+    "category": "hotel"
+  }
+}
