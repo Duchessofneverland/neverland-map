@@ -16,6 +16,25 @@
     ]
   },
   {
+    "url": "https://www.duchessofneverland.com/home/10-things-to-know-about-dubai",
+    "title": "10 Things to Know About Dubai Before Your First Trip",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6420250a4979e870bf9080ec/1793977282089/20181005_104954.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "United Arab Emirates",
+      "Travel guide"
+    ],
+    "country": "United Arab Emirates",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "United Arab Emirates",
+        "continent": "Asia",
+        "region": "Dubai"
+      }
+    ]
+  },
+  {
     "url": "https://www.duchessofneverland.com/home/amsterdam-travel-guide",
     "title": "Discover Amsterdam: Tips and Tricks for a Perfect Visit",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/649a838f7372bf43831b44b0/1793985678351/IMG_20220818_181502_883+%281%29.jpg?format=300w",
@@ -55,6 +74,39 @@
     ]
   },
   {
+    "url": "https://www.duchessofneverland.com/home/destinations/europe/italy/lake-como-vs-amalfi-coast",
+    "title": "Lake Como vs Amalfi Coast: Where to Go in Italy",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69da80e03fd7522592866d30/1793297930668/Untitled+design+%281%29.png?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "europe",
+      "Italy"
+    ],
+    "country": "Italy",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Italy",
+        "continent": "Europe",
+        "region": "Amalfi Coast",
+        "coordinates": [
+          14.6,
+          40.63
+        ]
+      },
+      {
+        "country": "Italy",
+        "continent": "Europe",
+        "region": "Lake Como",
+        "coordinates": [
+          9.26,
+          45.99
+        ]
+      }
+    ]
+  },
+  {
     "url": "https://www.duchessofneverland.com/home/destinations/europe/united-kingdom/london/hotels/best-london-hotels",
     "title": "Where to Stay in London: My Favorite Hotels for Every Trip",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a99994c21ef6607b05c5d95/1792855956146/20260326_214007.jpg?format=300w",
@@ -78,6 +130,210 @@
     ]
   },
   {
+    "url": "https://www.duchessofneverland.com/home/destinations/japan/disney/tokyo-disney-resort-guide",
+    "title": "Tokyo Disney Resort: A Complete Planning Guide",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6ac7987a8a55231d7eafd054/1795970401078/processed_IMG-20260925-WA0061.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Theme parks",
+      "Japan",
+      "Tokyo Disney",
+      "disney"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Tokyo Disney Resort",
+        "coordinates": [
+          139.88,
+          35.63
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/destinations/japan/disney/tokyo-disneyland-guide",
+    "title": "Tokyo Disneyland Guide: All you need to know",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6ac9d716d8fede6c7dbf3547/1791798310743/20260925_093241.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Theme parks",
+      "Japan",
+      "Tokyo Disney",
+      "disney"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Tokyo Disney Resort",
+        "coordinates": [
+          139.88,
+          35.63
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/destinations/japan/disney/tokyo-disneysea-guide",
+    "title": "Tokyo DisneySea Guide: All you need to know",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6aca04f95835d629b522cb7f/1791992513667/20260924_171907.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Theme parks",
+      "Japan",
+      "Tokyo Disney",
+      "disney"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Tokyo Disney Resort",
+        "coordinates": [
+          139.88,
+          35.63
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/destinations/japan/travel-guides/nara-deer-park",
+    "title": "Nara Deer Park Guide: What to Expect & Things To Know",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6acfa3d84537787a86aa383e/1794736568927/processed_20261004_113537.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Japan",
+      "Asia"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Nara",
+        "coordinates": [
+          135.84,
+          34.68
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/destinations/japan/travel-guides/nintendo-museum-guide",
+    "title": "Nintendo Museum Kyoto Review & Guide: What to Expect",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6ade231a96252a3a579d5b8f/1794736504284/processed_20261002_115806.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Japan",
+      "Asia"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Kyoto"
+      },
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Uji",
+        "coordinates": [
+          135.79,
+          34.89
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/destinations/japan/travel-guides/pokemon-cafe-review",
+    "title": "Pokémon Café Tokyo Review: Is It Worth Going?",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6ae0d9cb446ce93edc0f5223/1794488839049/processed_20260924_125210.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Japan",
+      "Asia"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Tokyo",
+        "coordinates": [
+          139.77,
+          35.68
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/destinations/japan/travel-guides/universal-studios-japan",
+    "title": "Universal Studios Japan Guide: Tips, Tickets & Best Rides",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6af584c7d9de9026e53eb343/1794657359964/20261005_103003.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Theme parks",
+      "Japan"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Osaka",
+        "coordinates": [
+          135.5,
+          34.69
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/destinations/japan/travel-guides/universal-studios-japan-express-pass",
+    "title": "Universal Studios Japan Express Pass: Is It Worth It?",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6af5ba069a0e5d4614a4ce4b/1794657269754/20261005_121217.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Japan",
+      "Asia",
+      "Theme parks"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Osaka",
+        "coordinates": [
+          135.5,
+          34.69
+        ]
+      }
+    ]
+  },
+  {
     "url": "https://www.duchessofneverland.com/home/french-riviera-travel-guide",
     "title": "South of France Travel Guide: What To Know Before You Go",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/666590f68c31fc11c5ed7c68/1784543807466/20240523_162231+%281%29.jpg?format=300w",
@@ -94,6 +350,24 @@
         "country": "France",
         "continent": "Europe",
         "region": "South of France"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/how-to-do-oktoberfest",
+    "title": "Beer and Dirndls: How to Wiesn (Oktoberfest)",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/5f392bc32c6d5078f6e0bd0f/1784709746449/Screenshot%252B2020-08-16%252Bat%252B15.03.32.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [],
+    "destinations": [
+      {
+        "country": "Germany",
+        "continent": "Europe",
+        "region": "Munich",
+        "coordinates": [
+          11.57,
+          48.14
+        ]
       }
     ]
   },
@@ -242,6 +516,21 @@
     ]
   },
   {
+    "url": "https://www.duchessofneverland.com/home/taylor-swift-eras-tour-europe-guide",
+    "title": "Ready for It? Taylor Swift's Eras Tour Europe: Tips & Prep",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6649b1724cba181199c5ef94/1773173342829/20240517_193448+%281%29.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Music",
+      "Taylor Swift"
+    ],
+    "destinations": [
+      {
+        "continent": "Europe"
+      }
+    ]
+  },
+  {
     "url": "https://www.duchessofneverland.com/home/taylor-swift-london-guide",
     "title": "A Taylor Swift Travel Guide to London — So Long, London? Not Yet",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6804e70f040c0a5ab0ebdad7/1794046319926/20250510_184048.jpg?format=300w",
@@ -253,6 +542,264 @@
       "England",
       "London",
       "City trip"
+    ],
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "United Kingdom",
+        "continent": "Europe",
+        "region": "London"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/taylor-swift-surprise-songs-europe",
+    "title": "Eras Tour Europe: Every Surprise Song Taylor Swift Performed",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6697c6cd7f97d84f9e9c6838/1773173551788/20240706_180432+%281%29.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Music",
+      "Taylor Swift"
+    ],
+    "destinations": [
+      {
+        "continent": "Europe"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/the-best-instagrammable-places-to-eat-and-drink-in-athens",
+    "title": "The Best (Instagrammable) Places to Eat and Drink In Athens",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/620397be2f8fcd0d5ca7906c/1783187923474/20220116_132413+%281%29.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Greece",
+      "Travel guide",
+      "City trip"
+    ],
+    "country": "Greece",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Greece",
+        "continent": "Europe",
+        "region": "Athens",
+        "coordinates": [
+          23.73,
+          37.98
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/theme-parks/disney/champagne-disneyland-paris",
+    "title": "Where to Find Champagne in Disneyland Paris",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a3405c33ffd98023fafaeb2/1794826254847/20260418_125433+%281%29.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "disney",
+      "disneyland",
+      "France",
+      "Theme parks"
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Paris & surroundings"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/theme-parks/disney/disneyland-hotel-vs-newport-bay-club",
+    "title": "Disneyland Paris Hotel vs. Newport Bay Club: Which To Book?",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a2eeb443ae7832911dcb698/1794917197693/Disneyland+Paris+Fine+Dining.png?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "disneyland",
+      "Theme parks",
+      "Hotel reviews",
+      "France"
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Paris & surroundings"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/theme-parks/disney/disneyland-paris-restaurant-comparison",
+    "title": "Fine Dining at Disneyland Paris: Which Restaurant Is Worth It?",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a2ecbee946121570c7e5094/1783061747326/Disneyland+Paris+Fine+Dining+%282%29.png?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "France",
+      "disneyland",
+      "disney",
+      "Travel guide"
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Paris & surroundings"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/theme-parks/disney/la-table-de-lumiere-disneyland-paris-review",
+    "title": "La Table de Lumière Review: Fine Dining at Disneyland Paris?",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69e9cd1dd857433cc0222573/1783061949247/La_Table_De_Lumiere_Disneyland_Paris.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "disneyland",
+      "Theme parks",
+      "France"
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Paris & surroundings"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/theme-parks/disney/regal-view-restaurant-disneyland-paris-review",
+    "title": "The Regal View Review: Inside Disneyland Paris’ Restaurant",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69ef6a4be85ffd7a041fb8e4/1794917086135/20260419_144512.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "disneyland",
+      "Theme parks",
+      "France"
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Paris & surroundings"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/theme-parks/disney/tokyo-disney-vacation-packages-booking-guide",
+    "title": "Tokyo Disney Vacation Package: Step-by-Step Booking Guide",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69d3e9021498394c2a23249d/1791612686339/20260418_184804.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Theme parks",
+      "disney",
+      "Japan",
+      "Tokyo Disney"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Tokyo Disney Resort",
+        "coordinates": [
+          139.88,
+          35.63
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/theme-parks/disney/tokyo-disney-vacation-packages-what-to-know-before-you-book",
+    "title": "Tokyo Disney Vacation Package: What to Know Before You Book",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69d3bf6594c54c6078a43abc/1791623520755/20260924_170227.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Theme parks",
+      "disney",
+      "Japan",
+      "Tokyo Disney"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia",
+        "region": "Tokyo Disney Resort",
+        "coordinates": [
+          139.88,
+          35.63
+        ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/theme-parks/disney/world-of-frozen",
+    "title": "World of Frozen at Disneyland Paris: Everything You Need to Know",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69f0d6061a2c5e7f4ca090dd/1783061813938/20260419_141325.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "disneyland",
+      "Travel guide",
+      "Theme parks",
+      "disney",
+      "France"
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Paris & surroundings"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/bridgerton-afternoon-tea-lanesborough",
+    "title": "Bridgerton Afternoon Tea Review: The Lanesborough London",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69a9cb9457d51b7f45255a8b/1794915122305/processed_IMG_9688.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "City trip",
+      "London",
+      "England",
+      "Travel guide"
+    ],
+    "country": "United Kingdom",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "United Kingdom",
+        "continent": "Europe",
+        "region": "London"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/travel-guides/city-trip/london/peter-pan-afternoon-tea-shard",
+    "title": "Peter Pan Afternoon Tea at The Shard Review: Is It Worth It?",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/69adb30c76bfec58ebcd7ed4/1794915291059/20250511_132258+%281%29.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "City trip",
+      "London",
+      "England",
+      "Travel guide"
     ],
     "country": "United Kingdom",
     "continent": "Europe",
@@ -323,6 +870,26 @@
         "country": "Poland",
         "continent": "Europe",
         "region": "Kraków"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/travel-guides/poland/thermal-baths-zakopane",
+    "title": "Best Thermal Baths In Zakopane: Chochołów, Bania or Bukovina?",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a3d1b5f0fd1342c67174dc8/1794917327999/Disneyland+Paris+Fine+Dining+%283%29.png?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Poland",
+      "europe"
+    ],
+    "country": "Poland",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Zakopane"
       }
     ]
   },
@@ -490,6 +1057,25 @@
     ]
   },
   {
+    "url": "https://www.duchessofneverland.com/home/travel/travel-guides/chocholow-thermal-baths-guide",
+    "title": "Chochołów Thermal Baths Zakopane: Tips & What to Know",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6952421c7430491b519f5e42/1794915878481/20230820_180036+%281%29.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Poland"
+    ],
+    "country": "Poland",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Zakopane"
+      }
+    ]
+  },
+  {
     "url": "https://www.duchessofneverland.com/home/travel/travel-guides/puglia-travel-guide",
     "title": "Puglia Travel Guide: What to See, Do & Eat",
     "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/68c6d3739f3c6b1dccaa0f8c/1783177717741/Pastel+Elegant+Aesthetic+Valentine%27s+Day+Moodboard+Pinterest+Pin.png?format=300w",
@@ -564,6 +1150,26 @@
     "destinations": [
       {
         "scope": "world"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/veuve-clicquot-tour-reims",
+    "title": "Veuve Clicquot Champagne Tasting in Reims: Review & Tips",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/661437223fd90d4e1512e84d/1784294695942/20240315_125111.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Weekend getaway",
+      "France",
+      "City trip"
+    ],
+    "country": "France",
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Reims"
       }
     ]
   },
