@@ -267,6 +267,7 @@ EDITORIAL_PLACES = {
  'Colmar':('France','Colmar'), 'Strasbourg':('France','Strasbourg'),
  'French Riviera':('France','South of France'), 'South of France':('France','South of France'),
  'Phantasialand':('Germany','Brühl'), 'Santorini':('Greece','Santorini'), 'Puglia':('Italy','Puglia'),
+ 'Nara':('Japan','Nara'), 'Nintendo Museum':('Japan','Uji'), 'Universal Studios Japan':('Japan','Osaka'), 'Pokemon Cafe':('Japan','Tokyo'), 'Chocholow':('Poland','Zakopane'), 'Athens':('Greece','Athens'), 'Lake Como':('Italy','Lake Como'), 'Amalfi Coast':('Italy','Amalfi Coast'), 'Oktoberfest':('Germany','Munich'),
  'Tokyo':('Japan','Tokyo'), 'Kyoto':('Japan','Kyoto'), 'Osaka':('Japan','Osaka'),
  'Dubai':('United Arab Emirates','Dubai'), 'Abu Dhabi':('United Arab Emirates','Abu Dhabi'),
 }
@@ -283,9 +284,16 @@ def editorial_destinations(item):
     for phrase,(country,region) in EDITORIAL_PLACES.items():
         if contains_phrase(source,phrase) or any(normalize(t)==normalize(phrase) for t in tags):
             if not countries or country in countries: local.setdefault(country,set()).add(region)
+    if any(contains_phrase(source,x) for x in ('Tokyo Disney','Tokyo Disneyland','Tokyo DisneySea')):
+        countries.add('Japan'); local['Japan']={'Tokyo Disney Resort'}
+    if contains_phrase(source,'World of Frozen') and not countries:
+        countries.add('France'); local['France']={'Paris & surroundings'}
+    if contains_phrase(source,'Pokemon Cafe'):
+        countries.add('Japan'); local['Japan']={'Osaka' if contains_phrase(source,'Osaka') else 'Tokyo'}
     countries.update(local)
     if countries:
-        return [dict(country=c,continent=COUNTRY_CONTINENT.get(c),**({'region':r} if r else {})) for c in sorted(countries) for r in sorted(local.get(c,{''}))]
+        coords={'Tokyo Disney Resort':[139.88,35.63],'Tokyo':[139.77,35.68],'Osaka':[135.50,34.69],'Uji':[135.79,34.89],'Nara':[135.84,34.68],'Athens':[23.73,37.98],'Lake Como':[9.26,45.99],'Amalfi Coast':[14.60,40.63],'Munich':[11.57,48.14]}
+        return [dict(country=c,continent=COUNTRY_CONTINENT.get(c),**({'region':r} if r else {}),**({'coordinates':coords[r]} if r in coords else {})) for c in sorted(countries) for r in sorted(local.get(c,{''}))]
     continents={c for c in CONTINENTS.values() if contains_phrase(source,c)}
     if item.get('continent'): continents.add(item['continent'])
     if continents: return [{'continent':c} for c in sorted(continents)]
@@ -296,9 +304,15 @@ def editorial_category(k,title,tags):
     original=classify(k,title,tags)
     if original in ('hotel','hotel_roundup','destination_guide'): return original
     if not k.startswith('/home/') or re.search(r'/(category|tag)(/|$)',k): return original
-    item={'url':BASE+k,'title':title,'metadata':[],'category':'destination_guide'}
+    item={'url':BASE+k,'title':title,'metadata':[t.strip() for t in tags.split(';') if t.strip()],'category':'destination_guide'}
     destinations=editorial_destinations(item)
     if re.search(r'\b(vs|versus)\b',normalize(title+' '+k)) and len(destinations)>=2: return 'destination_guide'
+    parts=k.strip('/').split('/')
+    if any(x in parts for x in ('lifestyle','travel-essentials')): return original
+    if original=='hotel_candidate': return original
+    if any(x in parts for x in ('travel-guides','theme-parks','disney')): return 'destination_guide'
+    if 'destinations' in parts and 'hotel-reviews' not in parts: return 'destination_guide'
+    if destinations and re.search(r'\b(tour|afternoon tea|restaurant|thermal baths|cafe|things to know|places to eat|oktoberfest|city break|bucket list)\b',normalize(title+' '+k)): return 'destination_guide'
     return original
 
 def main():
@@ -351,6 +365,8 @@ def main():
     result=[h for k,h in by.items() if not (k in overrides and overrides[k] is None)]
     print('V10D final map hotels:',len(result),'Remaining pending hotels:',sum(i['category']=='hotel' for i in pending))
     print('Editorial articles with destinations:',sum(bool(i.get('destinations')) for i in pending),'of',sum(i['category'] in ('hotel_roundup','destination_guide') for i in pending))
+    for item in pending:
+        if item.get('category') in ('hotel_roundup','destination_guide') and not item.get('destinations'): print('UNASSIGNED EDITORIAL:',item['url'])
     print('Map tag inventory:', dict(Counter(t.casefold() for item in result+pending if item.get('category') in ('hotel','hotel_roundup','destination_guide') for t in item.get('metadata',[]))))
     for item in pending: item.pop('location_excerpt',None)
     for name,data in [('locations.json',result),('pending.json',pending)]: (ROOT/name).write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n')
