@@ -15,6 +15,7 @@ const valid=c=>Array.isArray(c)&&c.length===2&&c.every(Number.isFinite);
 const norm=s=>String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 
 const entries=[];
+
 for(const h of hotels){
   if(valid(h.coordinates)&&h.country&&h.continent)
     entries.push({
@@ -40,13 +41,46 @@ function mean(es){
   ]:null
 }
 
+// Approximate attraction centers (longitude, latitude).
+const editorialPlaces=[
+  [/disneyland paris|disneyland-paris/, 'Disneyland Paris',[2.776,48.872]],
+  [/zakrzowek/, 'Zakrzówek',[19.914,50.035]],
+  [/krakow.*christmas market|krakow-christmas-market/, 'Kraków Christmas Market',[19.937,50.0617]],
+  [/efteling/, 'Efteling',[5.287,51.65]],
+  [/phantasialand/, 'Phantasialand',[6.88,50.80]]
+];
+
+function editorialPlace(a,d,path){
+  if(path.length<3)return {name:null,coordinates:null};
+
+  const match=editorialPlaces.find(([re])=>
+    re.test(norm(a.title+' '+a.url))
+  );
+
+  if(match)return {
+    name:match[1],
+    coordinates:d.coordinates||match[2]
+  };
+
+  const name=d.region==='Paris & surroundings'?'Paris':d.region;
+
+  return {
+    name,
+    coordinates:d.coordinates||centers[d.region]||null
+  };
+}
+
 for(const a of pending){
   if(!['destination_guide','hotel_roundup'].includes(a.category))continue;
+
   for(const d of a.destinations||[]){
     const path=d.scope==='world'?[]:[travel(d),d.country,d.region].filter(Boolean);
     const related=hotelEntries.filter(e=>path.every((v,i)=>e.path[i]===v));
-    const coordinates=d.coordinates||centers[d.region||d.country||travel(d)]||mean(related);
+    const place=editorialPlace(a,d,path);
+    const coordinates=place.coordinates;
+
     entries.push({
+      editorialName:place.name,
       id:a.url,
       kind:a.category==='hotel_roundup'?'roundup':'guide',
       title:a.title,
@@ -127,18 +161,20 @@ function groups(p=path){
     if(e.path.length<=p.length){
       if(e.kind==='hotel'){
         const k=e.id;
+
         by.set(k,{
           name:e.title,
           items:[e],
           leaf:true,
           coordinates:e.coordinates
         })
-      }else if(p.length&&valid(e.coordinates)){
-        const k='editorial:'+e.coordinates.join(',');
+      }else if(p.length===3&&valid(e.coordinates)){
+        const k='editorial:'+e.editorialName;
 
         if(!by.has(k))
           by.set(k,{
-            name:p[p.length-1]+' articles',
+            name:e.editorialName+(e.editorialName===p[p.length-1]||e.editorialName==='Paris'?' guides':''),
+            place:e.editorialName,
             items:[],
             editorial:true,
             coordinates:e.coordinates
@@ -146,6 +182,7 @@ function groups(p=path){
 
         by.get(k).items.push(e)
       }
+
       continue
     }
 
@@ -178,7 +215,10 @@ function photo(e){
   const im=node('img');
   im.alt='';
   im.loading='lazy';
-  if(e?.image)im.src=e.image.replace(/format=\d+w/,'format=300w');
+
+  if(e?.image)
+    im.src=e.image.replace(/format=\d+w/,'format=300w');
+
   return im
 }
 
@@ -194,7 +234,12 @@ function show(e){
   if(popup)popup.remove();
 
   const c=node('div','dn-popup');
-  c.append(photo(e),node('h2','',e.title),node('p','',e.location));
+
+  c.append(
+    photo(e),
+    node('h2','',e.title),
+    node('p','',e.location)
+  );
 
   const a=link(e);
   a.textContent='Read my review ↗';
@@ -229,6 +274,7 @@ function fly(p){
   }
 
   const bounds=new maplibregl.LngLatBounds();
+
   cs.forEach(c=>bounds.extend(c));
 
   map.fitBounds(bounds,{
@@ -238,22 +284,51 @@ function fly(p){
   })
 }
 
+// Editorial popup with article photography.
 function openEditorial(g){
   popup?.remove();
 
-  const c=node('div','dn-popup dn-cluster-list');
-  c.append(node('h2','',g.name));
+  const c=node('div','dn-popup');
+  c.append(node('h2','','Explore '+g.place));
 
-  for(const e of unique(g.items)){
+  const items=unique(g.items);
+  const list=node('div');
+
+  list.style.cssText='max-height:300px;overflow-y:auto';
+
+  for(const e of items){
     const a=link(e);
-    a.textContent=e.title+' ↗';
-    a.style.display='block';
-    a.style.padding='9px 0';
-    c.append(a)
+
+    a.style.cssText='display:flex;align-items:center;gap:10px;padding:10px 0;border-top:1px solid #e6e1d7;text-decoration:none;color:#252525';
+
+    if(e.image){
+      const im=photo(e);
+
+      im.style.cssText='width:68px;height:68px;object-fit:cover;flex-shrink:0;border-radius:3px';
+
+      a.append(im)
+    }
+
+    const text=node('div');
+    text.style.cssText='flex:1;min-width:0';
+
+    const type=node('small','',e.kind==='guide'?'Travel guide':'Hotel roundup');
+
+    type.style.cssText='display:block;color:#666;font:11px Arial;margin-bottom:4px';
+
+    const title=node('strong','',e.title+' ↗');
+
+    title.style.cssText='font:normal 14px Georgia;line-height:1.35';
+
+    text.append(type,title);
+    a.append(text);
+    list.append(a)
   }
 
+  c.append(list);
+
   popup=new maplibregl.Popup({
-    maxWidth:'280px'
+    maxWidth:'320px'
   }).setLngLat(g.coordinates).setDOMContent(c).addTo(map)
 }
 
@@ -276,6 +351,7 @@ function select(g){
   }else fly(g.path)
 }
 
+// Group nearby hotels into Polaroid stacks.
 function clusterGroups(gs){
   if(path.length!==3)return gs;
 
@@ -292,7 +368,9 @@ function clusterGroups(gs){
 
       if(members.some(m=>{
         const q=map.project(m.coordinates);
-        return Math.abs(p.x-q.x)<threshold&&Math.abs(p.y-q.y)<threshold
+
+        return Math.abs(p.x-q.x)<threshold&&
+          Math.abs(p.y-q.y)<threshold
       })){
         members.push(remaining.splice(i,1)[0]);
         i=0
@@ -331,14 +409,17 @@ function openCluster(g){
   if(z<16&&spread>1){
     map.stop();
     programmatic=true;
+
     map.flyTo({
       center:g.coordinates,
       zoom:Math.min(17,z+2)
     });
+
     return
   }
 
   const c=node('div','dn-popup dn-cluster-list');
+
   c.append(node('h2','',g.name));
 
   for(const e of g.items){
@@ -377,11 +458,13 @@ function draw(){
     b.type='button';
     b.onclick=()=>fly(path.slice(0,i));
 
-    if(i===path.length)b.setAttribute('aria-current','page');
+    if(i===path.length)
+      b.setAttribute('aria-current','page');
 
     crumb.append(b);
 
-    if(i<path.length)crumb.append(node('span','','›'))
+    if(i<path.length)
+      crumb.append(node('span','','›'))
   });
 
   const gs=groups();
@@ -391,6 +474,7 @@ function draw(){
 
     const rep=g.items.find(e=>e.kind==='hotel')||g.items[0];
     const b=node('button');
+
     b.type='button';
 
     b.append(
@@ -415,6 +499,7 @@ function draw(){
     const polaroid=hs.length>0&&path.length!==1;
 
     const el=node('button','dn-marker');
+
     el.type='button';
     el.setAttribute('aria-label',g.name+', '+label(g.items));
 
@@ -477,7 +562,7 @@ function draw(){
       w,
       top:pt.y-lift-h,
       bottom:pt.y-lift
-    })
+    });
   }
 
   const editorial=unique(
@@ -555,6 +640,7 @@ map.on('moveend',()=>{
   draw()
 });
 
+// Content filters.
 $('dn-filters').addEventListener('click',e=>{
   const b=e.target.closest('button[data-filter]');
 
@@ -570,6 +656,7 @@ $('dn-filters').addEventListener('click',e=>{
   draw()
 });
 
+// Search autocomplete.
 const input=$('dn-search'),
   results=$('dn-suggestions');
 
@@ -622,6 +709,7 @@ function search(){
 
     for(const item of items.slice(0,8)){
       const b=node('button','dn-result');
+
       b.type='button';
 
       b.append(
@@ -726,6 +814,7 @@ document.addEventListener('click',e=>{
   if(!e.target.closest('#dn-search-wrap'))closeSearch()
 });
 
+// Trip-type filters.
 const toggle=$('dn-tag-toggle'),
   panel=$('dn-tag-panel'),
   options=$('dn-tag-options');
