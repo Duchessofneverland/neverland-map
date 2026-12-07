@@ -1,5 +1,5 @@
 
-/* V11 — Map interaction and Squarespace integration */
+/* V11.2 — Map interaction and Squarespace integration */
 
 (function () {
   'use strict';
@@ -100,12 +100,13 @@
     constructor(options) {
 
       const worldView = mobile()
-        ? { center: [58, 28], zoom: 0.8 }
-        : { center: [25, 30], zoom: 1.2 };
+        ? { center: [5, 25], zoom: 0 }
+        : { center: [25, 38], zoom: 0.8 };
 
       super({
         ...options,
         ...worldView,
+        minZoom: 0,
         cooperativeGestures: touchDevice(),
         scrollZoom: touchDevice(),
         attributionControl: {
@@ -117,7 +118,6 @@
       const container = map.getContainer();
 
       let activated = false;
-      let worldBounds = null;
 
       const hint = document.createElement('div');
 
@@ -172,80 +172,83 @@
         }
       });
 
-      /* Fit the mobile world view to existing destinations */
-
-      async function prepareWorldBounds() {
-        try {
-          const response = await fetch(
-            './locations.json',
-            { cache: 'no-cache' }
-          );
-
-          if (!response.ok) return;
-
-          const hotels = await response.json();
-
-          const coordinates = hotels
-            .map(hotel => hotel.coordinates)
-            .filter(point =>
-              Array.isArray(point) &&
-              point.length === 2 &&
-              point.every(Number.isFinite)
-            );
-
-          if (!coordinates.length) return;
-
-          worldBounds = new maplibregl.LngLatBounds();
-
-          coordinates.forEach(point => {
-            worldBounds.extend(point);
-          });
-
-        } catch (error) {
-          console.warn(
-            'Using default world framing:',
-            error
-          );
-        }
-      }
+      /* Responsive world view */
 
       function getWorldCamera() {
+
         if (!mobile()) {
           return {
-            center: [25, 30],
-            zoom: 1.2
+            center: [25, 38],
+            zoom: 0.8
           };
         }
 
-        if (worldBounds) {
-          const camera = map.cameraForBounds(
-            worldBounds,
-            {
-              padding: {
-                top: 85,
-                bottom: 40,
-                left: 40,
-                right: 45
-              },
-              maxZoom: 1.8
-            }
-          );
+        const bounds = new maplibregl.LngLatBounds(
+          [-165, -55],
+          [155, 78]
+        );
 
-          if (camera) {
-            return {
-              center: camera.center,
-              zoom: camera.zoom
-            };
+        const camera = map.cameraForBounds(
+          bounds,
+          {
+            padding: {
+              top: 24,
+              bottom: 12,
+              left: 8,
+              right: 8
+            },
+            maxZoom: 1
           }
+        );
+
+        if (camera) {
+          return {
+            center: camera.center,
+            zoom: camera.zoom
+          };
         }
 
         return {
-          center: [58, 28],
-          zoom: 0.8
+          center: [0, 25],
+          zoom: 0
         };
       }
 
-      /* Keep the existing globe and World buttons working */
+      /* Keep attribution accessible but collapsed */
+
+      function collapseAttribution() {
+
+        const attribution = container.querySelector(
+          '.maplibregl-ctrl-attrib'
+        );
+
+        if (!attribution) return;
+
+        attribution.classList.add(
+          'maplibregl-compact'
+        );
+
+        if (attribution.tagName === 'DETAILS') {
+          attribution.open = false;
+        }
+
+        attribution.classList.remove(
+          'maplibregl-compact-show'
+        );
+
+        const button = attribution.querySelector(
+          '.maplibregl-ctrl-attrib-button'
+        );
+
+        if (button && button.tagName !== 'SUMMARY') {
+          button.setAttribute(
+            'aria-expanded',
+            'false'
+          );
+        }
+      }
+
+      /* Keep the globe and World buttons working */
 
       const originalFlyTo = map.flyTo.bind(map);
 
@@ -267,8 +270,6 @@
         return originalFlyTo(camera, eventData);
       };
 
-      const boundsReady = prepareWorldBounds();
-
       let userInteracted = false;
 
       container.addEventListener('pointerdown', () => {
@@ -281,12 +282,19 @@
         }
       });
 
-      map.once('load', async () => {
-        await boundsReady;
+      map.once('load', () => {
 
         if (!userInteracted) {
           map.resize();
           map.jumpTo(getWorldCamera());
+        }
+
+        collapseAttribution();
+      });
+
+      map.once('idle', () => {
+        if (!userInteracted) {
+          collapseAttribution();
         }
       });
 
