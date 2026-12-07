@@ -8,6 +8,11 @@
       "Hotel reviews",
       "hotel inspiration",
       "travel inspiration"
+    ],
+    "destinations": [
+      {
+        "continent": "Europe"
+      }
     ]
   },
   {
@@ -21,7 +26,14 @@
       "City trip"
     ],
     "country": "Netherlands",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Netherlands",
+        "continent": "Europe",
+        "region": "Amsterdam"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/auschwitz-travel-guide",
@@ -33,7 +45,14 @@
       "Travel guide"
     ],
     "country": "Poland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Auschwitz"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/destinations/europe/united-kingdom/london/hotels/best-london-hotels",
@@ -49,7 +68,14 @@
       "europe"
     ],
     "country": "United Kingdom",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "United Kingdom",
+        "continent": "Europe",
+        "region": "London"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/french-riviera-travel-guide",
@@ -62,7 +88,14 @@
       "City trip"
     ],
     "country": "France",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "South of France"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/kasteel-de-haar-travel-guide",
@@ -74,7 +107,14 @@
       "Travel guide"
     ],
     "country": "Netherlands",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Netherlands",
+        "continent": "Europe",
+        "region": "Kasteel de Haar"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/keukenhof-travel-guide",
@@ -86,7 +126,14 @@
       "Travel guide"
     ],
     "country": "Netherlands",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Netherlands",
+        "continent": "Europe",
+        "region": "Keukenhof"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/kings-day-travel-guide",
@@ -98,7 +145,14 @@
       "Travel guide"
     ],
     "country": "Netherlands",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Netherlands",
+        "continent": "Europe",
+        "region": "Amsterdam"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/krakow-long-weekend-travel-guide",
@@ -111,7 +165,36 @@
       "City trip"
     ],
     "country": "Poland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Kraków"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/maldives-vs-seychelles",
+    "title": "Maldives vs. Seychelles: Choosing Your Tropical Escape",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/t/6148b9225c041a37fcdf2233/1632155955240/IMG_20210918_123256_807.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Maldives",
+      "Seychelles",
+      "Travel guide",
+      "Honeymoon destinations"
+    ],
+    "destinations": [
+      {
+        "country": "Maldives",
+        "continent": "Asia"
+      },
+      {
+        "country": "Seychelles",
+        "continent": "Africa"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/mauritius-luxury-hotels",
@@ -127,7 +210,36 @@
       "Africa"
     ],
     "country": "Mauritius",
-    "continent": "Africa"
+    "continent": "Africa",
+    "destinations": [
+      {
+        "country": "Mauritius",
+        "continent": "Africa"
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/mauritius-seychelles",
+    "title": "Mauritius vs. Seychelles: Which Is Better?",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67c2d1d75613777e62820fd7/1794929153572/processed_20231003_142144.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Mauritius",
+      "Seychelles",
+      "Resorts",
+      "Travel guide",
+      "Honeymoon destinations"
+    ],
+    "destinations": [
+      {
+        "country": "Mauritius",
+        "continent": "Africa"
+      },
+      {
+        "country": "Seychelles",
+        "continent": "Africa"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/taylor-swift-london-guide",
@@ -143,7 +255,14 @@
       "City trip"
     ],
     "country": "United Kingdom",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "United Kingdom",
+        "continent": "Europe",
+        "region": "London"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/france/reims-travel-guide",
@@ -156,7 +275,14 @@
       "Travel guide"
     ],
     "country": "France",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Reims"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/krakow-christmas-market",
@@ -170,7 +296,14 @@
       "europe"
     ],
     "country": "Poland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Kraków"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/krakow-travel-guide",
@@ -184,7 +317,14 @@
       "Travel guide"
     ],
     "country": "Poland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Kraków"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/where-to-stay-in-zakopane",
@@ -197,7 +337,14 @@
       "europe"
     ],
     "country": "Poland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Zakopane"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/zakopane-travel-guide",
@@ -211,7 +358,14 @@
       "europe"
     ],
     "country": "Poland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Zakopane"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/christmas-markets-colmar-strasbourg",
@@ -223,7 +377,19 @@
       "Winter"
     ],
     "country": "France",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Colmar"
+      },
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Strasbourg"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/disneyland-travel-guide",
@@ -237,7 +403,14 @@
       "France"
     ],
     "country": "France",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Paris & surroundings"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/efteling-travel-guide",
@@ -250,7 +423,14 @@
       "Travel guide"
     ],
     "country": "Netherlands",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Netherlands",
+        "continent": "Europe",
+        "region": "Kaatsheuvel"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/mauritius-travel-guide",
@@ -263,7 +443,13 @@
       "Honeymoon destinations"
     ],
     "country": "Mauritius",
-    "continent": "Africa"
+    "continent": "Africa",
+    "destinations": [
+      {
+        "country": "Mauritius",
+        "continent": "Africa"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/phantasialand-travel-guide",
@@ -275,7 +461,14 @@
       "Theme parks"
     ],
     "country": "Germany",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Germany",
+        "continent": "Europe",
+        "region": "Brühl"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/santorini-travel-guide",
@@ -287,7 +480,14 @@
       "Travel guide"
     ],
     "country": "Greece",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Greece",
+        "continent": "Europe",
+        "region": "Santorini"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/travel-guides/puglia-travel-guide",
@@ -300,7 +500,14 @@
       "puglia"
     ],
     "country": "Italy",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Italy",
+        "continent": "Europe",
+        "region": "Puglia"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/travel/zakopane-winter-travel-guide",
@@ -314,7 +521,14 @@
       "City trip"
     ],
     "country": "Poland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Zakopane"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/unique-hotels-in-paris",
@@ -328,7 +542,14 @@
     ],
     "country": "France",
     "continent": "Europe",
-    "region": "Paris & surroundings"
+    "region": "Paris & surroundings",
+    "destinations": [
+      {
+        "country": "France",
+        "continent": "Europe",
+        "region": "Paris & surroundings"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/unique-hotels-recommendations",
@@ -339,6 +560,11 @@
       "Hotel reviews",
       "travel inspiration",
       "hotel inspiration"
+    ],
+    "destinations": [
+      {
+        "scope": "world"
+      }
     ]
   },
   {
@@ -352,7 +578,14 @@
       "Summer"
     ],
     "country": "Poland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Zakopane"
+      }
+    ]
   },
   {
     "url": "https://www.duchessofneverland.com/home/zakrzowek-krakow-travel-guide",
@@ -364,6 +597,13 @@
       "Poland"
     ],
     "country": "Poland",
-    "continent": "Europe"
+    "continent": "Europe",
+    "destinations": [
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Kraków"
+      }
+    ]
   }
 ]
