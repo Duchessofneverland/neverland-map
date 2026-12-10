@@ -919,5 +919,26 @@
       "Asia",
       "Japan Hotels"
     ]
+  },
+  {
+    "name": "Conrad Osaka Hotel",
+    "coordinates": [
+      135.4954682,
+      34.6935934
+    ],
+    "continent": "Asia",
+    "country": "Japan",
+    "region": "Osaka",
+    "location": "Osaka, Japan",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6b152e8fb2270454916f2dfd/1796810173481/20261005_201939.jpg?format=300w",
+    "review": "https://www.duchessofneverland.com/home/destinations/japan/hotel-reviews/conrad-osaka",
+    "category": "hotel",
+    "linkLabel": "Read my review",
+    "metadata": [
+      "Hotel reviews",
+      "Japan",
+      "Asia",
+      "Japan Hotels"
+    ]
   }
 ]
