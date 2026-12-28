@@ -1,10 +1,19 @@
 name: Sync Squarespace map
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '23 */6 * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - 'navigation/**'
+      - '.github/workflows/sync.yml'
+
 permissions:
   contents: write
+
 jobs:
   sync:
     runs-on: ubuntu-latest
@@ -24,6 +33,7 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
+
   deploy:
     needs: sync
     permissions:
