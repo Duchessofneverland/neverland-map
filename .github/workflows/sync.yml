@@ -9,6 +9,7 @@ on:
       - main
     paths:
       - 'navigation/**'
+      - 'sync_excerpts.py'
       - '.github/workflows/sync.yml'
 
 permissions:
@@ -17,19 +18,36 @@ permissions:
 jobs:
   sync:
     runs-on: ubuntu-latest
+
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python sync.py
+
+      - name: Sync hotel map
+        run: python sync.py
         env:
           GEOAPIFY_API_KEY: ${{ secrets.GEOAPIFY_API_KEY }}
-      - run: |
+
+      - name: Sync article excerpts
+        run: python sync_excerpts.py
+        continue-on-error: true
+
+      - name: Save updated content
+        run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+
           git add locations.json pending.json
-          git diff --cached --quiet || (git commit -m 'Sync map content' && git push)
+
+          if [ -f navigation/excerpts.json ]; then
+            git add navigation/excerpts.json
+          fi
+
+          git diff --cached --quiet || (git commit -m 'Sync map and article content' && git push)
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
@@ -39,8 +57,11 @@ jobs:
     permissions:
       pages: write
       id-token: write
+
     runs-on: ubuntu-latest
+
     environment:
       name: github-pages
+
     steps:
       - uses: actions/deploy-pages@v4
