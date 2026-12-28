@@ -1,0 +1,147 @@
+
+/* Duchess of Neverland – Website Navigation */
+
+/* Desktop dropdown */
+
+.header-nav-folder-content.don-nav-folder {
+  width: min(
+    calc(var(--don-cols, 3) * 200px + 20px),
+    calc(100vw - 32px)
+  ) !important;
+  box-sizing: border-box;
+  background: #fff;
+  color: #111;
+  padding: 18px !important;
+  text-align: left !important;
+  left: var(--don-left, 0px) !important;
+  right: auto !important;
+  max-height: 65vh;
+  overflow: auto;
+}
+
+.don-nav-folder > .header-nav-folder-item {
+  display: none !important;
+}
+
+.don-nav-folder .don-nav-grid {
+  display: grid !important;
+  grid-template-columns: repeat(
+    var(--don-cols, 3), minmax(0, 1fr)
+  ) !important;
+  align-items: start !important;
+  width: 100% !important;
+  gap: 12px;
+}
+
+.don-nav-folder .don-nav-column {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  min-width: 0 !important;
+  padding-right: 8px;
+  border-right: 1px solid #e8e8e8;
+}
+
+.don-nav-folder .don-nav-column:last-child {
+  border-right: none;
+  padding-right: 0;
+}
+
+.don-nav-folder .don-nav-item {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  flex: 0 0 auto !important;
+  margin: 0 !important;
+  white-space: normal !important;
+  box-sizing: border-box !important;
+  padding: 10px 12px !important;
+  border: none;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: left !important;
+  text-decoration: none !important;
+  cursor: pointer;
+}
+
+.don-nav-folder button.don-nav-item {
+  display: flex !important;
+  justify-content: space-between !important;
+  align-items: center !important;
+  gap: 10px;
+}
+
+.don-nav-folder button.don-nav-item::after {
+  content: "›";
+  flex-shrink: 0;
+}
+
+.don-nav-folder .don-nav-item:hover,
+.don-nav-folder .don-nav-item[aria-expanded="true"] {
+  background: #f2f0ed;
+}
+
+.don-nav-item:focus-visible {
+  outline: 2px solid #b89a78;
+  outline-offset: -2px;
+}
+
+/* Mobile dropdown */
+
+.don-nav-mobile > .header-menu-nav-item:not(.header-menu-controls) {
+  display: none !important;
+}
+
+.don-mobile-tree {
+  width: 100%;
+  text-align: left;
+}
+
+.don-mobile-tree details {
+  margin: 0;
+}
+
+.don-mobile-tree summary,
+.don-mobile-tree a {
+  display: flex !important;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0 !important;
+  color: inherit;
+  text-decoration: none !important;
+  font: inherit;
+  font-size: clamp(16px, 4.4vw, 22px);
+  line-height: 1.5;
+  cursor: pointer;
+}
+
+.don-mobile-tree summary {
+  list-style: none;
+}
+
+.don-mobile-tree summary::-webkit-details-marker {
+  display: none;
+}
+
+.don-mobile-tree summary::after {
+  content: "+";
+  font-size: 20px;
+}
+
+.don-mobile-tree details[open] > summary::after {
+  content: "−";
+}
+
+.don-mobile-tree .don-mobile-children {
+  padding-left: 18px;
+  border-left: 1px solid #ddd;
+  margin-left: 4px;
+}
+
+.don-mobile-tree a:focus-visible,
+.don-mobile-tree summary:focus-visible {
+  outline: 2px solid #b89a78;
+}
