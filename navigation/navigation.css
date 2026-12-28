@@ -1,4 +1,3 @@
-
 /* Duchess of Neverland – Website Navigation */
 
 /* Desktop dropdown */
@@ -89,6 +88,34 @@
   outline-offset: -2px;
 }
 
+/* Adaptive desktop dropdown width */
+
+.don-nav-folder:has(
+  .don-nav-grid > .don-nav-column:nth-child(3):empty
+) {
+  --don-cols: 2 !important;
+}
+
+.don-nav-folder .don-nav-grid:has(
+  > .don-nav-column:nth-child(3):empty
+) {
+  --don-cols: 2 !important;
+  grid-template-columns: repeat(
+    2, minmax(0, 1fr)
+  ) !important;
+}
+
+.don-nav-folder .don-nav-grid > .don-nav-column:empty {
+  display: none !important;
+}
+
+.don-nav-folder .don-nav-grid:has(
+  > .don-nav-column:nth-child(3):empty
+) > .don-nav-column:nth-child(2) {
+  border-right: none;
+  padding-right: 0;
+}
+
 /* Mobile dropdown */
 
 .don-nav-mobile > .header-menu-nav-item:not(.header-menu-controls) {
@@ -96,8 +123,11 @@
 }
 
 .don-mobile-tree {
-  width: 100%;
+  width: 100% !important;
+  box-sizing: border-box !important;
   text-align: left;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
 }
 
 .don-mobile-tree details {
@@ -120,6 +150,7 @@
 
 .don-mobile-tree summary {
   list-style: none;
+  gap: 16px;
 }
 
 .don-mobile-tree summary::-webkit-details-marker {
@@ -128,7 +159,12 @@
 
 .don-mobile-tree summary::after {
   content: "+";
-  font-size: 20px;
+  font-size: 28px !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+  flex-shrink: 0;
+  min-width: 24px;
+  text-align: center;
 }
 
 .don-mobile-tree details[open] > summary::after {
@@ -144,4 +180,15 @@
 .don-mobile-tree a:focus-visible,
 .don-mobile-tree summary:focus-visible {
   outline: 2px solid #b89a78;
+}
+
+/* Mobile Back button */
+
+.don-nav-mobile .header-menu-controls-control[data-action="back"] {
+  font-size: 20px !important;
+  font-weight: 400 !important;
+}
+
+.don-nav-mobile .header-menu-controls-control[data-action="back"] > span:not(.header-dropdown-icon) {
+  font-size: inherit !important;
 }
