@@ -1,4 +1,3 @@
-
 {
   "menus": {
     "/destinations-1": [
@@ -11,7 +10,20 @@
           },
           {
             "name": "France",
-            "url": "/destinations/europe/france"
+            "children": [
+              {
+                "name": "Explore France",
+                "url": "/destinations/europe/france"
+              },
+              {
+                "name": "Paris",
+                "url": "/destinations/europe/france/paris"
+              },
+              {
+                "name": "Disneyland Paris",
+                "url": "/theme-parks/disney/disneyland-paris"
+              }
+            ]
           },
           {
             "name": "Italy",
@@ -31,6 +43,10 @@
               {
                 "name": "London",
                 "url": "/destinations/europe/united-kingdom/london"
+              },
+              {
+                "name": "Scotland",
+                "url": "/destinations/europe/united-kingdom/scotland"
               }
             ]
           }
