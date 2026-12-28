@@ -9,6 +9,10 @@
             "url": "/destinations/europe"
           },
           {
+            "name": "Belgium",
+            "url": "/destinations/europe/belgium"
+          },
+          {
             "name": "France",
             "children": [
               {
@@ -26,8 +30,20 @@
             ]
           },
           {
+            "name": "Germany",
+            "url": "/destinations/europe/germany"
+          },
+          {
             "name": "Italy",
             "url": "/destinations/europe/italy"
+          },
+          {
+            "name": "Netherlands",
+            "url": "/destinations/europe/netherlands"
+          },
+          {
+            "name": "Poland",
+            "url": "/destinations/europe/poland"
           },
           {
             "name": "Switzerland",
