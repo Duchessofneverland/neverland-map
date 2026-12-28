@@ -300,7 +300,7 @@
 
     input.type = "search";
     input.name = "q";
-    input.placeholder = "Search the website...";
+    input.placeholder = "Search...";
     input.setAttribute("aria-label", "Search the website");
     input.autocomplete = "off";
     input.required = true;
