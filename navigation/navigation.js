@@ -459,3 +459,112 @@
   });
 
 })();
+
+
+/* Duchess of Neverland – Search result excerpts */
+
+(function () {
+  "use strict";
+
+  // Only run on the search results page.
+  if (location.pathname.replace(/\/+$/, "") !== "/search") {
+    return;
+  }
+
+  const script = document.currentScript;
+
+  if (!script || !script.src) return;
+
+  const base = new URL(".", script.src);
+
+  if (window.donSearchExcerptsLoaded) return;
+  window.donSearchExcerptsLoaded = true;
+
+  fetch(new URL("excerpts.json", base), {
+    cache: "no-cache"
+  })
+    .then(function (response) {
+      if (!response.ok) {
+        throw new Error("Excerpts unavailable");
+      }
+
+      return response.json();
+    })
+    .then(function (data) {
+
+      const excerpts = data.items || {};
+
+      function updateResults() {
+
+        document.querySelectorAll(
+          '.search-results .search-result[data-url^="/home/"]'
+        ).forEach(function (result) {
+
+          const path = new URL(
+            result.dataset.url,
+            location.origin
+          ).pathname.replace(/\/+$/, "");
+
+          const article = excerpts[path];
+
+          if (!article || !article.excerpt) return;
+
+          const title = result.querySelector(".sqs-title");
+
+          if (!title || !title.parentElement) return;
+
+          const description = title.parentElement.querySelector(
+            ":scope > .sqs-content"
+          );
+
+          if (!description) return;
+
+          if (description.textContent !== article.excerpt) {
+            description.textContent = article.excerpt;
+          }
+
+          description.classList.add("don-search-excerpt");
+        });
+      }
+
+      let scheduled = false;
+
+      function scheduleUpdate() {
+        if (scheduled) return;
+
+        scheduled = true;
+
+        requestAnimationFrame(function () {
+          scheduled = false;
+          updateResults();
+        });
+      }
+
+      function initialise() {
+        updateResults();
+
+        new MutationObserver(scheduleUpdate).observe(
+          document.body,
+          {
+            childList: true,
+            subtree: true
+          }
+        );
+      }
+
+      if (document.readyState === "loading") {
+        document.addEventListener(
+          "DOMContentLoaded",
+          initialise,
+          { once: true }
+        );
+      } else {
+        initialise();
+      }
+
+    })
+    .catch(function (error) {
+      console.warn("Duchess search excerpts:", error);
+    });
+
+})();
