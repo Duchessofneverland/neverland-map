@@ -1,4 +1,3 @@
-
 /* Duchess of Neverland – Website Navigation */
 
 (function () {
@@ -283,6 +282,114 @@
     original.style.setProperty("display", "none", "important");
   }
 
+  /* Website search */
+
+  function createSearchForm(mobile) {
+    const form = document.createElement("form");
+    form.className = "don-header-search " +
+      (mobile
+        ? "don-header-search--mobile"
+        : "don-header-search--desktop");
+
+    form.action = "/search";
+    form.method = "get";
+    form.setAttribute("role", "search");
+    form.setAttribute("aria-label", "Website search");
+
+    const input = document.createElement("input");
+
+    input.type = "search";
+    input.name = "q";
+    input.placeholder = "Search the website...";
+    input.setAttribute("aria-label", "Search the website");
+    input.autocomplete = "off";
+    input.required = true;
+
+    if (path === "/search") {
+      input.value =
+        new URLSearchParams(location.search).get("q") || "";
+    }
+
+    const button = document.createElement("button");
+    button.type = "submit";
+    button.setAttribute("aria-label", "Search");
+
+    const icon = document.createElement("span");
+    icon.className = "don-search-icon";
+    icon.setAttribute("aria-hidden", "true");
+
+    button.appendChild(icon);
+    form.appendChild(input);
+    form.appendChild(button);
+
+    form.addEventListener("submit", function (event) {
+      input.value = input.value.trim();
+
+      if (!input.value) {
+        event.preventDefault();
+        input.focus();
+      }
+    });
+
+    return form;
+  }
+
+  function buildSearch() {
+
+    /* Desktop search */
+
+    document.querySelectorAll(
+      "#header .header-display-desktop .header-actions--right"
+    ).forEach(function (container) {
+
+      if (container.querySelector(".don-header-search")) return;
+
+      const form = createSearchForm(false);
+
+      container.classList.add("don-search-actions");
+      container.appendChild(form);
+    });
+
+    /* Mobile search */
+
+    document.querySelectorAll(
+      '#header .header-menu-nav-folder[data-folder="root"]'
+    ).forEach(function (folder) {
+
+      const container = folder.querySelector(
+        ".header-menu-nav-wrapper"
+      );
+
+      if (!container || container.querySelector(".don-header-search")) {
+        return;
+      }
+
+      const form = createSearchForm(true);
+      container.prepend(form);
+
+      function updateSearchTabStops() {
+        const isActive = folder.classList.contains(
+          "header-menu-nav-folder--active"
+        );
+
+        form.querySelectorAll("input, button").forEach(function (element) {
+          if (isActive) {
+            element.removeAttribute("tabindex");
+          } else {
+            element.setAttribute("tabindex", "-1");
+          }
+        });
+      }
+
+      updateSearchTabStops();
+
+      new MutationObserver(updateSearchTabStops).observe(folder, {
+        attributes: true,
+        attributeFilter: ["class"]
+      });
+    });
+  }
+
   function initialise(config) {
     const menus = config.menus || {};
     const replacements = config.replacementLinks || {};
@@ -329,6 +436,8 @@
         addReplacement(link.parentElement, replacements[key], true);
       }
     });
+
+    buildSearch();
   }
 
   /* Load navigation files and initialise */
