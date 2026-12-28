@@ -328,3 +328,21 @@
 .don-header-search--mobile button {
   width: 46px;
 }
+
+/* Desktop search – brand colors */
+
+.don-header-search--desktop {
+  background: #f8f5f0 !important;
+  border-color: #b89a78 !important;
+}
+
+/* Mobile main navigation – typography */
+
+#header .header-menu-nav-folder[data-folder="root"]
+.header-menu-nav-item > a,
+
+#header .header-menu-nav-folder[data-folder="root"]
+.header-menu-nav-item-content {
+  font-size: clamp(20px, 5vw, 24px) !important;
+  line-height: 1.4 !important;
+}
