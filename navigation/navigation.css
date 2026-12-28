@@ -192,3 +192,9 @@
 .don-nav-mobile .header-menu-controls-control[data-action="back"] > span:not(.header-dropdown-icon) {
   font-size: inherit !important;
 }
+
+/* Search results – display individual articles only */
+
+.search-results > .search-result[data-url]:not([data-url^="/home/"]) {
+  display: none !important;
+}
