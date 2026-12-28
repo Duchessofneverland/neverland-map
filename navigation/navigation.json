@@ -1,0 +1,208 @@
+
+{
+  "menus": {
+    "/destinations-1": [
+      {
+        "name": "Europe",
+        "children": [
+          {
+            "name": "Explore Europe",
+            "url": "/destinations/europe"
+          },
+          {
+            "name": "France",
+            "url": "/destinations/europe/france"
+          },
+          {
+            "name": "Italy",
+            "url": "/destinations/europe/italy"
+          },
+          {
+            "name": "Switzerland",
+            "url": "/destinations/europe/switzerland"
+          },
+          {
+            "name": "United Kingdom",
+            "children": [
+              {
+                "name": "Explore United Kingdom",
+                "url": "/destinations/europe/united-kingdom"
+              },
+              {
+                "name": "London",
+                "url": "/destinations/europe/united-kingdom/london"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Asia",
+        "children": [
+          {
+            "name": "Explore Asia",
+            "url": "/destinations/asia"
+          },
+          {
+            "name": "Japan",
+            "children": [
+              {
+                "name": "Explore Japan",
+                "url": "/destinations/japan"
+              },
+              {
+                "name": "Japan Hotels",
+                "url": "/destinations/japan/japan-hotels"
+              },
+              {
+                "name": "Japan Theme Parks",
+                "url": "/destinations/japan/theme-parks"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Middle East",
+        "children": [
+          {
+            "name": "Explore Middle East",
+            "url": "/destinations/middle-east"
+          },
+          {
+            "name": "UAE",
+            "url": "/home/tag/United+Arab+Emirates"
+          }
+        ]
+      },
+      {
+        "name": "Africa",
+        "url": "/destinations/africa"
+      },
+      {
+        "name": "North America",
+        "url": "/destinations/north-america"
+      },
+      {
+        "name": "South America",
+        "url": "/destinations/south-america"
+      },
+      {
+        "name": "Australia",
+        "url": "/destinations/australia"
+      },
+      {
+        "name": "Browse all",
+        "url": "/destinations"
+      }
+    ],
+    "/travel": [
+      {
+        "name": "Hotel Reviews",
+        "children": [
+          {
+            "name": "All Hotel Reviews",
+            "url": "/hotel-reviews"
+          },
+          {
+            "name": "Hotel Recommendations",
+            "url": "/hotel-recommendations"
+          },
+          {
+            "name": "Explore Hotels by Location",
+            "url": "/destinations"
+          }
+        ]
+      },
+      {
+        "name": "Travel Guides",
+        "children": [
+          {
+            "name": "All Travel Guides",
+            "url": "/travel-tips-guides/travel-guides"
+          },
+          {
+            "name": "City Trips",
+            "url": "/destinations/city-trips"
+          }
+        ]
+      },
+      {
+        "name": "Travel Inspiration & Essentials",
+        "children": [
+          {
+            "name": "Travel Inspiration",
+            "url": "/travel-tips-guides/travel-inspiration"
+          },
+          {
+            "name": "Travel Essentials & Tips",
+            "url": "/travel-tips-guides/travel-essentials-tips"
+          }
+        ]
+      },
+      {
+        "name": "Theme Parks",
+        "children": [
+          {
+            "name": "All Theme Parks",
+            "url": "/theme-parks"
+          },
+          {
+            "name": "Disney",
+            "children": [
+              {
+                "name": "Explore Disney",
+                "url": "/theme-parks/disney"
+              },
+              {
+                "name": "Disneyland Paris",
+                "url": "/theme-parks/disney/disneyland-paris"
+              },
+              {
+                "name": "Tokyo Disney Resort",
+                "url": "/theme-parks/disney/tokyo-disney"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "/lifestyle": [
+      {
+        "name": "Fashion & Beauty",
+        "url": "/lifestyle/fashion-beauty"
+      },
+      {
+        "name": "At Home",
+        "url": "/lifestyle/at-home"
+      },
+      {
+        "name": "Mental Health",
+        "url": "/lifestyle/mental-health"
+      },
+      {
+        "name": "Music & Pop Culture",
+        "children": [
+          {
+            "name": "Music",
+            "url": "/music"
+          },
+          {
+            "name": "Taylor Swift",
+            "url": "/music/taylor-swift"
+          },
+          {
+            "name": "Gilmore Girls",
+            "url": "/lifestyle/gilmore-girls"
+          }
+        ]
+      }
+    ]
+  },
+  "replacementLinks": {
+    "/spotlights": {
+      "name": "Shop My Essentials",
+      "url": "/essentials"
+    }
+  }
+}
