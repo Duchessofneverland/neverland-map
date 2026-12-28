@@ -96,6 +96,27 @@
         "url": "/destinations/africa"
       },
       {
+        "name": "Indian Ocean",
+        "children": [
+          {
+            "name": "Explore Indian Ocean",
+            "url": "/destinations/indian-ocean"
+          },
+          {
+            "name": "Maldives",
+            "url": "/destinations/indian-ocean/maldives"
+          },
+          {
+            "name": "Mauritius",
+            "url": "/destinations/indian-ocean/mauritius"
+          },
+          {
+            "name": "Seychelles",
+            "url": "/destinations/indian-ocean/seychelles"
+          }
+        ]
+      },
+      {
         "name": "North America",
         "url": "/destinations/north-america"
       },
