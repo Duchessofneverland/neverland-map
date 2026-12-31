@@ -57,11 +57,12 @@
   {
     "url": "https://www.duchessofneverland.com/home/auschwitz-travel-guide",
     "title": "Auschwitz Guide: What to Expect & How to Prepare",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67fffe2d1709796fa50c7d0b/1785667171461/20220726_200026.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/67fffe2d1709796fa50c7d0b/1798729174628/20220726_200026.jpg?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Poland",
-      "Travel guide"
+      "Travel guide",
+      "Krakow"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -70,6 +71,11 @@
         "country": "Poland",
         "continent": "Europe",
         "region": "Auschwitz"
+      },
+      {
+        "country": "Poland",
+        "continent": "Europe",
+        "region": "Kraków"
       }
     ]
   },
@@ -449,12 +455,13 @@
   {
     "url": "https://www.duchessofneverland.com/home/krakow-long-weekend-travel-guide",
     "title": "Kraków Weekend Itinerary: How To Spend 3 Days in the City",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64983ecbc7fb5134d637c143/1787818851837/20230819_193054%2B%25281%2529.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64983ecbc7fb5134d637c143/1798729125369/20230819_193054%2B%25281%2529.jpg?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Poland",
       "Travel guide",
-      "City trip"
+      "City trip",
+      "Krakow"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -822,13 +829,14 @@
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/krakow-christmas-market",
     "title": "Kraków Christmas Market: What to Expect & My Tips",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a6080881393633efb6e5fb7/1797417366696/20231223_173049.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a6080881393633efb6e5fb7/1798729136156/20231223_173049.jpg?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Travel guide",
       "Poland",
       "Winter",
-      "europe"
+      "europe",
+      "Krakow"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -843,13 +851,14 @@
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/krakow-travel-guide",
     "title": "Kraków Travel Guide: My Tips for First-Time Visitors",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a607e687b76d338bcf47205/1791461163298/20260814_164119.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a607e687b76d338bcf47205/1798729151268/20260814_164119.jpg?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Poland",
       "City trip",
       "europe",
-      "Travel guide"
+      "Travel guide",
+      "Krakow"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -864,12 +873,13 @@
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/thermal-baths-zakopane",
     "title": "Best Thermal Baths In Zakopane: Chochołów, Bania or Bukovina?",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a3d1b5f0fd1342c67174dc8/1794917327999/Disneyland+Paris+Fine+Dining+%283%29.png?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a3d1b5f0fd1342c67174dc8/1798729415884/Disneyland+Paris+Fine+Dining+%283%29.png?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Travel guide",
       "Poland",
-      "europe"
+      "europe",
+      "Zakopane"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -884,12 +894,13 @@
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/where-to-stay-in-zakopane",
     "title": "Where to Stay in Zakopane: Best Areas & My Recommendations",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a97e78213784d4bcb5bcf54/1794040012608/20260502_081752.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a97e78213784d4bcb5bcf54/1798729325826/20260502_081752.jpg?format=300w",
     "category": "hotel_roundup",
     "metadata": [
       "Poland",
       "City trip",
-      "europe"
+      "europe",
+      "Zakopane"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -904,13 +915,14 @@
   {
     "url": "https://www.duchessofneverland.com/home/travel-guides/poland/zakopane-travel-guide",
     "title": "Zakopane Travel Guide: Plan the Perfect Trip",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a3d19c05ad70f62f985b0eb/1797418728424/20230808_160808.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6a3d19c05ad70f62f985b0eb/1798729314756/20230808_160808.jpg?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Poland",
       "City trip",
       "Summer",
-      "europe"
+      "europe",
+      "Zakopane"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -1047,11 +1059,13 @@
   {
     "url": "https://www.duchessofneverland.com/home/travel/travel-guides/chocholow-thermal-baths-guide",
     "title": "Chochołów Thermal Baths Zakopane: Tips & What to Know",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6952421c7430491b519f5e42/1797417574474/20230820_180036+%281%29.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6952421c7430491b519f5e42/1798729395129/20230820_180036+%281%29.jpg?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Travel guide",
-      "Poland"
+      "Poland",
+      "Europe",
+      "Zakopane"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -1086,13 +1100,14 @@
   {
     "url": "https://www.duchessofneverland.com/home/travel/zakopane-winter-travel-guide",
     "title": "Zakopane Travel Guide: The Perfect Winter Escape",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65464857341d672e354e727b/1794045249410/20211220_185006%2B%25281%2529.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/65464857341d672e354e727b/1798729356581/20211220_185006%2B%25281%2529.jpg?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Poland",
       "Winter",
       "Travel guide",
-      "City trip"
+      "City trip",
+      "Zakopane"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -1164,12 +1179,13 @@
   {
     "url": "https://www.duchessofneverland.com/home/zakopane-summer-travel-guide",
     "title": "Zakopane Summer Travel Guide: What to See, Do & Stay",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6498303e297cff63428c17a6/1794045116097/20260501_165711.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6498303e297cff63428c17a6/1798729336964/20260501_165711.jpg?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Poland",
       "City trip",
-      "Summer"
+      "Summer",
+      "Zakopane"
     ],
     "country": "Poland",
     "continent": "Europe",
@@ -1184,11 +1200,13 @@
   {
     "url": "https://www.duchessofneverland.com/home/zakrzowek-krakow-travel-guide",
     "title": "Zakrzówek Travel Guide: All You Need To Know Before Visiting Kraków's Hidden Pools",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64eb251dbe1fbe3f7e50cf52/1788080303173/20230815_122117.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/64eb251dbe1fbe3f7e50cf52/1798729435312/20230815_122117.jpg?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Travel guide",
-      "Poland"
+      "Poland",
+      "Krakow",
+      "Europe"
     ],
     "country": "Poland",
     "continent": "Europe",
