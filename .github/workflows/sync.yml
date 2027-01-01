@@ -48,6 +48,31 @@ jobs:
 
           git diff --cached --quiet || (git commit -m 'Sync map and article content' && git push)
 
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Minify navigation files
+        run: |
+          npx --yes esbuild@0.25.12 --loader=js --minify-whitespace < navigation/navigation.js > "$RUNNER_TEMP/navigation.js"
+
+          npx --yes esbuild@0.25.12 --loader=css --minify-whitespace < navigation/navigation.css > "$RUNNER_TEMP/navigation.css"
+
+          test -s "$RUNNER_TEMP/navigation.js"
+          test -s "$RUNNER_TEMP/navigation.css"
+
+          node --check "$RUNNER_TEMP/navigation.js"
+
+          echo "Original file sizes:"
+          wc -c navigation/navigation.js navigation/navigation.css
+
+          echo "Minified file sizes:"
+          wc -c "$RUNNER_TEMP/navigation.js" "$RUNNER_TEMP/navigation.css"
+
+          cp "$RUNNER_TEMP/navigation.js" navigation/navigation.js
+          cp "$RUNNER_TEMP/navigation.css" navigation/navigation.css
+
       - uses: actions/upload-pages-artifact@v3
         with:
           path: .
