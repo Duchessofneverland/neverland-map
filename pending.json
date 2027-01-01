@@ -293,7 +293,7 @@
   {
     "url": "https://www.duchessofneverland.com/home/destinations/japan/travel-guides/preparing-for-japan",
     "title": "Preparing for Japan: Things to Know Before Your First Trip",
-    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6b193564a137721912db4953/1797339517491/20260922_133131.jpg?format=300w",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6b193564a137721912db4953/1798815457565/20260922_133131.jpg?format=300w",
     "category": "destination_guide",
     "metadata": [
       "Travel guide",
@@ -354,6 +354,25 @@
           135.5,
           34.69
         ]
+      }
+    ]
+  },
+  {
+    "url": "https://www.duchessofneverland.com/home/destinations/japan/travel-guides/what-to-book-in-advance-japan",
+    "title": "What to Book in Advance for Japan (and What Can Wait)",
+    "image": "https://static1.squarespace.com/static/5f302b3111ac8562eda9e8a1/5f303ae4df524e64bc215884/6b2254c2f226373a58e60f3b/1798815102895/IMG-20261110-WA0026.jpg?format=300w",
+    "category": "destination_guide",
+    "metadata": [
+      "Travel guide",
+      "Japan",
+      "Asia"
+    ],
+    "country": "Japan",
+    "continent": "Asia",
+    "destinations": [
+      {
+        "country": "Japan",
+        "continent": "Asia"
       }
     ]
   },
